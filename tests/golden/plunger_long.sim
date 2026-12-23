@@ -1,0 +1,21 @@
+# Plunger: sehr langer Zug (Anschlag, 200 Frames gehalten), Loslassen, danach Flipper-Spiel
+seed 777
+log_interval 25
+crc_interval 200
+start
+step 400 16
+keydown PLUNGER
+step 200 16
+checkpoint held
+keyup PLUNGER
+step 300 16
+checkpoint released
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 100 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 400 16
+checkpoint end

@@ -1,0 +1,110 @@
+# Tilt bis zur Sperre: nach dem Plungerstart wird so lange genudged, bis der Tisch sperrt (tilt=1)
+seed 31
+log_interval 50
+crc_interval 250
+start
+step 400 16
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+checkpoint in_play
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+checkpoint after_nudges
+step 800 16
+checkpoint tilt_drained

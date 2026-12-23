@@ -1,0 +1,42 @@
+# Scenario 1: Standard Launch, Flippers & Nudge (deterministic 16 ms steps)
+seed 1337
+log_interval 25
+crc_interval 200
+start
+step 30 16
+
+# Pull plunger for 40 frames (640 ms) and release
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+checkpoint after_launch
+
+# Simulate active play with scripted flipper pulses and a light nudge
+step 150 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 80 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 100 16
+keydown NUDGE_LEFT
+step 5 16
+keyup NUDGE_LEFT
+step 120 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 200 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 200 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 240 16
+checkpoint end_play

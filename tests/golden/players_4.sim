@@ -1,0 +1,1237 @@
+# 4 Spieler, je 3 Baelle, jeder Ball per Tilt verloren (Score bleibt 0, siehe game_over.sim).
+# Prueft Spielerwechsel, Ballzaehlung je Spieler und das Spielende nach dem letzten Ball des letzten Spielers.
+# Der Trace enthaelt bei mehr als einem Spieler zusaetzlich pl=<aktuell>/<anzahl> ps=<Punkte je Spieler>.
+seed 2027
+log_interval 100
+crc_interval 500
+players 4
+start
+step 400 16
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball1_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball2_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball3_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball4_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball5_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball6_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball7_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball8_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball9_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball10_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball11_lost
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 60 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+keydown NUDGE_LEFT
+step 2 16
+keyup NUDGE_LEFT
+step 4 16
+keydown NUDGE_RIGHT
+step 2 16
+keyup NUDGE_RIGHT
+step 4 16
+keydown NUDGE_UP
+step 2 16
+keyup NUDGE_UP
+step 4 16
+step 700 16
+checkpoint ball12_lost
+step 1500 16
+checkpoint game_over
+step 600 16
+checkpoint after_game_over

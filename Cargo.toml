@@ -1,0 +1,30 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/pinball-engine",
+    "crates/pinball-assets",
+    "crates/pinball-platform",
+    "crates/pinball-platform-native",
+    "crates/pinball-platform-web",
+    "crates/pinball-app",
+    "crates/pinball-sim",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+publish = false
+
+[workspace.dependencies]
+pinball-engine = { path = "crates/pinball-engine" }
+pinball-assets = { path = "crates/pinball-assets" }
+pinball-platform = { path = "crates/pinball-platform" }
+pinball-platform-native = { path = "crates/pinball-platform-native" }
+pinball-platform-web = { path = "crates/pinball-platform-web" }
+
+# Float-Determinismus: keine aggressiven Optimierungen
+# die Ergebnisse veraendern. Rust erlaubt von sich aus kein fast-math.
+[profile.release]
+opt-level = 3
+lto = "thin"

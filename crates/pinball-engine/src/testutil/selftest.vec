@@ -1,0 +1,5 @@
+# modul: selftest  (handgeschrieben, nur fuer die Tests des Lesers selbst)
+pb_magnitude in=3F800000,00000000,00000000 ret=3F800000
+pb_magnitude in=40400000,40800000,00000000 ret=40A00000
+
+sin_cos in=0000000000000000 out_sin=0000000000000000 out_cos=3FF0000000000000

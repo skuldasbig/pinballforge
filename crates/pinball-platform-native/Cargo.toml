@@ -1,0 +1,13 @@
+[package]
+name = "pinball-platform-native"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pinball-platform.workspace = true
+cpal = "0.18"
+
+[dev-dependencies]
+pinball-engine.workspace = true

@@ -1,0 +1,14 @@
+/target
+/dist
+/.venv
+
+# Originaldateien des Spiels gehoeren nie ins Repository
+*.DAT
+*.dat
+*.WAV
+*.wav
+*.MID
+*.mid
+*.exe
+*.7z
+*.zip

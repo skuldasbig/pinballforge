@@ -1,0 +1,26 @@
+# Plunger: drei zu kurze Zuege (Ball faellt zurueck), danach ein mittlerer Zug
+seed 5150
+log_interval 25
+crc_interval 200
+start
+step 400 16
+keydown PLUNGER
+step 4 16
+keyup PLUNGER
+step 150 16
+checkpoint short1
+keydown PLUNGER
+step 8 16
+keyup PLUNGER
+step 150 16
+checkpoint short2
+keydown PLUNGER
+step 12 16
+keyup PLUNGER
+step 150 16
+checkpoint short3
+keydown PLUNGER
+step 22 16
+keyup PLUNGER
+step 400 16
+checkpoint medium

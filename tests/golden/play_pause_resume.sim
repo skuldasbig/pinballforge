@@ -1,0 +1,32 @@
+# Pause mitten im Spiel: Flipper werden waehrend der Pause gedrueckt/losgelassen, danach Fortsetzen
+seed 8086
+log_interval 25
+crc_interval 200
+start
+step 400 16
+keydown PLUNGER
+step 40 16
+keyup PLUNGER
+step 250 16
+keydown LEFT_FLIPPER
+step 6 16
+pause
+checkpoint paused_flipper_held
+step 60 16
+keyup LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 30 16
+pause
+checkpoint resumed
+step 20 16
+keyup RIGHT_FLIPPER
+step 300 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 300 16
+pause
+step 100 16
+pause
+step 300 16
+checkpoint end

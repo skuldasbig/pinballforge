@@ -1,0 +1,4 @@
+TimGM6mb.sf2 - General-MIDI-SoundFont von Tim Brechbill, Lizenz: GNU GPL Version 2.
+Lizenztext: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+Quelle (unveraendert): http://deb.debian.org/debian/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz
+Wird zur Laufzeit als separate Datei geladen und ist nicht in das Programm eingebettet.

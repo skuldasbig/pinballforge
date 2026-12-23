@@ -1,0 +1,44 @@
+# Scenario 3: Modes, Pause/Continue, Tilt & Reset
+seed 9001
+log_interval 20
+crc_interval 150
+start
+step 20 16
+
+# Pull & launch ball
+keydown PLUNGER
+step 35 16
+keyup PLUNGER
+step 80 16
+
+# Pause & resume
+pause
+step 30 16
+checkpoint while_paused
+pause
+step 40 16
+
+# Trigger rapid nudges to exercise nudge decay / tilt
+keydown NUDGE_UP
+step 6 16
+keyup NUDGE_UP
+step 6 16
+keydown NUDGE_LEFT
+step 6 16
+keyup NUDGE_LEFT
+step 6 16
+keydown NUDGE_RIGHT
+step 6 16
+keyup NUDGE_RIGHT
+step 6 16
+keydown NUDGE_UP
+step 6 16
+keyup NUDGE_UP
+step 120 16
+checkpoint after_nudges
+
+# Reset table and start fresh game
+reset
+start
+step 60 16
+checkpoint after_reset

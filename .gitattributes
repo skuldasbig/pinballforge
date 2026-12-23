@@ -1,0 +1,5 @@
+# Zeilenenden auf allen Systemen gleich (Referenzdateien werden in die Tests eingebettet)
+* text=auto eol=lf
+*.sf2 binary
+*.png binary
+*.ico binary

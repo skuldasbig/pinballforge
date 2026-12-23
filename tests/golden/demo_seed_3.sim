@@ -1,0 +1,18 @@
+# Demo-Modus, Seed 3: 30000 Frames a 16 ms (8 min Spielzeit) - Missionen, Multiball, Ballverlust
+# Seed gewaehlt, weil das Original hier nicht in seinen Lesefehler hinter TComponentGroup laeuft (siehe README).
+seed 3
+log_interval 1000
+crc_interval 5000
+demo
+step 5000 16
+checkpoint t05000
+step 5000 16
+checkpoint t10000
+step 5000 16
+checkpoint t15000
+step 5000 16
+checkpoint t20000
+step 5000 16
+checkpoint t25000
+step 5000 16
+checkpoint t30000

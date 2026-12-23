@@ -1,0 +1,1139 @@
+# pinball_recomp deterministic sim trace
+INIT seed=1337 vscreen=600x416 table_ok=1
+CMD seed 11
+CMD start
+F=00000 t=0.0000(00000000) ticks=0 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=39 rng=174 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=5EA338E3
+F=00200 t=3.2000(404CCCDC) ticks=3200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=49 rng=2313 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00376 t=6.0160(40C082E7) ticks=6016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=3743 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00400 t=6.4000(40CCCC97) ticks=6400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=3767 | B0 a=1 pos=(-7.02135,10.98316,0.30000) dir=(0.00060,1.00000,0.00000) spd=4.43702 col=-1 fld=1
+CMD keydown PLUNGER(0x20)
+F=00400 t=6.4000(40CCCC97) ticks=6400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3767 | B0 a=1 pos=(-7.02135,10.98316,0.30000) dir=(0.00060,1.00000,0.00000) spd=4.43702 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=00430 t=6.8800(40DC28B3) ticks=6880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3798 | B0 a=1 pos=(-7.02520,11.35625,0.30000) dir=(-0.00711,0.99997,0.00000) spd=1.08923 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00490 t=7.8400(40FAE0EB) ticks=7840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3887 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00025,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00495 t=7.9200(40FD7045) ticks=7920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3897 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00014,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00507 t=8.1120(4101CA8F) ticks=8112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3921 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(-0.00043,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00515 t=8.2400(4103D6D7) ticks=8240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3937 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00083,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00532 t=8.5119(410830F0) ticks=8512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3971 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00123,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00543 t=8.6879(410B01D3) ticks=8688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3993 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00565 t=9.0399(4110A399) ticks=9040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4037 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00053,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00579 t=9.2639(41143917) ticks=9264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4065 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00000,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=00600 t=9.5999(41199954) ticks=9600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=4107 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00086,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00606 t=9.6959(411B228A) ticks=9696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4119 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00081,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00612 t=9.7919(411CABC0) ticks=9792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4131 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00038,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00644 t=10.3039(4124DCE0) ticks=10304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4195 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00653 t=10.4479(41272AB1) ticks=10448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4213 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00667 t=10.6719(412AC02F) ticks=10672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4241 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00679 t=10.8639(412DD29B) ticks=10864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4265 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00698 t=11.1679(4132AFC6) ticks=11168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4303 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(0.00017,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00713 t=11.4079(413686CD) ticks=11408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4333 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(0.00086,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00737 t=11.7919(413CABA5) ticks=11792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4381 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00737 t=11.7919(413CABA5) ticks=11792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=4381 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00744 t=11.9039(413E7664) ticks=11904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4395 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00744 t=11.9039(413E7664) ticks=11904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=4395 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00773 t=12.3679(4145E2E9) ticks=12368 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4453 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(-0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00783 t=12.5279(41487243) ticks=12528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4473 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=00800 t=12.7999(414CCC5C) ticks=12800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=4507 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00817 t=13.0719(41512675) ticks=13072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4541 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00830 t=13.2799(41547A6A) ticks=13280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4567 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00846 t=13.5359(415892FA) ticks=13536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4599 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00113,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00851 t=13.6159(4159DAA7) ticks=13616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4609 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00872 t=13.9519(415F3AE4) ticks=13952 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4651 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00880 t=14.0799(4161472C) ticks=14080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4667 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00046,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00906 t=14.4959(4167EF16) ticks=14496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4719 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00917 t=14.6719(416ABFF9) ticks=14672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4741 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00948 t=15.1679(4172AF90) ticks=15168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4803 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=00962 t=15.3919(4176450E) ticks=15392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4831 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=00975 t=15.5999(41799903) ticks=15600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4857 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00079,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=00981 t=15.6959(417B2239) ticks=15696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4869 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00046,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=00999 t=15.9839(417FBDDB) ticks=15984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4905 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=01000 t=15.9999(417FFF64) ticks=16000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4907 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=38BFD52E
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01008 t=16.1279(418105DA) ticks=16128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4923 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00017,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01031 t=16.4959(4183F78D) ticks=16496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4969 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00078,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01031 t=16.4959(4183F78D) ticks=16496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=4969 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00078,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01043 t=16.6879(418580C9) ticks=16688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=4993 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00058,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01043 t=16.6879(418580C9) ticks=16688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=4993 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00058,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01071 t=17.1359(41891655) ticks=17136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5049 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01086 t=17.3759(418B01E0) ticks=17376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5079 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00049,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01119 t=17.9039(418F3B45) ticks=17904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5145 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01126 t=18.0159(419020A8) ticks=18016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5159 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01141 t=18.2560(41920C33) ticks=18256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5189 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00012,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01151 t=18.4160(419353E5) ticks=18416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5209 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00096,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01171 t=18.7360(4195E349) ticks=18736 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5249 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00026,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01184 t=18.9440(41978D4A) ticks=18944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5275 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00077,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=01200 t=19.2000(4199999A) ticks=19200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=5307 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01209 t=19.3440(419AC087) ticks=19344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5325 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(-0.00085,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01214 t=19.4240(419B6460) ticks=19424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5335 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00026,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01244 t=19.9040(419F3B76) ticks=19904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5395 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00103,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01252 t=20.0320(41A0419E) ticks=20032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5411 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00025,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01264 t=20.2240(41A1CADA) ticks=20224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5435 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00058,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01275 t=20.4001(41A33351) ticks=20400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5457 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01292 t=20.6721(41A56066) ticks=20672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5491 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00105,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01306 t=20.8961(41A72B2C) ticks=20896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5519 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01328 t=21.2481(41A9FC1A) ticks=21248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5563 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00105,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01328 t=21.2481(41A9FC1A) ticks=21248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=5563 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00105,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01334 t=21.3441(41AAC0B8) ticks=21344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5575 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01334 t=21.3441(41AAC0B8) ticks=21344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=5575 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01361 t=21.7761(41AE357F) ticks=21776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5629 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00053,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01370 t=21.9201(41AF5C6C) ticks=21920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5647 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00071,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=01400 t=22.4002(41B33382) ticks=22400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=5707 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01402 t=22.4322(41B3750C) ticks=22432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5711 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00074,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01414 t=22.6242(41B4FE48) ticks=22624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5735 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01428 t=22.8482(41B6C90E) ticks=22848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5763 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01443 t=23.0882(41B8B499) ticks=23088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5793 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00000,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01462 t=23.3922(41BB2338) ticks=23392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5831 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00025,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01469 t=23.5042(41BC089B) ticks=23504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5845 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00054,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01493 t=23.8882(41BF1B13) ticks=23888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5893 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00056,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01503 t=24.0482(41C062C5) ticks=24048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5913 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01532 t=24.5122(41C41916) ticks=24512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5971 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01545 t=24.7203(41C5C317) ticks=24720 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=5997 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01579 t=25.2643(41CA1D41) ticks=25264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6065 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00014,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01584 t=25.3443(41CAC11A) ticks=25344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6075 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00017,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=01600 t=25.6003(41CCCD6A) ticks=25600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6107 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01600 t=25.6003(41CCCD6A) ticks=25600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6107 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01608 t=25.7283(41CDD392) ticks=25728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6123 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01629 t=26.0643(41D083BB) ticks=26064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6165 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(-0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01629 t=26.0643(41D083BB) ticks=26064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=6165 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(-0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01640 t=26.2403(41D1EC32) ticks=26240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6187 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00135,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01640 t=26.2403(41D1EC32) ticks=26240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=6187 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00135,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01666 t=26.6563(41D54034) ticks=26656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6239 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01680 t=26.8804(41D70AFA) ticks=26880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6267 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00009,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01711 t=27.3764(41DB02D5) ticks=27376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6329 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01717 t=27.4724(41DBC773) ticks=27472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6341 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00073,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01730 t=27.6804(41DD7174) ticks=27680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6367 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00103,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01739 t=27.8244(41DE9861) ticks=27824 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6385 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01757 t=28.1124(41E0E63B) ticks=28112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6421 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01769 t=28.3044(41E26F77) ticks=28304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6445 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01792 t=28.6724(41E5612A) ticks=28672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6491 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=01800 t=28.8004(41E66752) ticks=28800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6507 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01807 t=28.9125(41E74CB5) ticks=28912 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6521 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00052,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01835 t=29.3605(41EAE241) ticks=29360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6577 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(-0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01842 t=29.4725(41EBC7A4) ticks=29472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6591 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(-0.00095,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01875 t=30.0005(41F00109) ticks=30000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6657 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01885 t=30.1605(41F148BB) ticks=30160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6677 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00006,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01900 t=30.4005(41F33446) ticks=30400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6707 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01913 t=30.6085(41F4DE47) ticks=30608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6733 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=01933 t=30.9285(41F76DAB) ticks=30928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6773 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00045,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01933 t=30.9285(41F76DAB) ticks=30928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=6773 | B0 a=1 pos=(-7.02842,11.67430,0.30000) dir=(0.00045,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=01938 t=31.0086(41F81184) ticks=31008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6783 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01938 t=31.0086(41F81184) ticks=31008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=6783 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=01963 t=31.4086(41FB44C1) ticks=31408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6833 | B0 a=1 pos=(-7.02841,11.67430,0.30000) dir=(0.00081,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=01971 t=31.5366(41FC4AE9) ticks=31536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6849 | B0 a=1 pos=(-7.02840,11.67430,0.30000) dir=(0.00067,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=02000 t=32.0006(4200009D) ticks=32000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6907 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=2B03601B
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02001 t=32.0166(420010FF) ticks=32016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6909 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02012 t=32.1926(4200C535) ticks=32192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6931 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02024 t=32.3846(420189CD) ticks=32384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6955 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02038 t=32.6086(42026F29) ticks=32608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6983 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(-0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02055 t=32.8805(420385AB) ticks=32880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7017 | B0 a=1 pos=(-7.02839,11.67430,0.30000) dir=(0.00109,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02061 t=32.9765(4203E7F7) ticks=32976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7029 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02083 t=33.3285(42055063) ticks=33328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7073 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(0.00002,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02092 t=33.4725(4205E3D5) ticks=33472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7091 | B0 a=1 pos=(-7.02838,11.67430,0.30000) dir=(-0.00050,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02119 t=33.9045(42079E2B) ticks=33904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7145 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00031,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02131 t=34.0964(420862C3) ticks=34096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7169 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00014,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02163 t=34.6084(420A6F03) ticks=34608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7233 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00069,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02178 t=34.8484(420B64C1) ticks=34848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7263 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02192 t=35.0724(420C4A1D) ticks=35072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7291 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02199 t=35.1844(420CBCCB) ticks=35184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7305 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=02200 t=35.2004(420CCD2D) ticks=35200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7307 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02218 t=35.4883(420DF411) ticks=35488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7343 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02218 t=35.4883(420DF411) ticks=35488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=7343 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00022,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02228 t=35.6483(420E97E5) ticks=35648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7363 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02228 t=35.6483(420E97E5) ticks=35648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=7363 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02252 t=36.0323(42102115) ticks=36032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7411 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02265 t=36.2403(4210F60F) ticks=36240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7437 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02294 t=36.7043(4212D129) ticks=36704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7495 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00097,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02299 t=36.7843(42132313) ticks=36784 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7505 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02333 t=37.3282(42155017) ticks=37328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7573 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02341 t=37.4562(4215D327) ticks=37456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7589 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00067,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02357 t=37.7122(4216D947) ticks=37712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7621 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00005,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02368 t=37.8882(42178D7D) ticks=37888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7643 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02389 t=38.2241(4218E587) ticks=38224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7685 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=02400 t=38.4001(421999BD) ticks=38400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=7707 | B0 a=1 pos=(-7.02834,11.67430,0.30000) dir=(0.00066,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02403 t=38.4481(4219CAE3) ticks=38448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7713 | B0 a=1 pos=(-7.02834,11.67430,0.30000) dir=(-0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02429 t=38.8641(421B74D7) ticks=38864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7765 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02435 t=38.9601(421BD723) ticks=38960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7777 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02466 t=39.4561(421DD301) ticks=39456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7839 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00026,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02475 t=39.6000(421E6673) ticks=39600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7857 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(-0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02488 t=39.8080(421F3B6D) ticks=39808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7883 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00002,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02500 t=40.0000(42200005) ticks=40000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7907 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(-0.00090,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02518 t=40.2880(422126E9) ticks=40288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7943 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00030,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02518 t=40.2880(422126E9) ticks=40288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=7943 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00030,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02533 t=40.5280(42221CA7) ticks=40528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7973 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02533 t=40.5280(42221CA7) ticks=40528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=7973 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02556 t=40.8960(42239575) ticks=40896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8019 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(-0.00070,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02563 t=41.0079(42240823) ticks=41008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8033 | B0 a=1 pos=(-7.02837,11.67430,0.30000) dir=(0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02591 t=41.4559(4225D2DB) ticks=41456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8089 | B0 a=1 pos=(-7.02836,11.67430,0.30000) dir=(0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=02600 t=41.5999(4226664D) ticks=41600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8107 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02601 t=41.6159(422676AF) ticks=41616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8109 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(0.00066,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02634 t=42.1439(42289351) ticks=42144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8175 | B0 a=1 pos=(-7.02834,11.67430,0.30000) dir=(0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02647 t=42.3518(4229684B) ticks=42352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8201 | B0 a=1 pos=(-7.02835,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02662 t=42.5918(422A5E09) ticks=42592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8231 | B0 a=1 pos=(-7.02834,11.67430,0.30000) dir=(0.00055,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02667 t=42.6718(422AAFF3) ticks=42672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8241 | B0 a=1 pos=(-7.02834,11.67430,0.30000) dir=(0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02687 t=42.9918(422BF79B) ticks=42992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8281 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(-0.00074,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02695 t=43.1198(422C7AAB) ticks=43120 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8297 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02720 t=43.5198(422E143D) ticks=43520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8347 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02731 t=43.6958(422EC873) ticks=43696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8369 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02761 t=44.1757(4230B3EF) ticks=44176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8429 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02775 t=44.3997(4231994B) ticks=44400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8457 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(0.00098,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02787 t=44.5917(42325DE3) ticks=44592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8481 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00042,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02793 t=44.6877(4232C02F) ticks=44688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8493 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00025,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=02800 t=44.7997(423332DD) ticks=44800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8507 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00026,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02810 t=44.9597(4233D6B1) ticks=44960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8527 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02810 t=44.9597(4233D6B1) ticks=44960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=8527 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02819 t=45.1036(42346A23) ticks=45104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8545 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02819 t=45.1036(42346A23) ticks=45104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=8545 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02841 t=45.4556(4235D28F) ticks=45456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8589 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00076,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02853 t=45.6476(42369727) ticks=45648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8613 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00072,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02880 t=46.0796(4238517D) ticks=46080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8667 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00034,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02895 t=46.3196(4239473B) ticks=46320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8697 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(-0.00035,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02927 t=46.8315(423B537B) ticks=46832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8761 | B0 a=1 pos=(-7.02833,11.67430,0.30000) dir=(-0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02934 t=46.9435(423BC629) ticks=46944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8775 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00064,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=02948 t=47.1675(423CAB85) ticks=47168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8803 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(-0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=02958 t=47.3275(423D4F59) ticks=47328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8823 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=02977 t=47.6315(423E869F) ticks=47632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8861 | B0 a=1 pos=(-7.02831,11.67430,0.30000) dir=(0.00100,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=02990 t=47.8395(423F5B99) ticks=47840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8887 | B0 a=1 pos=(-7.02831,11.67430,0.30000) dir=(0.00063,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=03000 t=47.9994(423FFF6D) ticks=48000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8907 | B0 a=1 pos=(-7.02831,11.67430,0.30000) dir=(0.00096,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=0758D493
+CHECKPOINT turn1
+F=03014 t=48.2234(4240E4C9) ticks=48224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8935 | B0 a=1 pos=(-7.02831,11.67430,0.30000) dir=(0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=1CE4B044
+CMD keydown PLUNGER(0x20)
+F=03014 t=48.2234(4240E4C9) ticks=48224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8935 | B0 a=1 pos=(-7.02831,11.67430,0.30000) dir=(0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=03051 t=48.8154(424342F3) ticks=48816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9009 | B0 a=1 pos=(-7.02832,11.67430,0.30000) dir=(0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03111 t=49.7753(424719EB) ticks=49776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9070 | B0 a=1 pos=(-7.08972,-0.11857,0.30000) dir=(-0.01819,-0.99983,0.00000) spd=5.76796 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03116 t=49.8553(42476BD5) ticks=49856 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9075 | B0 a=1 pos=(-7.09781,-0.52969,0.30000) dir=(-0.02004,-0.99980,0.00000) spd=4.72354 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03128 t=50.0473(4248306D) ticks=50048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9087 | B0 a=1 pos=(-7.11537,-1.18125,0.30000) dir=(-0.03797,-0.99928,0.00000) spd=2.28487 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03136 t=50.1753(4248B37D) ticks=50176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9095 | B0 a=1 pos=(-7.12611,-1.35968,0.30000) dir=(-0.11444,-0.99343,0.00000) spd=0.71302 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03153 t=50.4473(4249C9FF) ticks=50448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9112 | B0 a=1 pos=(-7.14822,-1.08536,0.30000) dir=(-0.03085,0.99952,0.00000) spd=2.50837 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03164 t=50.6232(424A7E35) ticks=50624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9123 | B0 a=1 pos=(-7.16056,-0.45211,0.30000) dir=(-0.01529,0.99988,0.00000) spd=4.49690 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03186 t=50.9752(424BE6A1) ticks=50976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9145 | B0 a=1 pos=(-7.18260,1.83282,0.30000) dir=(-0.00500,0.99999,0.00000) spd=8.27051 col=-1 fld=1
+F=03200 t=51.1992(424CCBFD) ticks=51200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=9159 | B0 a=1 pos=(-7.19212,3.95929,0.30000) dir=(-0.00394,0.99999,0.00000) spd=10.53723 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03200 t=51.1992(424CCBFD) ticks=51200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9159 | B0 a=1 pos=(-7.19212,3.95929,0.30000) dir=(-0.00394,0.99999,0.00000) spd=10.53723 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03227 t=51.6312(424E8653) ticks=51632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9186 | B0 a=1 pos=(-6.84201,3.77501,0.30000) dir=(-0.44648,0.89479,0.00000) spd=1.87136 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03233 t=51.7272(424EE89F) ticks=51728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9192 | B0 a=1 pos=(-6.92137,3.99806,0.30000) dir=(-0.28301,0.95912,0.00000) spd=2.90271 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03265 t=52.2391(4250F4DF) ticks=52240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9224 | B0 a=1 pos=(-6.43057,4.24188,0.30000) dir=(0.91465,0.40425,0.00000) spd=1.88709 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03274 t=52.3831(42518851) ticks=52384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=9233 | B0 a=1 pos=(-6.18554,4.48690,0.30000) dir=(0.56798,0.82304,0.00000) spd=2.97089 col=-1 fld=1
+F=03279 t=52.4631(4251DA3B) ticks=52464 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=9238 | B0 a=1 pos=(-6.01763,4.57839,0.30000) dir=(0.99293,0.11870,0.00000) spd=2.38236 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03288 t=52.6071(42526DAD) ticks=52608 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=9247 | B0 a=1 pos=(-5.68350,4.75537,0.30000) dir=(0.75583,0.65477,0.00000) spd=3.02204 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03300 t=52.7991(42533245) ticks=52800 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=9259 | B0 a=1 pos=(-5.12868,5.00578,0.30000) dir=(0.85663,0.51593,0.00000) spd=3.51617 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03319 t=53.1031(4254698B) ticks=53104 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=9278 | B0 a=1 pos=(-4.24311,6.11190,0.30000) dir=(0.47352,0.88078,0.00000) spd=5.95775 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03334 t=53.3431(42555F49) ticks=53344 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=14 rng=9293 | B0 a=1 pos=(-3.40576,6.57494,0.30000) dir=(0.99696,0.07785,0.00000) spd=3.88817 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03358 t=53.7270(4256E879) ticks=53728 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=9317 | B0 a=1 pos=(-1.97272,7.58495,0.30000) dir=(0.60649,0.79509,0.00000) spd=5.93304 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03358 t=53.7270(4256E879) ticks=53728 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=9317 | B0 a=1 pos=(-1.97272,7.58495,0.30000) dir=(0.60649,0.79509,0.00000) spd=5.93304 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03365 t=53.8390(42575B27) ticks=53840 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=9324 | B0 a=1 pos=(-1.57365,8.19194,0.30000) dir=(0.51218,0.85888,0.00000) spd=6.91859 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03365 t=53.8390(42575B27) ticks=53840 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=9324 | B0 a=1 pos=(-1.57365,8.19194,0.30000) dir=(0.51218,0.85888,0.00000) spd=6.91859 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03394 t=54.3030(42593641) ticks=54304 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=9353 | B0 a=1 pos=(0.00651,12.11636,0.30000) dir=(0.29168,0.95652,0.00000) spd=11.22198 col=-1 fld=1
+F=03400 t=54.3990(4259988D) ticks=54400 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=9359 | B0 a=1 pos=(0.31544,13.19944,0.30000) dir=(0.26422,0.96446,0.00000) spd=12.10108 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03404 t=54.4630(4259DA15) ticks=54464 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=9363 | B0 a=1 pos=(0.51856,13.97101,0.30000) dir=(0.24856,0.96862,0.00000) spd=12.68383 col=-1 fld=1
+F=03405 t=54.4790(4259EA77) ticks=54480 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03438 t=55.0069(425C0719) ticks=55008 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03451 t=55.2149(425CDC13) ticks=55216 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03467 t=55.4709(425DE233) ticks=55472 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03472 t=55.5509(425E341D) ticks=55552 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03493 t=55.8869(425F8C27) ticks=55888 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03501 t=56.0149(42600F37) ticks=56016 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03527 t=56.4308(4261B92B) ticks=56432 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03538 t=56.6068(42626D61) ticks=56608 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03569 t=57.1028(4264693F) ticks=57104 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9364 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=03579 t=57.2628(42650D13) ticks=57264 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=-2.000 timers=2 rng=9364 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03583 t=57.3268(42654E9B) ticks=57328 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9368 | B0 a=1 pos=(-7.02095,10.11544,0.30000) dir=(-0.00087,1.00000,0.00000) spd=0.76341 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03596 t=57.5347(42662395) ticks=57536 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9381 | B0 a=1 pos=(-7.02018,10.54639,0.30000) dir=(0.00109,1.00000,0.00000) spd=3.17796 col=-1 fld=1
+F=03600 t=57.5987(4266651D) ticks=57600 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=9385 | B0 a=1 pos=(-7.01990,10.77874,0.30000) dir=(0.00018,1.00000,0.00000) spd=3.90088 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03602 t=57.6307(426685E1) ticks=57632 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9387 | B0 a=1 pos=(-7.02016,10.91217,0.30000) dir=(-0.00266,1.00000,0.00000) spd=4.25890 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03620 t=57.9187(4267ACC5) ticks=57920 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9406 | B0 a=1 pos=(-7.02152,11.36823,0.30000) dir=(-0.00393,-0.99999,0.00000) spd=1.41422 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03629 t=58.0627(42684037) ticks=58064 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9415 | B0 a=1 pos=(-7.02253,11.30472,0.30000) dir=(-0.02298,0.99974,0.00000) spd=0.33009 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03652 t=58.4307(4269B905) ticks=58432 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9439 | B0 a=1 pos=(-7.02468,11.59336,0.30000) dir=(-0.01647,0.99986,0.00000) spd=0.27332 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03652 t=58.4307(4269B905) ticks=58432 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9439 | B0 a=1 pos=(-7.02468,11.59336,0.30000) dir=(-0.01647,0.99986,0.00000) spd=0.27332 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03664 t=58.6227(426A7D9D) ticks=58624 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9452 | B0 a=1 pos=(-7.02500,11.66796,0.30000) dir=(-0.00099,1.00000,0.00000) spd=0.45011 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03664 t=58.6227(426A7D9D) ticks=58624 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9452 | B0 a=1 pos=(-7.02500,11.66796,0.30000) dir=(-0.00099,1.00000,0.00000) spd=0.45011 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03692 t=59.0706(426C4855) ticks=59072 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9506 | B0 a=1 pos=(-7.02506,11.67430,0.30000) dir=(-0.00081,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03707 t=59.3106(426D3E13) ticks=59312 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9536 | B0 a=1 pos=(-7.02506,11.67430,0.30000) dir=(0.00064,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03740 t=59.8386(426F5AB5) ticks=59840 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9602 | B0 a=1 pos=(-7.02505,11.67430,0.30000) dir=(0.00088,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03747 t=59.9506(426FCD63) ticks=59952 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9616 | B0 a=1 pos=(-7.02505,11.67430,0.30000) dir=(-0.00017,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03762 t=60.1906(4270C321) ticks=60192 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9646 | B0 a=1 pos=(-7.02504,11.67430,0.30000) dir=(-0.00115,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03772 t=60.3505(427166F5) ticks=60352 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9666 | B0 a=1 pos=(-7.02504,11.67430,0.30000) dir=(-0.00082,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03792 t=60.6705(4272AE9D) ticks=60672 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9706 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00045,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=03800 t=60.7985(427331AD) ticks=60800 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=9722 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03805 t=60.8785(42738397) ticks=60880 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9732 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03830 t=61.2785(42751D29) ticks=61280 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9782 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00067,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03835 t=61.3585(42756F13) ticks=61360 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9792 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03865 t=61.8384(42775A8F) ticks=61840 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9852 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00026,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03873 t=61.9664(4277DD9F) ticks=61968 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9868 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03885 t=62.1584(4278A237) ticks=62160 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9892 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03896 t=62.3344(4279566D) ticks=62336 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9914 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03913 t=62.6064(427A6CEF) ticks=62608 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9948 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03927 t=62.8304(427B524B) ticks=62832 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=9976 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=03949 t=63.1823(427CBAB7) ticks=63184 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10020 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03949 t=63.1823(427CBAB7) ticks=63184 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=10020 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=03955 t=63.2783(427D1D03) ticks=63280 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10032 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03955 t=63.2783(427D1D03) ticks=63280 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=10032 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=03982 t=63.7103(427ED759) ticks=63712 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10086 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=03991 t=63.8543(427F6ACB) ticks=63856 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10104 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04000 t=63.9983(427FFE3D) ticks=64000 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10122 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00105,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=13BBB9B1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04023 t=64.3663(4280BB86) ticks=64368 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10168 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00105,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04035 t=64.5582(42811DD2) ticks=64560 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10192 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00046,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04049 t=64.7822(42819080) ticks=64784 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10220 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00038,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04064 t=65.0222(42820B5F) ticks=65024 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10250 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04083 t=65.3262(4282A702) ticks=65328 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10288 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00089,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04090 t=65.4382(4282E059) ticks=65440 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10302 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00069,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04114 t=65.8222(4283A4F1) ticks=65824 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10350 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04124 t=65.9821(4283F6DB) ticks=65984 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10370 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00073,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04153 t=66.4461(4284E468) ticks=66448 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10428 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04166 t=66.6541(42854EE5) ticks=66656 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10454 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04200 t=67.1981(42866567) ticks=67200 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=10522 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00068,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04200 t=67.1981(42866567) ticks=67200 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10522 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00068,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04205 t=67.2780(42868E5C) ticks=67280 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10532 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04221 t=67.5340(4287116C) ticks=67536 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10564 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00045,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04229 t=67.6620(428752F4) ticks=67664 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10580 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00088,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04250 t=67.9980(4287FEF9) ticks=68000 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10622 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04250 t=67.9980(4287FEF9) ticks=68000 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10622 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04261 t=68.1740(42885914) ticks=68176 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10644 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04261 t=68.1740(42885914) ticks=68176 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10644 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04287 t=68.5900(42892E0E) ticks=68592 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10696 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00021,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04301 t=68.8139(4289A0BC) ticks=68816 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10724 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00092,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04332 t=69.3099(428A9EAB) ticks=69312 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10786 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00001,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04338 t=69.4059(428ACFD1) ticks=69408 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10798 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04351 t=69.6139(428B3A4E) ticks=69616 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10824 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04360 t=69.7579(428B8407) ticks=69760 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10842 | B0 a=1 pos=(-7.02497,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04378 t=70.0458(428C1779) ticks=70048 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10878 | B0 a=1 pos=(-7.02497,11.67430,0.30000) dir=(-0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04390 t=70.2378(428C79C5) ticks=70240 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10902 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04400 t=70.3978(428CCBAF) ticks=70400 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=10922 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04413 t=70.6058(428D362C) ticks=70608 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10948 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00090,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04428 t=70.8458(428DB10B) ticks=70848 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10978 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00092,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04456 t=71.2938(428E9667) ticks=71296 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11034 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04463 t=71.4057(428ECFBE) ticks=71408 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11048 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00084,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04496 t=71.9337(428FDE0F) ticks=71936 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11114 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04506 t=72.0937(42902FF9) ticks=72096 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11134 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00012,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04521 t=72.3337(4290AAD8) ticks=72336 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11164 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00115,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04534 t=72.5417(42911555) ticks=72544 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11190 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04554 t=72.8616(4291B929) ticks=72864 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11230 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04554 t=72.8616(4291B929) ticks=72864 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11230 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04559 t=72.9416(4291E21E) ticks=72944 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11240 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04559 t=72.9416(4291E21E) ticks=72944 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11240 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04584 t=73.3416(4292AEE7) ticks=73344 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11290 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04592 t=73.4696(4292F06F) ticks=73472 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11306 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00076,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04600 t=73.5976(429331F7) ticks=73600 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11322 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04622 t=73.9496(4293E62D) ticks=73952 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11366 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00085,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04633 t=74.1255(42944048) ticks=74128 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11388 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04645 t=74.3175(4294A294) ticks=74320 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11412 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04659 t=74.5415(42951542) ticks=74544 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11440 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00065,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04676 t=74.8135(4295A083) ticks=74816 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11474 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04682 t=74.9095(4295D1A9) ticks=74912 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11486 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00012,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04704 t=75.2615(429685DF) ticks=75264 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11530 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00030,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04713 t=75.4055(4296CF98) ticks=75408 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11548 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00070,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04740 t=75.8374(4297ACC3) ticks=75840 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11602 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04752 t=76.0294(42980F0F) ticks=76032 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11626 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00086,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04784 t=76.5414(4299152F) ticks=76544 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11690 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04799 t=76.7814(4299900E) ticks=76784 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11720 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04800 t=76.7974(4299983F) ticks=76800 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11722 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00089,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04813 t=77.0053(429A02BC) ticks=77008 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11748 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00005,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04820 t=77.1173(429A3C13) ticks=77120 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11762 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04839 t=77.4213(429AD7B6) ticks=77424 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11800 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00074,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04839 t=77.4213(429AD7B6) ticks=77424 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11800 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00074,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04849 t=77.5813(429B29A0) ticks=77584 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11820 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04849 t=77.5813(429B29A0) ticks=77584 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11820 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04873 t=77.9653(429BEE38) ticks=77968 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11868 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00002,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04886 t=78.1733(429C58B5) ticks=78176 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11894 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04915 t=78.6372(429D4642) ticks=78640 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11952 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00073,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04920 t=78.7172(429D6F37) ticks=78720 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11962 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00075,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=04954 t=79.2612(429E85B9) ticks=79264 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12030 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00073,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=04962 t=79.3892(429EC741) ticks=79392 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12046 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=04978 t=79.6451(429F4A51) ticks=79648 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12078 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00078,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=04989 t=79.8211(429FA46C) ticks=79824 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12100 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00042,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05000 t=79.9971(429FFE87) ticks=80000 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=12122 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(-0.00072,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=FCD132C0
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05010 t=80.1571(42A05071) ticks=80160 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12142 | B0 a=1 pos=(-7.02498,11.67430,0.30000) dir=(0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05024 t=80.3811(42A0C31F) ticks=80384 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12170 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00038,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05050 t=80.7971(42A19819) ticks=80800 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12222 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(-0.00068,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05056 t=80.8931(42A1C93F) ticks=80896 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12234 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05087 t=81.3890(42A2C72E) ticks=81392 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12296 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00007,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05096 t=81.5330(42A310E7) ticks=81536 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12314 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05109 t=81.7410(42A37B64) ticks=81744 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12340 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05121 t=81.9330(42A3DDB0) ticks=81936 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12364 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05139 t=82.2210(42A47122) ticks=82224 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12400 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00006,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05139 t=82.2210(42A47122) ticks=82224 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12400 | B0 a=1 pos=(-7.02499,11.67430,0.30000) dir=(0.00006,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05154 t=82.4609(42A4EC01) ticks=82464 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12430 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00065,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05154 t=82.4609(42A4EC01) ticks=82464 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12430 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00065,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05177 t=82.8289(42A5A868) ticks=82832 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12476 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00006,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05184 t=82.9409(42A5E1BF) ticks=82944 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12490 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05200 t=83.1969(42A664CF) ticks=83200 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=12522 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05212 t=83.3889(42A6C71B) ticks=83392 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12546 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00030,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05222 t=83.5489(42A71905) ticks=83552 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12566 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(0.00090,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05255 t=84.0768(42A82756) ticks=84080 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12632 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00010,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05268 t=84.2848(42A891D3) ticks=84288 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12658 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00055,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05283 t=84.5248(42A90CB2) ticks=84528 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12688 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05288 t=84.6048(42A935A7) ticks=84608 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12698 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05308 t=84.9248(42A9D97B) ticks=84928 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12738 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(0.00066,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05316 t=85.0528(42AA1B03) ticks=85056 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12754 | B0 a=1 pos=(-7.02500,11.67430,0.30000) dir=(-0.00094,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05341 t=85.4527(42AAE7CC) ticks=85456 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12804 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(0.00006,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05352 t=85.6287(42AB41E7) ticks=85632 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12826 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00009,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05382 t=86.1087(42AC37A5) ticks=86112 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12886 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05396 t=86.3327(42ACAA53) ticks=86336 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12914 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(0.00046,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05400 t=86.3967(42ACCB17) ticks=86400 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12922 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00040,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05408 t=86.5247(42AD0C9F) ticks=86528 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12938 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00077,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05414 t=86.6206(42AD3DC5) ticks=86624 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12950 | B0 a=1 pos=(-7.02501,11.67430,0.30000) dir=(-0.00123,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05431 t=86.8926(42ADC906) ticks=86896 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12984 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00027,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05431 t=86.8926(42ADC906) ticks=86896 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=12984 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00027,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05440 t=87.0366(42AE12BF) ticks=87040 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13002 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00055,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05440 t=87.0366(42AE12BF) ticks=87040 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=13002 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00055,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05462 t=87.3886(42AEC6F5) ticks=87392 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13046 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05474 t=87.5806(42AF2941) ticks=87584 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13070 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05501 t=88.0125(42B0066C) ticks=88016 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13124 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00000,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05516 t=88.2525(42B0814B) ticks=88256 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13154 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05548 t=88.7645(42B1876B) ticks=88768 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13218 | B0 a=1 pos=(-7.02502,11.67430,0.30000) dir=(0.00049,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05555 t=88.8765(42B1C0C2) ticks=88880 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13232 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00028,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05569 t=89.1005(42B23370) ticks=89104 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13260 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00045,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05579 t=89.2605(42B2855A) ticks=89264 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13280 | B0 a=1 pos=(-7.02503,11.67430,0.30000) dir=(-0.00098,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05598 t=89.5644(42B320FD) ticks=89568 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13318 | B0 a=1 pos=(-7.02504,11.67430,0.30000) dir=(0.00003,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05600 t=89.5964(42B3315F) ticks=89600 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=13322 | B0 a=1 pos=(-7.02504,11.67430,0.30000) dir=(-0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05611 t=89.7724(42B38B7A) ticks=89776 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13344 | B0 a=1 pos=(-7.02505,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT turn2
+F=05635 t=90.1564(42B45012) ticks=90160 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=13392 | B0 a=1 pos=(-7.02505,11.67430,0.30000) dir=(-0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=D6C9BCD7
+CMD keydown PLUNGER(0x20)
+F=05635 t=90.1564(42B45012) ticks=90160 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13392 | B0 a=1 pos=(-7.02505,11.67430,0.30000) dir=(-0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=05679 t=90.8603(42B5B87E) ticks=90864 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13480 | B0 a=1 pos=(-7.02504,11.67430,0.30000) dir=(0.00052,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05739 t=91.8203(42B7A3FA) ticks=91824 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13541 | B0 a=1 pos=(-7.12350,-4.64400,0.30000) dir=(-0.01328,-0.99991,0.00000) spd=10.07627 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05744 t=91.9003(42B7CCEF) ticks=91904 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13546 | B0 a=1 pos=(-7.13390,-5.39649,0.30000) dir=(-0.01379,-0.99990,0.00000) spd=8.96332 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05756 t=92.0922(42B82F3B) ticks=92096 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13558 | B0 a=1 pos=(-6.90804,-6.73955,0.30000) dir=(0.28077,-0.95978,0.00000) spd=5.84330 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05764 t=92.2202(42B870C3) ticks=92224 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13566 | B0 a=1 pos=(-6.70109,-7.33751,0.30000) dir=(0.37566,-0.92676,0.00000) spd=4.26131 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05781 t=92.4922(42B8FC04) ticks=92496 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13583 | B0 a=1 pos=(-6.27941,-7.91974,0.30000) dir=(0.93740,-0.34826,0.00000) spd=1.61322 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05792 t=92.6682(42B9561F) ticks=92672 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13594 | B0 a=1 pos=(-6.17139,-7.90077,0.30000) dir=(-0.90317,0.42928,0.00000) spd=0.78808 col=-1 fld=1
+F=05800 t=92.7962(42B997A7) ticks=92800 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13602 | B0 a=1 pos=(-6.26087,-7.74845,0.30000) dir=(-0.34897,0.93713,0.00000) spd=1.97072 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05814 t=93.0202(42BA0A55) ticks=93024 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13616 | B0 a=1 pos=(-6.45143,-7.05386,0.30000) dir=(-0.28156,0.95954,0.00000) spd=4.21414 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05828 t=93.2442(42BA7D03) ticks=93248 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13630 | B0 a=1 pos=(-6.76652,-5.88960,0.30000) dir=(-0.23072,0.97302,0.00000) spd=6.43162 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05855 t=93.6761(42BB5A2E) ticks=93680 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13657 | B0 a=1 pos=(-7.10711,-2.25550,0.30000) dir=(0.07882,0.99689,0.00000) spd=10.11292 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05861 t=93.7721(42BB8B54) ticks=93776 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13663 | B0 a=1 pos=(-7.03382,-1.23437,0.30000) dir=(0.06784,0.99770,0.00000) spd=11.05636 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05893 t=94.2841(42BC9174) ticks=94288 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13695 | B0 a=1 pos=(-6.40079,4.37595,0.30000) dir=(0.97361,-0.22822,0.00000) spd=6.21371 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05902 t=94.4281(42BCDB2D) ticks=94432 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13704 | B0 a=1 pos=(-5.54394,4.31189,0.30000) dir=(0.99846,0.05543,0.00000) spd=5.88550 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05916 t=94.6521(42BD4DDB) ticks=94656 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13718 | B0 a=1 pos=(-4.25504,4.70098,0.30000) dir=(0.88653,0.46267,0.00000) spd=6.35783 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05928 t=94.8440(42BDB027) ticks=94848 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13730 | B0 a=1 pos=(-3.19356,5.49069,0.30000) dir=(0.72880,0.68473,0.00000) spd=7.43612 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05947 t=95.1480(42BE4BCA) ticks=95152 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13749 | B0 a=1 pos=(-1.59700,7.56192,0.30000) dir=(0.52178,0.85308,0.00000) spd=9.76637 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05962 t=95.3880(42BEC6A9) ticks=95392 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13764 | B0 a=1 pos=(-0.40001,9.87380,0.30000) dir=(0.41463,0.90999,0.00000) spd=11.81704 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=05986 t=95.7720(42BF8B41) ticks=95776 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13788 | B0 a=1 pos=(-0.49233,11.86960,0.30000) dir=(-0.86463,-0.50241,0.00000) spd=9.32312 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=05986 t=95.7720(42BF8B41) ticks=95776 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=13788 | B0 a=1 pos=(-0.49233,11.86960,0.30000) dir=(-0.86463,-0.50241,0.00000) spd=9.32312 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=05993 t=95.8840(42BFC498) ticks=95888 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13795 | B0 a=1 pos=(-1.29779,7.61913,0.30000) dir=(-0.14423,-0.98954,0.00000) spd=40.98468 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=05993 t=95.8840(42BFC498) ticks=95888 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=13795 | B0 a=1 pos=(-1.29779,7.61913,0.30000) dir=(-0.14423,-0.98954,0.00000) spd=40.98468 col=-1 fld=1
+F=06000 t=95.9960(42BFFDEF) ticks=96000 mode=1 pause=0 score=30000 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13802 | B0 a=1 pos=(-1.95775,3.21997,0.30000) dir=(-0.14936,-0.98878,0.00000) spd=38.76161 col=-1 fld=1 | vscreen_crc=D6C9BCD7
+F=06010 t=96.1560(42C04FD9) ticks=96160 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=13812 | B0 a=1 pos=(-2.48605,-1.98373,0.30000) dir=(0.85662,0.51595,0.00000) spd=26.81011 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06022 t=96.3479(42C0B225) ticks=96352 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13824 | B0 a=1 pos=(0.89835,0.33773,0.30000) dir=(-0.95950,-0.28170,0.00000) spd=13.49778 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06032 t=96.5079(42C1040F) ticks=96512 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13834 | B0 a=1 pos=(-1.13396,-0.09288,0.30000) dir=(-0.98991,-0.14170,0.00000) spd=12.64643 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06066 t=97.0519(42C21A91) ticks=97056 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13868 | B0 a=1 pos=(-2.97189,-0.85733,0.30000) dir=(0.98298,-0.18369,0.00000) spd=4.20111 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06079 t=97.2599(42C2850E) ticks=97264 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13881 | B0 a=1 pos=(-2.13254,-0.73862,0.30000) dir=(0.91785,0.39692,0.00000) spd=4.29689 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06095 t=97.5159(42C3081E) ticks=97520 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13897 | B0 a=1 pos=(-1.14504,0.09699,0.30000) dir=(0.63172,0.77520,0.00000) spd=5.95465 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06100 t=97.5958(42C33113) ticks=97600 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13902 | B0 a=1 pos=(-0.84731,0.50858,0.30000) dir=(0.55807,0.82980,0.00000) spd=6.62256 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06121 t=97.9318(42C3DD18) ticks=97936 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13923 | B0 a=1 pos=(0.33825,2.98528,0.30000) dir=(0.35546,0.93469,0.00000) spd=9.67010 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06129 t=98.0598(42C41EA0) ticks=98064 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=13931 | B0 a=1 pos=(0.76981,4.23532,0.30000) dir=(0.30814,0.95134,0.00000) spd=10.85502 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06155 t=98.4758(42C4F39A) ticks=98480 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=13957 | B0 a=1 pos=(2.10161,9.39935,0.30000) dir=(0.20737,0.97826,0.00000) spd=14.61034 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06166 t=98.6518(42C54DB5) ticks=98656 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=13968 | B0 a=1 pos=(2.09506,11.20992,0.30000) dir=(-0.97141,-0.23739,0.00000) spd=8.48674 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06197 t=99.1477(42C64BA4) ticks=99152 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=13999 | B0 a=1 pos=(-1.78341,11.73451,0.30000) dir=(-0.88807,0.45972,0.00000) spd=8.36180 col=-1 fld=1
+F=06200 t=99.1957(42C66437) ticks=99200 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14002 | B0 a=1 pos=(-1.77430,11.56958,0.30000) dir=(0.40969,-0.91223,0.00000) spd=6.09546 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06211 t=99.3717(42C6BE52) ticks=99376 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14013 | B0 a=1 pos=(-1.34213,10.80990,0.30000) dir=(0.59058,-0.80698,0.00000) spd=4.07913 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06224 t=99.5797(42C728CF) ticks=99584 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14026 | B0 a=1 pos=(-0.85332,10.41603,0.30000) dir=(0.95541,-0.29530,0.00000) spd=2.41022 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06230 t=99.6757(42C759F5) ticks=99680 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14032 | B0 a=1 pos=(-0.63490,10.41255,0.30000) dir=(0.98125,0.19275,0.00000) spd=2.29976 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06248 t=99.9637(42C7ED67) ticks=99968 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14050 | B0 a=1 pos=(-0.00799,11.05170,0.30000) dir=(0.48519,0.87441,0.00000) spd=4.32061 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06257 t=100.1077(42C83720) ticks=100112 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14059 | B0 a=1 pos=(0.28764,11.72400,0.30000) dir=(0.35188,0.93605,0.00000) spd=5.74178 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06280 t=100.4756(42C8F387) ticks=100480 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14082 | B0 a=1 pos=(1.75013,10.90258,0.30000) dir=(0.36537,-0.93086,0.00000) spd=9.96965 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06280 t=100.4756(42C8F387) ticks=100480 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14082 | B0 a=1 pos=(1.75013,10.90258,0.30000) dir=(0.36537,-0.93086,0.00000) spd=9.96965 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06292 t=100.6676(42C955D3) ticks=100672 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14094 | B0 a=1 pos=(2.43492,9.39392,0.30000) dir=(0.46367,-0.88601,0.00000) spd=7.52707 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06292 t=100.6676(42C955D3) ticks=100672 mode=1 pause=0 score=30750 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14094 | B0 a=1 pos=(2.43492,9.39392,0.30000) dir=(0.46367,-0.88601,0.00000) spd=7.52707 col=-1 fld=1
+F=06303 t=100.8436(42C9AFEE) ticks=100848 mode=1 pause=0 score=31250 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14105 | B0 a=1 pos=(3.02848,8.43780,0.30000) dir=(-0.80387,-0.59480,0.00000) spd=19.48407 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06320 t=101.1156(42CA3B2F) ticks=101120 mode=1 pause=0 score=31250 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14122 | B0 a=1 pos=(-1.12285,5.83636,0.30000) dir=(-0.88665,-0.46245,0.00000) spd=16.85929 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06335 t=101.3556(42CAB60E) ticks=101360 mode=1 pause=0 score=31250 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14137 | B0 a=1 pos=(-4.61453,4.37513,0.30000) dir=(-0.95090,-0.30951,0.00000) spd=14.91911 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06368 t=101.8835(42CBC45F) ticks=101888 mode=1 pause=0 score=31250 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14170 | B0 a=1 pos=(-0.13293,6.51182,0.30000) dir=(0.78263,0.62249,0.00000) spd=11.48912 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06375 t=101.9955(42CBFDB6) ticks=102000 mode=1 pause=0 score=31250 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14177 | B0 a=1 pos=(0.86345,7.38801,0.30000) dir=(0.72682,0.68683,0.00000) spd=12.11753 col=-1 fld=1
+F=06389 t=102.2195(42CC7064) ticks=102224 mode=1 pause=0 score=31750 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14191 | B0 a=1 pos=(2.27718,9.30034,0.30000) dir=(-0.98843,-0.15167,0.00000) spd=25.30602 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06390 t=102.2355(42CC7895) ticks=102240 mode=1 pause=0 score=31750 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14192 | B0 a=1 pos=(1.87768,9.24220,0.30000) dir=(-0.98957,-0.14403,0.00000) spd=25.23187 col=-1 fld=1
+F=06400 t=102.3955(42CCCA7F) ticks=102400 mode=1 pause=0 score=31750 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=14202 | B0 a=1 pos=(-2.04811,8.83802,0.30000) dir=(-0.99773,-0.06732,0.00000) spd=24.20190 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06400 t=102.3955(42CCCA7F) ticks=102400 mode=1 pause=0 score=31750 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14202 | B0 a=1 pos=(-2.04811,8.83802,0.30000) dir=(-0.99773,-0.06732,0.00000) spd=24.20190 col=-1 fld=1
+F=06403 t=102.4435(42CCE312) ticks=102448 mode=1 pause=0 score=32250 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14205 | B0 a=1 pos=(-2.58649,8.54320,0.30000) dir=(0.78258,-0.62255,0.00000) spd=31.64089 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06420 t=102.7155(42CD6E53) ticks=102720 mode=1 pause=0 score=32250 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14222 | B0 a=1 pos=(3.97227,3.79856,0.30000) dir=(0.83571,-0.54917,0.00000) spd=28.18013 col=-1 fld=1
+F=06421 t=102.7315(42CD7684) ticks=102736 mode=1 pause=0 score=33250 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14223 | B0 a=1 pos=(4.18861,3.55350,0.30000) dir=(-0.72344,-0.69039,0.00000) spd=22.54260 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06433 t=102.9235(42CDD8D0) ticks=102928 mode=1 pause=0 score=33250 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14235 | B0 a=1 pos=(1.12886,0.86336,0.30000) dir=(-0.77675,-0.62981,0.00000) spd=20.18812 col=-1 fld=1
+F=06450 t=103.1954(42CE6411) ticks=103200 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14252 | B0 a=1 pos=(-3.01362,-2.02658,0.30000) dir=(0.06733,0.99773,0.00000) spd=15.35790 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06458 t=103.3234(42CEA599) ticks=103328 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14260 | B0 a=1 pos=(-2.88253,0.01638,0.30000) dir=(0.06359,0.99798,0.00000) spd=16.48559 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06463 t=103.4034(42CECE8E) ticks=103408 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14265 | B0 a=1 pos=(-2.79801,1.36580,0.30000) dir=(0.06178,0.99809,0.00000) spd=17.17622 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06493 t=103.8834(42CFC44C) ticks=103888 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14295 | B0 a=1 pos=(-2.30577,10.58244,0.30000) dir=(0.04411,0.99903,0.00000) spd=21.08626 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06501 t=104.0114(42D005D4) ticks=104016 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14303 | B0 a=1 pos=(-3.26303,10.58385,0.30000) dir=(-0.96830,0.24977,0.00000) spd=5.10836 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06513 t=104.2034(42D06820) ticks=104208 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14315 | B0 a=1 pos=(-3.58607,10.33889,0.30000) dir=(-0.57951,-0.81496,0.00000) spd=1.44096 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06524 t=104.3794(42D0C23B) ticks=104384 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14326 | B0 a=1 pos=(-3.73097,10.33650,0.30000) dir=(-0.65191,0.75830,0.00000) spd=1.24278 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06541 t=104.6513(42D14D7C) ticks=104656 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14343 | B0 a=1 pos=(-3.60700,10.53443,0.30000) dir=(0.84354,0.53706,0.00000) spd=1.41405 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06555 t=104.8753(42D1C02A) ticks=104880 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14357 | B0 a=1 pos=(-3.26519,10.77955,0.30000) dir=(0.84700,0.53160,0.00000) spd=2.21078 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06577 t=105.2273(42D27460) ticks=105232 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14379 | B0 a=1 pos=(-2.44295,11.35513,0.30000) dir=(0.83782,0.54594,0.00000) spd=3.35406 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06577 t=105.2273(42D27460) ticks=105232 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14379 | B0 a=1 pos=(-2.44295,11.35513,0.30000) dir=(0.83782,0.54594,0.00000) spd=3.35406 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06583 t=105.3233(42D2A586) ticks=105328 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14385 | B0 a=1 pos=(-2.48168,10.73897,0.30000) dir=(-0.18746,-0.98227,0.00000) spd=9.94875 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06583 t=105.3233(42D2A586) ticks=105328 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14385 | B0 a=1 pos=(-2.48168,10.73897,0.30000) dir=(-0.18746,-0.98227,0.00000) spd=9.94875 col=-1 fld=1
+F=06600 t=105.5953(42D330C7) ticks=105600 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14402 | B0 a=1 pos=(-1.25111,10.94838,0.30000) dir=(0.84412,0.53615,0.00000) spd=6.10146 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06610 t=105.7553(42D382B1) ticks=105760 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14412 | B0 a=1 pos=(-0.44224,11.62981,0.30000) dir=(0.70065,0.71350,0.00000) spd=7.08958 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06619 t=105.8992(42D3CC6A) ticks=105904 mode=1 pause=0 score=34000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14421 | B0 a=1 pos=(1.99105,9.54284,0.30000) dir=(0.76361,-0.64568,0.00000) spd=23.76883 col=-1 fld=1
+F=06623 t=105.9632(42D3ED2E) ticks=105968 mode=1 pause=0 score=34500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14425 | B0 a=1 pos=(2.68180,8.45104,0.30000) dir=(-0.53065,-0.84759,0.00000) spd=29.76092 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06651 t=106.4112(42D4D28A) ticks=106416 mode=1 pause=0 score=34500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14453 | B0 a=1 pos=(-4.10505,-1.12962,0.30000) dir=(-0.63082,-0.77593,0.00000) spd=23.08977 col=-1 fld=1
+F=06656 t=106.4912(42D4FB7F) ticks=106496 mode=1 pause=0 score=35500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14458 | B0 a=1 pos=(-5.08587,-2.52554,0.30000) dir=(-0.15835,-0.98738,0.00000) spd=18.37362 col=-1 fld=1
+F=06657 t=106.5072(42D503B0) ticks=106512 mode=1 pause=0 score=36000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14459 | B0 a=1 pos=(-5.13219,-2.81181,0.30000) dir=(-0.15974,-0.98716,0.00000) spd=18.12471 col=-1 fld=1
+F=06658 t=106.5232(42D50BE1) ticks=106528 mode=1 pause=0 score=36500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14460 | B0 a=1 pos=(-5.17818,-3.09410,0.30000) dir=(-0.16082,-0.98698,0.00000) spd=17.87563 col=-1 fld=1
+F=06659 t=106.5392(42D51412) ticks=106544 mode=1 pause=0 score=37000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14461 | B0 a=1 pos=(-5.22375,-3.37241,0.30000) dir=(-0.16155,-0.98686,0.00000) spd=17.62626 col=-1 fld=1
+F=06661 t=106.5712(42D52474) ticks=106576 mode=1 pause=0 score=37500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14463 | B0 a=1 pos=(-5.31336,-3.91718,0.30000) dir=(-0.16287,-0.98665,0.00000) spd=17.12937 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06663 t=106.6032(42D534D6) ticks=106608 mode=1 pause=0 score=37500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14465 | B0 a=1 pos=(-5.40171,-4.44621,0.30000) dir=(-0.16551,-0.98621,0.00000) spd=16.63923 col=-1 fld=1
+F=06664 t=106.6192(42D53D07) ticks=106624 mode=1 pause=0 score=38000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14466 | B0 a=1 pos=(-5.44524,-4.70486,0.30000) dir=(-0.16599,-0.98613,0.00000) spd=16.39287 col=-1 fld=1
+F=06668 t=106.6832(42D55DCB) ticks=106688 mode=1 pause=0 score=38500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14470 | B0 a=1 pos=(-5.61872,-5.70061,0.30000) dir=(-0.17657,-0.98429,0.00000) spd=15.43869 col=-1 fld=1
+F=06674 t=106.7792(42D58EF1) ticks=106784 mode=1 pause=0 score=39000 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14476 | B0 a=1 pos=(-5.19209,-6.77440,0.30000) dir=(0.41554,-0.90957,0.00000) spd=11.49016 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06677 t=106.8272(42D5A784) ticks=106832 mode=1 pause=0 score=39000 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14479 | B0 a=1 pos=(-4.96470,-7.25448,0.30000) dir=(0.43532,-0.90028,0.00000) spd=10.86074 col=-1 fld=1
+F=06683 t=106.9232(42D5D8AA) ticks=106928 mode=1 pause=0 score=39500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14485 | B0 a=1 pos=(-4.51632,-8.11858,0.30000) dir=(0.47989,-0.87733,0.00000) spd=9.63146 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06692 t=107.0672(42D62263) ticks=107072 mode=1 pause=0 score=39500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14494 | B0 a=1 pos=(-3.86081,-9.17917,0.30000) dir=(0.56905,-0.82230,0.00000) spd=7.91156 col=-1 fld=1
+F=06695 t=107.1152(42D63AF6) ticks=107120 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06711 t=107.3711(42D6BE06) ticks=107376 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06718 t=107.4831(42D6F75D) ticks=107488 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06742 t=107.8671(42D7BBF5) ticks=107872 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06752 t=108.0271(42D80DDF) ticks=108032 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06781 t=108.4911(42D8FB6C) ticks=108496 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06794 t=108.6990(42D965E9) ticks=108704 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+F=06800 t=108.7950(42D9970F) ticks=108800 mode=1 pause=0 score=49500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14497 | B0 a=1 pos=(-3.26945,-9.49308,0.00000) dir=(0.87187,-0.48973,0.00000) spd=6.53245 col=512 fld=1
+F=06818 t=109.0830(42DA2A81) ticks=109088 mode=1 pause=0 score=50500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14512 | B0 a=1 pos=(-4.93409,-2.04566,0.30000) dir=(0.42398,0.90567,0.00000) spd=33.22478 col=-1 fld=1
+F=06819 t=109.0990(42DA32B2) ticks=109104 mode=1 pause=0 score=51000 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14513 | B0 a=1 pos=(-4.70966,-1.56268,0.30000) dir=(0.42140,0.90688,0.00000) spd=33.28588 col=-1 fld=1
+F=06821 t=109.1310(42DA4314) ticks=109136 mode=1 pause=0 score=51500 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14515 | B0 a=1 pos=(-4.26210,-0.59216,0.30000) dir=(0.41821,0.90835,0.00000) spd=33.44108 col=-1 fld=1
+F=06822 t=109.1470(42DA4B45) ticks=109152 mode=1 pause=0 score=52000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14516 | B0 a=1 pos=(-4.03973,-0.10463,0.30000) dir=(0.41498,0.90983,0.00000) spd=33.49068 col=-1 fld=1
+F=06823 t=109.1630(42DA5376) ticks=109168 mode=1 pause=0 score=52500 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14517 | B0 a=1 pos=(-3.81873,0.38441,0.30000) dir=(0.41181,0.91127,0.00000) spd=33.54128 col=-1 fld=1
+F=06825 t=109.1950(42DA63D8) ticks=109200 mode=1 pause=0 score=53000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14519 | B0 a=1 pos=(-3.37791,1.36700,0.30000) dir=(0.40868,0.91268,0.00000) spd=33.69503 col=-1 fld=1
+F=06827 t=109.2270(42DA743A) ticks=109232 mode=1 pause=0 score=53500 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14521 | B0 a=1 pos=(-2.93771,2.35556,0.30000) dir=(0.40634,0.91372,0.00000) spd=33.86055 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06828 t=109.2430(42DA7C6B) ticks=109248 mode=1 pause=0 score=53500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14522 | B0 a=1 pos=(-2.71788,2.85207,0.30000) dir=(0.40485,0.91438,0.00000) spd=33.93752 col=-1 fld=1
+F=06830 t=109.2750(42DA8CCD) ticks=109280 mode=1 pause=0 score=54000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14524 | B0 a=1 pos=(-2.27935,3.84953,0.30000) dir=(0.40184,0.91571,0.00000) spd=34.09005 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06833 t=109.3230(42DAA560) ticks=109328 mode=1 pause=0 score=54000 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14527 | B0 a=1 pos=(-1.62609,5.35672,0.30000) dir=(0.39614,0.91819,0.00000) spd=34.29712 col=-1 fld=1
+F=06835 t=109.3550(42DAB5C2) ticks=109360 mode=1 pause=0 score=54500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14529 | B0 a=1 pos=(-1.19356,6.36881,0.30000) dir=(0.39183,0.92004,0.00000) spd=34.42573 col=-1 fld=1
+F=06842 t=109.4670(42DAEF19) ticks=109472 mode=1 pause=0 score=55000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14536 | B0 a=1 pos=(0.30027,9.95643,0.30000) dir=(0.37950,0.92519,0.00000) spd=34.91146 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06849 t=109.5790(42DB2870) ticks=109584 mode=1 pause=0 score=55000 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14543 | B0 a=1 pos=(0.40850,11.59235,0.30000) dir=(-0.77328,-0.63407,0.00000) spd=26.39803 col=-1 fld=1
+F=06853 t=109.6430(42DB4934) ticks=109648 mode=1 pause=0 score=55500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14547 | B0 a=1 pos=(-0.88754,10.56024,0.30000) dir=(-0.78774,-0.61601,0.00000) spd=25.58679 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06857 t=109.7070(42DB69F8) ticks=109712 mode=1 pause=0 score=55500 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14551 | B0 a=1 pos=(-2.16791,9.59012,0.30000) dir=(-0.80289,-0.59613,0.00000) spd=24.82243 col=-1 fld=1
+F=06859 t=109.7390(42DB7A5A) ticks=109744 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14553 | B0 a=1 pos=(-2.70085,9.09575,0.30000) dir=(0.53559,-0.84448,0.00000) spd=30.78173 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06878 t=110.0429(42DC15FD) ticks=110048 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14572 | B0 a=1 pos=(2.16706,2.01342,0.30000) dir=(0.59844,-0.80117,0.00000) spd=26.10963 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06878 t=110.0429(42DC15FD) ticks=110048 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14572 | B0 a=1 pos=(2.16706,2.01342,0.30000) dir=(0.59844,-0.80117,0.00000) spd=26.10963 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06889 t=110.2189(42DC7018) ticks=110224 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14583 | B0 a=1 pos=(3.55266,-0.93353,1.31483) dir=(0.99287,-0.11918,0.00000) spd=11.20987 col=-1 fld=2
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06889 t=110.2189(42DC7018) ticks=110224 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14583 | B0 a=1 pos=(3.55266,-0.93353,1.31483) dir=(0.99287,-0.11918,0.00000) spd=11.20987 col=-1 fld=2
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06915 t=110.6349(42DD4512) ticks=110640 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14609 | B0 a=1 pos=(5.67524,-1.51063,1.36332) dir=(0.94689,-0.32157,0.00000) spd=2.88967 col=-1 fld=4
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06929 t=110.8589(42DDB7C0) ticks=110864 mode=1 pause=0 score=56000 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14623 | B0 a=1 pos=(6.27349,-1.39610,1.36332) dir=(0.83151,0.55552,0.00000) spd=3.13439 col=-1 fld=4
+F=06932 t=110.9069(42DDD053) ticks=110912 mode=1 pause=0 score=66000 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14626 | B0 a=1 pos=(6.39786,-1.29469,1.36332) dir=(0.74728,0.66451,0.00000) spd=3.45818 col=-1 fld=4
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=06960 t=111.3549(42DEB5AF) ticks=111360 mode=1 pause=0 score=66000 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14654 | B0 a=1 pos=(7.27221,0.84280,1.36332) dir=(-0.17188,0.98512,0.00000) spd=6.47421 col=-1 fld=4
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=06966 t=111.4508(42DEE6D5) ticks=111456 mode=1 pause=0 score=66000 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14660 | B0 a=1 pos=(7.19792,1.48539,1.36332) dir=(0.95345,0.30155,0.00000) spd=5.53891 col=-1 fld=4
+F=06970 t=111.5148(42DF0799) ticks=111520 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14664 | B0 a=1 pos=(7.25585,1.61070,1.36332) dir=(-0.75927,0.65078,0.00000) spd=3.22651 col=-1 fld=4
+CMD keydown LEFT_FLIPPER(0x5A)
+F=06979 t=111.6588(42DF5152) ticks=111664 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14673 | B0 a=1 pos=(7.29556,1.83692,1.36332) dir=(-0.33410,0.94254,0.00000) spd=2.17903 col=-1 fld=4
+CMD keyup LEFT_FLIPPER(0x5A)
+F=06988 t=111.8028(42DF9B0B) ticks=111808 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14682 | B0 a=1 pos=(7.26874,2.24421,1.36332) dir=(0.11450,0.99342,0.00000) spd=3.42349 col=-1 fld=4
+F=07000 t=111.9948(42DFFD57) ticks=112000 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14694 | B0 a=1 pos=(6.96363,2.56461,1.36332) dir=(-0.84985,0.52702,0.00000) spd=2.81341 col=-1 fld=4 | vscreen_crc=E2303CC2
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07006 t=112.0908(42E02E7D) ticks=112096 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14700 | B0 a=1 pos=(6.73741,2.76946,1.36332) dir=(-0.66904,0.74322,0.00000) spd=3.49282 col=-1 fld=4
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07018 t=112.2828(42E090C9) ticks=112288 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14712 | B0 a=1 pos=(6.29871,3.49418,1.36332) dir=(-0.42614,0.90465,0.00000) spd=5.26076 col=-1 fld=4
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07041 t=112.6508(42E14D30) ticks=112656 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14735 | B0 a=1 pos=(5.55639,5.95783,1.36332) dir=(0.93032,0.36675,0.00000) spd=5.54786 col=-1 fld=4
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07056 t=112.8907(42E1C80F) ticks=112896 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14750 | B0 a=1 pos=(5.68147,6.29698,1.36332) dir=(-0.93568,0.35284,0.00000) spd=3.16323 col=-1 fld=4
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07084 t=113.3387(42E2AD6B) ticks=113344 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=14778 | B0 a=1 pos=(5.85751,7.43415,1.36332) dir=(-0.15563,0.98782,0.00000) spd=4.93645 col=-1 fld=4
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07091 t=113.4507(42E2E6C2) ticks=113456 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14781 | B0 a=1 pos=(5.87017,7.60764,1.36332) dir=(0.40819,-0.91290,0.00000) spd=2.77808 col=104 fld=4
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07124 t=113.9787(42E3F513) ticks=113984 mode=1 pause=0 score=66500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14782 | B0 a=1 pos=(5.87017,7.61070,0.32577) dir=(0.00000,1.00000,0.00000) spd=0.19177 col=-1 fld=1
+F=07131 t=114.0907(42E42E6A) ticks=114096 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14789 | B0 a=1 pos=(5.87027,7.71728,0.32577) dir=(0.00145,1.00000,0.00000) spd=1.51709 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07134 t=114.1386(42E446FD) ticks=114144 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14792 | B0 a=1 pos=(5.87040,7.80800,0.32577) dir=(0.00126,1.00000,0.00000) spd=2.07604 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07149 t=114.3786(42E4C1DC) ticks=114384 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14807 | B0 a=1 pos=(5.87058,8.65644,0.32577) dir=(-0.00378,0.99999,0.00000) spd=4.79163 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07162 t=114.5866(42E52C59) ticks=114592 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14820 | B0 a=1 pos=(5.38573,9.05791,0.32577) dir=(-0.89984,0.43621,0.00000) spd=3.49205 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07182 t=114.9066(42E5D02D) ticks=114912 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14840 | B0 a=1 pos=(4.34249,9.97053,0.32577) dir=(-0.85301,0.52190,0.00000) spd=4.68309 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07182 t=114.9066(42E5D02D) ticks=114912 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14840 | B0 a=1 pos=(4.34249,9.97053,0.32577) dir=(-0.85301,0.52190,0.00000) spd=4.68309 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07187 t=114.9866(42E5F922) ticks=114992 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14845 | B0 a=1 pos=(4.02634,10.21002,0.32577) dir=(-0.75978,0.65018,0.00000) spd=5.16468 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07187 t=114.9866(42E5F922) ticks=114992 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14845 | B0 a=1 pos=(4.02634,10.21002,0.32577) dir=(-0.75978,0.65018,0.00000) spd=5.16468 col=-1 fld=1
+F=07200 t=115.1946(42E6639F) ticks=115200 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14858 | B0 a=1 pos=(3.12560,10.86515,0.32577) dir=(-0.80321,0.59569,0.00000) spd=5.64780 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07212 t=115.3866(42E6C5EB) ticks=115392 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14870 | B0 a=1 pos=(2.20127,11.51878,0.32577) dir=(-0.81035,0.58594,0.00000) spd=6.15345 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07220 t=115.5145(42E70773) ticks=115520 mode=1 pause=0 score=76500 e9=0 mult=0 tilt=0 nudge=0.000 timers=10 rng=14878 | B0 a=1 pos=(1.48993,11.89523,0.32577) dir=(-0.84323,0.53755,0.00000) spd=6.53695 col=-1 fld=1
+F=07245 t=115.9145(42E7D43C) ticks=115920 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07250 t=115.9945(42E7FD31) ticks=116000 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07261 t=116.1705(42E8574C) ticks=116176 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07273 t=116.3625(42E8B998) ticks=116368 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07287 t=116.5865(42E92C46) ticks=116592 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07304 t=116.8585(42E9B787) ticks=116864 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07310 t=116.9544(42E9E8AD) ticks=116960 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07332 t=117.3064(42EA9CE3) ticks=117312 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07341 t=117.4504(42EAE69C) ticks=117456 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07368 t=117.8824(42EBC3C7) ticks=117888 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=15 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07380 t=118.0744(42EC2613) ticks=118080 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=14 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07400 t=118.3943(42ECC9E7) ticks=118400 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07412 t=118.5863(42ED2C33) ticks=118592 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=14 rng=14903 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07418 t=118.6823(42ED5D59) ticks=118688 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=-2.000 timers=12 rng=14903 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07427 t=118.8263(42EDA712) ticks=118832 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14912 | B0 a=1 pos=(-7.02120,10.22176,0.30000) dir=(-0.00247,1.00000,0.00000) spd=1.70401 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07441 t=119.0503(42EE19C0) ticks=119056 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14926 | B0 a=1 pos=(-7.02058,10.91217,0.30000) dir=(0.00082,1.00000,0.00000) spd=4.25888 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07448 t=119.1623(42EE5317) ticks=119168 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14933 | B0 a=1 pos=(-7.02047,11.46846,0.30000) dir=(-0.00052,1.00000,0.00000) spd=5.49397 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07467 t=119.4663(42EEEEBA) ticks=119472 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14953 | B0 a=1 pos=(-7.01931,11.29944,0.30000) dir=(0.03465,0.99940,0.00000) spd=0.13876 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07467 t=119.4663(42EEEEBA) ticks=119472 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=14 rng=14953 | B0 a=1 pos=(-7.01931,11.29944,0.30000) dir=(0.03465,0.99940,0.00000) spd=0.13876 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07477 t=119.6263(42EF40A4) ticks=119632 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14963 | B0 a=1 pos=(-7.01861,11.48839,0.30000) dir=(0.00271,1.00000,0.00000) spd=2.02463 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07477 t=119.6263(42EF40A4) ticks=119632 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=14 rng=14963 | B0 a=1 pos=(-7.01861,11.48839,0.30000) dir=(0.00271,1.00000,0.00000) spd=2.02463 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07501 t=120.0102(42F0053C) ticks=120016 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=14989 | B0 a=1 pos=(-7.01790,11.65661,0.30000) dir=(-0.00079,1.00000,0.00000) spd=0.06762 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07514 t=120.2182(42F06FB9) ticks=120224 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15011 | B0 a=1 pos=(-7.01787,11.67435,0.30000) dir=(0.00066,-1.00000,0.00000) spd=0.06350 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07543 t=120.6822(42F15D46) ticks=120688 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15069 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07548 t=120.7622(42F1863B) ticks=120768 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15079 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00099,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07582 t=121.3061(42F29CBD) ticks=121312 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15147 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00081,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07590 t=121.4341(42F2DE45) ticks=121440 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15163 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00005,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=07600 t=121.5941(42F3302F) ticks=121600 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=15183 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00077,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07606 t=121.6901(42F36155) ticks=121696 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15195 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07617 t=121.8661(42F3BB70) ticks=121872 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15217 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00012,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07638 t=122.2021(42F46775) ticks=122208 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15259 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00078,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07652 t=122.4260(42F4DA23) ticks=122432 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=15287 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(-0.00027,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07678 t=122.8420(42F5AF1D) ticks=122848 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15339 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07684 t=122.9380(42F5E043) ticks=122944 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15351 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07715 t=123.4340(42F6DE32) ticks=123440 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15413 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00066,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07724 t=123.5780(42F727EB) ticks=123584 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15431 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07737 t=123.7859(42F79268) ticks=123792 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15457 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07749 t=123.9779(42F7F4B4) ticks=123984 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15481 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00076,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07767 t=124.2659(42F88826) ticks=124272 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15517 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07767 t=124.2659(42F88826) ticks=124272 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=15517 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00020,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07782 t=124.5059(42F90305) ticks=124512 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15547 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00110,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07782 t=124.5059(42F90305) ticks=124512 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=15547 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00110,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=07800 t=124.7939(42F99677) ticks=124800 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=15583 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07805 t=124.8739(42F9BF6C) ticks=124880 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15593 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00101,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07812 t=124.9859(42F9F8C3) ticks=124992 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15607 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07840 t=125.4338(42FADE1F) ticks=125440 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15663 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07850 t=125.5938(42FB3009) ticks=125600 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15683 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07883 t=126.1218(42FC3E5A) ticks=126128 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15749 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00027,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07896 t=126.3298(42FCA8D7) ticks=126336 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15775 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07911 t=126.5697(42FD23B6) ticks=126576 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15805 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00032,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07916 t=126.6497(42FD4CAB) ticks=126656 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15815 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00049,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=07936 t=126.9697(42FDF07F) ticks=126976 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15855 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=07944 t=127.0977(42FE3207) ticks=127104 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15871 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00034,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=07969 t=127.4977(42FEFED0) ticks=127504 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15921 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=07980 t=127.6737(42FF58EB) ticks=127680 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=15943 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00092,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08000 t=127.9936(42FFFCBF) ticks=128000 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=15983 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=0472042E
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=08010 t=128.1537(43002759) ticks=128160 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16003 | B0 a=1 pos=(-7.01785,11.67430,0.30000) dir=(0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=08024 t=128.3778(430060B7) ticks=128384 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16031 | B0 a=1 pos=(-7.01785,11.67430,0.30000) dir=(-0.00052,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=08036 t=128.5699(430091E3) ticks=128576 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16055 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(-0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=08042 t=128.6659(4300AA79) ticks=128672 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16067 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=08059 t=128.9380(4300F022) ticks=128944 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16101 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00089,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=08059 t=128.9380(4300F022) ticks=128944 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=16101 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(0.00089,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=08068 t=129.0821(43011503) ticks=129088 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16119 | B0 a=1 pos=(-7.01785,11.67430,0.30000) dir=(0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=08068 t=129.0821(43011503) ticks=129088 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=6 rng=16119 | B0 a=1 pos=(-7.01785,11.67430,0.30000) dir=(0.00011,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=08090 t=129.4342(43016F29) ticks=129440 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16163 | B0 a=1 pos=(-7.01784,11.67430,0.30000) dir=(0.00076,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=08102 t=129.6263(4301A055) ticks=129632 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16187 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(0.00037,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=08129 t=130.0585(43020EF8) ticks=130064 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16241 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(0.00098,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=08144 t=130.2986(43024C6F) ticks=130304 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16271 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=08176 t=130.8108(4302CF8F) ticks=130816 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16335 | B0 a=1 pos=(-7.01784,11.67430,0.30000) dir=(-0.00070,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=08183 t=130.9228(4302EC3E) ticks=130928 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16349 | B0 a=1 pos=(-7.01784,11.67430,0.30000) dir=(-0.00055,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown RIGHT_FLIPPER(0xBF)
+F=08197 t=131.1469(4303259C) ticks=131152 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16377 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08200 t=131.1949(430331E7) ticks=131200 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16383 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(-0.00034,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup RIGHT_FLIPPER(0xBF)
+F=08207 t=131.3070(43034E96) ticks=131312 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16397 | B0 a=1 pos=(-7.01784,11.67430,0.30000) dir=(0.00098,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown LEFT_FLIPPER(0x5A)
+F=08226 t=131.6111(43039C71) ticks=131616 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16435 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(0.00034,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup LEFT_FLIPPER(0x5A)
+F=08239 t=131.8192(4303D1B6) ticks=131824 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=5 rng=16461 | B0 a=1 pos=(-7.01782,11.67430,0.30000) dir=(-0.00027,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT turn3
+F=08263 t=132.2033(4304340E) ticks=132208 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16509 | B0 a=1 pos=(-7.01783,11.67430,0.30000) dir=(-0.00038,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=5DB231B3
+F=08400 t=134.3962(4306656F) ticks=134400 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16783 | B0 a=1 pos=(-7.01785,11.67430,0.30000) dir=(-0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08600 t=137.5975(430998F7) ticks=137600 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17183 | B0 a=1 pos=(-7.01788,11.67430,0.30000) dir=(0.00038,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08800 t=140.7988(430CCC7F) ticks=140800 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17583 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00051,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=09000 t=144.0001(43100007) ticks=144000 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17983 | B0 a=1 pos=(-7.01784,11.67430,0.30000) dir=(-0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=787F2AE2
+F=09200 t=147.2014(4313338F) ticks=147200 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18383 | B0 a=1 pos=(-7.01786,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=09400 t=150.4027(43166717) ticks=150400 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18783 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(-0.00074,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=09600 t=153.6040(43199A9F) ticks=153600 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19183 | B0 a=1 pos=(-7.01787,11.67430,0.30000) dir=(0.00004,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT game_over
+F=09763 t=156.2130(431C368A) ticks=156208 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19509 | B0 a=1 pos=(-7.01789,11.67430,0.30000) dir=(0.00001,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=DB5B4AB5
+F=09800 t=156.8053(431CCE27) ticks=156800 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19583 | B0 a=1 pos=(-7.01790,11.67430,0.30000) dir=(-0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=10000 t=160.0066(432001AF) ticks=160000 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19983 | B0 a=1 pos=(-7.01788,11.67430,0.30000) dir=(0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=314262E6
+F=10200 t=163.2079(43233537) ticks=163200 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20383 | B0 a=1 pos=(-7.01788,11.67430,0.30000) dir=(-0.00015,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT after_game_over
+F=10363 t=165.8169(4325D122) ticks=165808 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20709 | B0 a=1 pos=(-7.01790,11.67430,0.30000) dir=(0.00063,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=DBE1DE37
+FINAL
+F=10363 t=165.8169(4325D122) ticks=165808 mode=1 pause=0 score=86500 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20709 | B0 a=1 pos=(-7.01790,11.67430,0.30000) dir=(0.00063,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=DBE1DE37
+SHUTDOWN frames=10363 rand_calls=20709

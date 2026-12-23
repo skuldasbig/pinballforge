@@ -1,0 +1,2856 @@
+# 4 Spieler, Spiel mit Plunger und Flippern (Punkte > 0), 12 Zuege a 1800 Frames.
+# Endet das Spiel mit Highscore-Eintrag: der Namensdialog wird uebersprungen (Sim-Redirect liefert 0).
+seed 12
+log_interval 200
+crc_interval 1000
+players 4
+start
+step 400 16
+keydown PLUNGER
+step 30 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn1
+keydown PLUNGER
+step 37 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn2
+keydown PLUNGER
+step 44 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn3
+keydown PLUNGER
+step 51 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn4
+keydown PLUNGER
+step 58 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn5
+keydown PLUNGER
+step 65 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn6
+keydown PLUNGER
+step 32 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn7
+keydown PLUNGER
+step 39 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn8
+keydown PLUNGER
+step 46 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn9
+keydown PLUNGER
+step 53 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn10
+keydown PLUNGER
+step 60 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn11
+keydown PLUNGER
+step 67 16
+keyup PLUNGER
+step 60 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 29 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 34 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 16 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 26 16
+keydown RIGHT_FLIPPER
+step 11 16
+keyup RIGHT_FLIPPER
+step 31 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 13 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 18 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 28 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 33 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 15 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 20 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 25 16
+keydown LEFT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+step 30 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 12 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 17 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 22 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 27 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 32 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 14 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 24 16
+keydown RIGHT_FLIPPER
+step 10 16
+keyup RIGHT_FLIPPER
+step 29 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 34 16
+keydown RIGHT_FLIPPER
+step 5 16
+keyup RIGHT_FLIPPER
+step 16 16
+keydown LEFT_FLIPPER
+step 8 16
+keyup LEFT_FLIPPER
+step 21 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 26 16
+keydown LEFT_FLIPPER
+step 14 16
+keyup LEFT_FLIPPER
+step 31 16
+keydown RIGHT_FLIPPER
+step 6 16
+keyup RIGHT_FLIPPER
+step 13 16
+keydown LEFT_FLIPPER
+step 9 16
+keyup LEFT_FLIPPER
+step 18 16
+keydown RIGHT_FLIPPER
+step 12 16
+keyup RIGHT_FLIPPER
+step 23 16
+keydown LEFT_FLIPPER
+step 15 16
+keyup LEFT_FLIPPER
+step 28 16
+keydown RIGHT_FLIPPER
+step 7 16
+keyup RIGHT_FLIPPER
+step 33 16
+keydown LEFT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+step 15 16
+keydown RIGHT_FLIPPER
+step 13 16
+keyup RIGHT_FLIPPER
+step 20 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 5 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 25 16
+keydown RIGHT_FLIPPER
+step 8 16
+keyup RIGHT_FLIPPER
+step 30 16
+keydown LEFT_FLIPPER
+step 11 16
+keyup LEFT_FLIPPER
+step 12 16
+keydown RIGHT_FLIPPER
+step 14 16
+keyup RIGHT_FLIPPER
+step 17 16
+keydown LEFT_FLIPPER
+step 6 16
+keyup LEFT_FLIPPER
+step 22 16
+keydown RIGHT_FLIPPER
+step 9 16
+keyup RIGHT_FLIPPER
+step 27 16
+keydown LEFT_FLIPPER
+step 12 16
+keyup LEFT_FLIPPER
+step 32 16
+keydown RIGHT_FLIPPER
+step 15 16
+keyup RIGHT_FLIPPER
+step 14 16
+keydown LEFT_FLIPPER
+step 7 16
+keyup LEFT_FLIPPER
+step 19 16
+keydown LEFT_FLIPPER
+keydown RIGHT_FLIPPER
+step 10 16
+keyup LEFT_FLIPPER
+keyup RIGHT_FLIPPER
+step 24 16
+keydown LEFT_FLIPPER
+step 13 16
+keyup LEFT_FLIPPER
+step 29 16
+checkpoint turn12
+step 1500 16
+checkpoint game_over
+step 600 16
+checkpoint after_game_over

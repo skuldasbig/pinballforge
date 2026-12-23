@@ -1,0 +1,1411 @@
+# pinball_recomp deterministic sim trace
+INIT seed=1337 vscreen=600x416 table_ok=1
+CMD seed 2027
+CMD players 4
+F=00000 t=0.0000(00000000) ticks=0 mode=3 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD start
+F=00000 t=0.0000(00000000) ticks=0 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=52 rng=187 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=5EA338E3
+F=00100 t=1.6000(3FCCCCD0) ticks=1600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=62 rng=1267 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00200 t=3.2000(404CCCDC) ticks=3200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=51 rng=2353 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00300 t=4.8000(4099998F) ticks=4800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=65 rng=3610 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,-0.80000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00376 t=6.0160(40C082E7) ticks=6016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=3788 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=00400 t=6.4000(40CCCC97) ticks=6400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=3812 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02120,10.98316,0.30000) dir=(0.00295,1.00000,0.00000) spd=4.43704 col=-1 fld=1
+CMD keydown PLUNGER(0x20)
+F=00400 t=6.4000(40CCCC97) ticks=6400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3812 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02120,10.98316,0.30000) dir=(0.00295,1.00000,0.00000) spd=4.43704 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=00440 t=7.0400(40E14767) ticks=7040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3854 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01651,11.66515,0.30000) dir=(0.00239,-1.00000,0.00000) spd=1.47259 col=-1 fld=1
+F=00500 t=8.0000(40FFFF9F) ticks=8000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=3952 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01575,11.67430,0.30000) dir=(0.00050,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=7DF75498
+CMD keydown NUDGE_LEFT(0x58)
+F=00500 t=8.0000(40FFFF9F) ticks=8000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=3952 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01575,11.67430,0.30000) dir=(-0.91665,0.39968,0.00000) spd=1.09089 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00502 t=8.0320(410082E2) ticks=8032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=12 rng=3955 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03945,11.66385,0.30000) dir=(0.33184,-0.94333,0.00000) spd=0.81269 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00506 t=8.0960(41018906) ticks=8096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=12 rng=3959 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02241,11.64577,0.30000) dir=(0.92831,0.37180,0.00000) spd=1.36236 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00508 t=8.1280(41020C18) ticks=8128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=12 rng=3961 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98209,11.67109,0.30000) dir=(0.55569,0.83139,0.00000) spd=0.46455 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00512 t=8.1920(4103123C) ticks=8192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=12 rng=3967 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97254,11.67469,0.30000) dir=(0.21282,0.97709,0.00000) spd=0.36164 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00514 t=8.2240(4103954E) ticks=8224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=12 rng=3970 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97127,11.66942,0.30000) dir=(0.06709,-0.99775,0.00000) spd=0.58335 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00518 t=8.2880(41049B72) ticks=8288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=12 rng=3974 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96881,11.66305,0.30000) dir=(-0.81307,0.58217,0.00000) spd=1.18315 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00520 t=8.3200(41051E84) ticks=8320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=12 rng=3977 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99351,11.66736,0.30000) dir=(0.38137,-0.92442,0.00000) spd=0.96073 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00524 t=8.3839(410624A8) ticks=8384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=12 rng=3981 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97018,11.64156,0.30000) dir=(0.96203,0.27295,0.00000) spd=1.41639 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00526 t=8.4159(4106A7BA) ticks=8416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=12 rng=3983 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92676,11.66306,0.30000) dir=(0.79886,0.60151,0.00000) spd=0.44397 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00530 t=8.4799(4107ADDE) ticks=8480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=12 rng=3988 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91057,11.66936,0.30000) dir=(0.35145,0.93621,0.00000) spd=0.55738 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00532 t=8.5119(410830F0) ticks=8512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=12 rng=3991 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90662,11.66918,0.30000) dir=(0.14670,-0.98918,0.00000) spd=0.68299 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00536 t=8.5759(41093714) ticks=8576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=12 rng=3995 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90022,11.65687,0.30000) dir=(-0.83372,0.55218,0.00000) spd=1.08009 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00538 t=8.6079(4109BA26) ticks=8608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=13 rng=3998 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92551,11.66861,0.30000) dir=(0.36309,-0.93175,0.00000) spd=1.19782 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00542 t=8.6719(410AC04A) ticks=8672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=13 rng=4002 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89800,11.62834,0.30000) dir=(0.99366,0.11239,0.00000) spd=1.43744 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00544 t=8.7039(410B435C) ticks=8704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=13 rng=4004 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85250,11.64268,0.30000) dir=(0.99466,0.10316,0.00000) spd=0.42115 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00548 t=8.7679(410C4980) ticks=8768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=13 rng=4009 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82615,11.67440,0.30000) dir=(0.97502,0.22211,0.00000) spd=0.23570 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00550 t=8.7999(410CCC92) ticks=8800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=13 rng=4012 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82131,11.67346,0.30000) dir=(0.29884,-0.95430,0.00000) spd=0.48488 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00554 t=8.8639(410DD2B6) ticks=8864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=13 rng=4016 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.81209,11.67467,0.30000) dir=(-0.72825,0.68531,0.00000) spd=1.17695 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00556 t=8.8959(410E55C8) ticks=8896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=13 rng=4019 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82910,11.65851,0.30000) dir=(0.45534,-0.89032,0.00000) spd=1.03775 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00560 t=8.9599(410F5BEC) ticks=8960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=13 rng=4023 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.80046,11.63050,0.30000) dir=(0.89551,0.44504,0.00000) spd=0.86168 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00562 t=8.9919(410FDEFE) ticks=8992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=13 rng=4025 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.81156,11.64773,0.30000) dir=(-0.99542,0.09561,0.00000) spd=1.37350 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00566 t=9.0559(4110E522) ticks=9056 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=13 rng=4030 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89349,11.66653,0.30000) dir=(-0.98893,-0.14841,0.00000) spd=0.98717 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00568 t=9.0879(41116834) ticks=9088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=13 rng=4032 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92463,11.67106,0.30000) dir=(-0.96536,-0.26093,0.00000) spd=1.00657 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00572 t=9.1519(41126E58) ticks=9152 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=13 rng=4037 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98303,11.67220,0.30000) dir=(-0.97318,0.23006,0.00000) spd=1.85940 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00574 t=9.1839(4112F16A) ticks=9184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=13 rng=4040 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03254,11.66383,0.30000) dir=(-0.52129,-0.85338,0.00000) spd=0.96604 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00578 t=9.2479(4113F78E) ticks=9248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=13 rng=4044 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06444,11.64207,0.30000) dir=(0.74608,0.66585,0.00000) spd=0.67509 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00580 t=9.2799(41147AA0) ticks=9280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=13 rng=4046 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04840,11.66559,0.30000) dir=(-0.83472,0.55068,0.00000) spd=0.59846 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00584 t=9.3439(411580C4) ticks=9344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=13 rng=4051 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07066,11.66475,0.30000) dir=(-0.52871,0.84880,0.00000) spd=0.54957 col=-1 fld=1
+F=00586 t=9.3759(411603D6) ticks=9376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=8 rng=4054 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07776,11.67221,0.30000) dir=(-0.69377,-0.72019,0.00000) spd=0.22700 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00586 t=9.3759(411603D6) ticks=9376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=8 rng=4054 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07776,11.67221,0.30000) dir=(-0.23095,-0.97297,0.00000) spd=0.68192 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00590 t=9.4399(411709FA) ticks=9440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=6 rng=4058 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08780,11.66067,0.30000) dir=(-0.82160,0.57007,0.00000) spd=0.19010 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00592 t=9.4719(41178D0C) ticks=9472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=6 rng=4060 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09279,11.67332,0.30000) dir=(-0.30233,0.95320,0.00000) spd=0.51469 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00596 t=9.5359(41189330) ticks=9536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=7 rng=4065 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09589,8.01807,0.30000) dir=(-0.00104,-1.00000,0.00000) spd=58.85239 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00598 t=9.5679(41191642) ticks=9568 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=7 rng=4067 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10045,6.15302,0.30000) dir=(-0.00318,-0.99999,0.00000) spd=58.09368 col=-1 fld=1
+F=00600 t=9.5999(41199954) ticks=9600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.800 timers=7 rng=4069 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10448,4.31214,0.30000) dir=(-0.00233,-1.00000,0.00000) spd=57.33941 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00602 t=9.6319(411A1C66) ticks=9632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=7 rng=4071 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10626,2.49528,0.30000) dir=(-0.00019,-1.00000,0.00000) spd=56.58994 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00604 t=9.6639(411A9F78) ticks=9664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=7 rng=4073 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10621,0.70228,0.30000) dir=(0.00022,-1.00000,0.00000) spd=55.84541 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00608 t=9.7279(411BA59C) ticks=9728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=6 rng=4077 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10201,-2.81274,0.30000) dir=(0.00126,-1.00000,0.00000) spd=54.37065 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00610 t=9.7599(411C28AE) ticks=9760 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=5 rng=4079 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10046,-4.53506,0.30000) dir=(0.00136,-1.00000,0.00000) spd=53.64031 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00614 t=9.8239(411D2ED2) ticks=9824 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=5 rng=4083 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.60170,-7.66541,0.30000) dir=(0.29479,-0.95556,0.00000) spd=47.39637 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00616 t=9.8559(411DB1E4) ticks=9856 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=5 rng=4085 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-5.97024,-8.92623,0.30000) dir=(0.53853,-0.84261,0.00000) spd=42.88070 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00620 t=9.9199(411EB808) ticks=9920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=5 rng=4089 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-4.23293,-10.75864,0.30000) dir=(0.74636,-0.66555,0.00000) spd=38.40237 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00622 t=9.9519(411F3B1A) ticks=9952 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=5 rng=4091 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.25290,-11.33389,0.30000) dir=(0.90562,-0.42408,0.00000) spd=34.76230 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=00626 t=10.0159(4120413E) ticks=10016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=5 rng=4095 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-1.26067,-12.00799,0.30000) dir=(0.98842,-0.15171,0.00000) spd=31.19747 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=00628 t=10.0479(4120C450) ticks=10048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=5 rng=4097 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-0.27982,-12.14952,0.30000) dir=(0.99018,-0.13983,0.00000) spd=30.89490 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=00632 t=10.1119(4121CA74) ticks=10112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=5 rng=4101 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(1.53631,-12.00290,0.30000) dir=(0.97165,0.23642,0.00000) spd=27.37272 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=00634 t=10.1439(41224D86) ticks=10144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=5 rng=4103 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(2.38161,-11.78506,0.30000) dir=(0.88547,0.46471,0.00000) spd=25.37755 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=00638 t=10.2079(412353AA) ticks=10208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=5 rng=4107 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(1.93625,-11.91731,0.30000) dir=(-0.95432,-0.29878,0.00000) spd=18.76085 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=00640 t=10.2399(4123D6BC) ticks=10240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=5 rng=4109 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(1.36888,-12.06282,0.30000) dir=(-0.99485,-0.10133,0.00000) spd=17.50479 col=-1 fld=1
+F=00700 t=11.1999(413332D8) ticks=11200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4169 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(2.49186,-11.71192,0.30000) dir=(-0.67697,0.73601,0.00000) spd=1.84154 col=-1 fld=1
+F=00800 t=12.7999(414CCC5C) ticks=12800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4269 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-0.58857,-6.81462,0.30000) dir=(-0.94601,0.32413,0.00000) spd=4.49825 col=-1 fld=1
+F=00900 t=14.3999(416665E0) ticks=14400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4369 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(3.46472,-3.34852,0.30000) dir=(-0.81614,0.57785,0.00000) spd=0.47895 col=-1 fld=1
+F=01000 t=15.9999(417FFF64) ticks=16000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4469 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(0.12959,5.05628,0.30000) dir=(-0.18296,0.98312,0.00000) spd=12.64031 col=-1 fld=1 | vscreen_crc=C9ECA119
+F=01100 t=17.5999(418CCCA6) ticks=17600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4569 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(5.67478,9.08437,0.30000) dir=(0.87455,-0.48493,0.00000) spd=0.51879 col=-1 fld=1
+F=01200 t=19.2000(4199999A) ticks=19200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4669 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(2.06471,11.59174,0.30000) dir=(-0.90161,0.43255,0.00000) spd=5.19217 col=-1 fld=1
+F=01238 t=19.8080(419E76D8) ticks=19808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=01300 t=20.8001(41A6668E) ticks=20800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CHECKPOINT ball1_lost
+F=01344 t=21.5041(41AC086A) ticks=21504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=47CE2FFA
+CMD keydown PLUNGER(0x20)
+F=01344 t=21.5041(41AC086A) ticks=21504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=2 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=01384 t=22.1441(41B12732) ticks=22144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=13 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=01400 t=22.4002(41B33382) ticks=22400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=01411 t=22.5762(41B49BF9) ticks=22576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=4707 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01444 t=23.1042(41B8D55E) ticks=23104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=4741 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02403,11.63804,0.30000) dir=(-0.37181,-0.92831,0.00000) spd=2.70108 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01446 t=23.1362(41B916E8) ticks=23136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=12 rng=4743 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05599,11.56738,0.30000) dir=(0.00062,-1.00000,0.00000) spd=2.60849 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01450 t=23.2002(41B999FC) ticks=23200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=12 rng=4747 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05610,11.43235,0.30000) dir=(0.60546,-0.79588,0.00000) spd=1.64831 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01452 t=23.2322(41B9DB86) ticks=23232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=12 rng=4749 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02423,11.39977,0.30000) dir=(-0.00381,-0.99999,0.00000) spd=1.42055 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01456 t=23.2962(41BA5E9A) ticks=23296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=12 rng=4753 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02467,11.34017,0.30000) dir=(-0.04857,-0.99882,0.00000) spd=0.13920 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01458 t=23.3282(41BAA024) ticks=23328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=12 rng=4755 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02489,11.34494,0.30000) dir=(-0.02737,-0.99963,0.00000) spd=0.25532 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01462 t=23.3922(41BB2338) ticks=23392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=12 rng=4759 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02535,11.35932,0.30000) dir=(-0.70547,0.70874,0.00000) spd=1.42709 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01464 t=23.4242(41BB64C2) ticks=23424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=12 rng=4761 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05739,11.40072,0.30000) dir=(-0.00081,1.00000,0.00000) spd=0.88790 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01468 t=23.4882(41BBE7D6) ticks=23488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=12 rng=4765 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05741,11.48768,0.30000) dir=(0.42315,0.90606,0.00000) spd=2.36187 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01470 t=23.5202(41BC2960) ticks=23520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=12 rng=4767 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02551,11.56503,0.30000) dir=(-0.00230,1.00000,0.00000) spd=2.00925 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01474 t=23.5842(41BCAC74) ticks=23584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=12 rng=4772 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02572,11.65548,0.30000) dir=(-0.00045,-1.00000,0.00000) spd=0.58587 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01476 t=23.6162(41BCEDFE) ticks=23616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=12 rng=4774 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02574,11.64602,0.30000) dir=(-0.00101,-1.00000,0.00000) spd=0.69920 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01480 t=23.6802(41BD7112) ticks=23680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=12 rng=4778 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02579,11.63221,0.30000) dir=(-0.86788,0.49678,0.00000) spd=1.15365 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01482 t=23.7122(41BDB29C) ticks=23712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=13 rng=4780 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05770,11.65966,0.30000) dir=(0.01039,0.99995,0.00000) spd=0.45240 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01486 t=23.7762(41BE35B0) ticks=23776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=13 rng=4785 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05745,11.66678,0.30000) dir=(0.90576,0.42378,0.00000) spd=1.10758 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01488 t=23.8082(41BE773A) ticks=23808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=13 rng=4788 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03088,11.66872,0.30000) dir=(-0.33392,-0.94260,0.00000) spd=0.83260 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01492 t=23.8722(41BEFA4E) ticks=23872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=13 rng=4792 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04845,11.64947,0.30000) dir=(-0.48778,0.87297,0.00000) spd=0.55969 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01494 t=23.9042(41BF3BD8) ticks=23904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=13 rng=4794 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05713,11.67423,0.30000) dir=(-0.59272,0.80541,0.00000) spd=0.45741 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01498 t=23.9682(41BFBEEC) ticks=23968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=13 rng=4799 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06678,11.67418,0.30000) dir=(-0.83076,0.55663,0.00000) spd=1.38163 col=-1 fld=1
+F=01500 t=24.0002(41C00076) ticks=24000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=13 rng=4802 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09194,11.65779,0.30000) dir=(-0.86170,-0.50742,0.00000) spd=0.90046 col=-1 fld=1 | vscreen_crc=B90967BD
+CMD keyup NUDGE_LEFT(0x58)
+F=01500 t=24.0002(41C00076) ticks=24000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=13 rng=4802 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09194,11.65779,0.30000) dir=(0.22800,-0.97366,0.00000) spd=0.98280 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01504 t=24.0642(41C0838A) ticks=24064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=13 rng=4806 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07765,11.62763,0.30000) dir=(0.96763,0.25237,0.00000) spd=1.26277 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01506 t=24.0962(41C0C514) ticks=24096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=13 rng=4808 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03873,11.64697,0.30000) dir=(0.73063,0.68277,0.00000) spd=0.29230 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01510 t=24.1602(41C14828) ticks=24160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=13 rng=4813 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02678,11.66718,0.30000) dir=(0.99694,0.07821,0.00000) spd=0.10876 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01512 t=24.1922(41C189B2) ticks=24192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=13 rng=4816 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02354,11.67412,0.30000) dir=(0.07915,-0.99686,0.00000) spd=0.70492 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01516 t=24.2562(41C20CC6) ticks=24256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=13 rng=4820 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02002,11.66009,0.30000) dir=(-0.85647,0.51620,0.00000) spd=1.10356 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01518 t=24.2882(41C24E50) ticks=24288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=13 rng=4823 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04576,11.66695,0.30000) dir=(0.33418,-0.94251,0.00000) spd=1.17961 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01522 t=24.3522(41C2D164) ticks=24352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=13 rng=4827 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02062,11.62695,0.30000) dir=(0.99298,0.11832,0.00000) spd=1.40108 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01524 t=24.3842(41C312EE) ticks=24384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=13 rng=4829 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97633,11.64143,0.30000) dir=(0.99228,0.12400,0.00000) spd=0.38423 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01528 t=24.4482(41C39602) ticks=24448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=13 rng=4834 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95214,11.67495,0.30000) dir=(0.96397,0.26603,0.00000) spd=0.21397 col=-1 fld=1
+F=01530 t=24.4802(41C3D78C) ticks=24480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=8 rng=4837 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94809,11.67318,0.30000) dir=(0.95436,0.29865,0.00000) spd=0.13202 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01530 t=24.4802(41C3D78C) ticks=24480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=8 rng=4837 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94809,11.67318,0.30000) dir=(0.26386,-0.96456,0.00000) spd=0.47749 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01534 t=24.5443(41C45AA0) ticks=24544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=6 rng=4841 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94002,11.67453,0.30000) dir=(0.37729,0.92610,0.00000) spd=0.33334 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01536 t=24.5763(41C49C2A) ticks=24576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=7 rng=4844 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93785,9.81531,0.30000) dir=(0.00157,-1.00000,0.00000) spd=59.61629 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01540 t=24.6403(41C51F3E) ticks=24640 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=7 rng=4848 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93234,6.06088,0.30000) dir=(0.00191,-1.00000,0.00000) spd=58.09348 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01542 t=24.6723(41C560C8) ticks=24672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=7 rng=4850 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93013,4.22000,0.30000) dir=(0.00163,-1.00000,0.00000) spd=57.33932 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01546 t=24.7363(41C5E3DC) ticks=24736 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=7 rng=4854 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92105,0.61014,0.30000) dir=(0.00192,-1.00000,0.00000) spd=55.84551 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01548 t=24.7683(41C62566) ticks=24768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=6 rng=4856 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91848,-1.15915,0.30000) dir=(0.00083,-1.00000,0.00000) spd=55.10566 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01552 t=24.8323(41C6A87A) ticks=24832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=6 rng=4860 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91545,-4.62720,0.30000) dir=(0.00037,-1.00000,0.00000) spd=53.64027 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01554 t=24.8643(41C6EA04) ticks=24864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=5 rng=4862 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91209,-6.32627,0.30000) dir=(0.00208,-1.00000,0.00000) spd=52.91470 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01558 t=24.9283(41C76D18) ticks=24928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=5 rng=4866 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.90416,-9.07278,0.30000) dir=(0.42350,-0.90590,0.00000) spd=44.74079 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01560 t=24.9603(41C7AEA2) ticks=24960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=5 rng=4868 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.07459,-10.07466,0.30000) dir=(0.73441,-0.67870,0.00000) spd=39.09002 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01564 t=25.0243(41C831B6) ticks=25024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=5 rng=4872 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.15486,-11.44351,0.30000) dir=(0.87894,-0.47694,0.00000) spd=35.41796 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01566 t=25.0563(41C87340) ticks=25056 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=5 rng=4874 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-2.14657,-11.82522,0.30000) dir=(0.95446,-0.29835,0.00000) spd=33.11559 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=01570 t=25.1203(41C8F654) ticks=25120 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=5 rng=4878 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-0.18102,-12.13341,0.30000) dir=(0.99898,-0.04509,0.00000) spd=30.19709 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=01572 t=25.1523(41C937DE) ticks=25152 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=5 rng=4880 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(0.77641,-12.15856,0.30000) dir=(0.99156,0.12962,0.00000) spd=28.48503 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=01576 t=25.2163(41C9BAF2) ticks=25216 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=5 rng=4884 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(2.45900,-11.71575,0.30000) dir=(0.93321,0.35933,0.00000) spd=26.42494 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=01578 t=25.2483(41C9FC7C) ticks=25248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=5 rng=4886 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(2.44136,-11.71473,0.30000) dir=(-0.97490,-0.22263,0.00000) spd=18.19114 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=01582 t=25.3123(41CA7F90) ticks=25312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=5 rng=4890 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(1.31579,-11.94127,0.30000) dir=(-0.98338,-0.18155,0.00000) spd=17.81843 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=01584 t=25.3443(41CAC11A) ticks=25344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=5 rng=4892 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(0.75801,-12.03510,0.30000) dir=(-0.98703,-0.16055,0.00000) spd=17.63479 col=-1 fld=1
+F=01600 t=25.6003(41CCCD6A) ticks=25600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=4908 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-2.45466,-11.72400,0.30000) dir=(0.97881,-0.20476,0.00000) spd=10.53948 col=-1 fld=1
+F=01700 t=27.2004(41D99A5E) ticks=27200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=5008 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-0.97164,-11.06367,0.30000) dir=(0.96790,0.25132,0.00000) spd=5.67278 col=-1 fld=1
+F=01800 t=28.8004(41E66752) ticks=28800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=5108 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(0.03610,-5.55997,0.30000) dir=(-0.02365,0.99972,0.00000) spd=10.66777 col=-1 fld=1
+F=01900 t=30.4005(41F33446) ticks=30400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=5208 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-1.41152,-4.39099,0.30000) dir=(-0.86470,0.50228,0.00000) spd=3.70279 col=-1 fld=1
+F=02000 t=32.0006(4200009D) ticks=32000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=5 rng=5308 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(2.06982,7.29920,0.30000) dir=(0.24253,0.97014,0.00000) spd=14.61140 col=-1 fld=1 | vscreen_crc=39A98F13
+F=02036 t=32.5766(42024E65) ticks=32576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=5344 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02100 t=33.6005(420666E5) ticks=33600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=5344 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02200 t=35.2004(420CCD2D) ticks=35200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=5344 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02209 t=35.3444(420D609F) ticks=35344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=5344 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CHECKPOINT ball2_lost
+F=02288 t=36.6083(42126EDD) ticks=36608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=5426 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01373,11.67077,0.30000) dir=(0.00556,-0.99998,0.00000) spd=0.70479 col=-1 fld=1 | vscreen_crc=DAF9FA5F
+CMD keydown PLUNGER(0x20)
+F=02288 t=36.6083(42126EDD) ticks=36608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=5426 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01373,11.67077,0.30000) dir=(0.00556,-0.99998,0.00000) spd=0.70479 col=-1 fld=1
+F=02300 t=36.8003(42133375) ticks=36800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=5442 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01313,11.67377,0.30000) dir=(0.00331,-0.99999,0.00000) spd=0.07993 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=02328 t=37.2482(4214FE2D) ticks=37248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=5498 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01313,11.67430,0.30000) dir=(-0.00066,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02388 t=38.2081(4218D525) ticks=38208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=17 rng=5559 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96616,-1.32098,0.30000) dir=(-0.12993,-0.99152,0.00000) spd=6.46656 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02390 t=38.2401(4218F5E9) ticks=38240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=17 rng=5561 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99264,-1.51598,0.30000) dir=(0.02740,-0.99962,0.00000) spd=6.49028 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02394 t=38.3041(42193771) ticks=38304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=17 rng=5565 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98138,-1.89731,0.30000) dir=(0.22244,-0.97495,0.00000) spd=5.27392 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02396 t=38.3361(42195835) ticks=38336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=17 rng=5567 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94402,-2.05186,0.30000) dir=(0.03240,-0.99947,0.00000) spd=5.22876 col=-1 fld=1
+F=02400 t=38.4001(421999BD) ticks=38400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=17 rng=5571 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93360,-2.35307,0.30000) dir=(0.03739,-0.99930,0.00000) spd=4.39911 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02400 t=38.4001(421999BD) ticks=38400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=17 rng=5571 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93360,-2.35307,0.30000) dir=(0.04218,-0.99911,0.00000) spd=3.89950 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02402 t=38.4321(4219BA81) ticks=38432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=17 rng=5573 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92823,-2.46795,0.30000) dir=(0.04250,-0.99910,0.00000) spd=3.99182 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02406 t=38.4961(4219FC09) ticks=38496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=17 rng=5577 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91749,-2.69058,0.30000) dir=(-0.29832,-0.95447,0.00000) spd=2.80157 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02408 t=38.5281(421A1CCD) ticks=38528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=17 rng=5579 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94400,-2.76654,0.30000) dir=(0.06287,-0.99802,0.00000) spd=2.77948 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02412 t=38.5921(421A5E55) ticks=38592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=17 rng=5583 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93345,-2.91207,0.30000) dir=(0.61811,-0.78609,0.00000) spd=1.87668 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02414 t=38.6241(421A7F19) ticks=38624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=17 rng=5585 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89642,-2.94986,0.30000) dir=(0.09819,-0.99517,0.00000) spd=1.59058 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02418 t=38.6881(421AC0A1) ticks=38688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=17 rng=5589 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88658,-3.01977,0.30000) dir=(0.45342,-0.89130,0.00000) spd=0.33582 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02420 t=38.7201(421AE165) ticks=38720 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=17 rng=5591 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88172,-3.02011,0.30000) dir=(0.34316,-0.93928,0.00000) spd=0.44128 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02424 t=38.7841(421B22ED) ticks=38784 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=17 rng=5595 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87210,-3.01584,0.30000) dir=(-0.70553,0.70868,0.00000) spd=1.20535 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02426 t=38.8161(421B43B1) ticks=38816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=18 rng=5597 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89919,-2.97944,0.30000) dir=(0.20656,0.97843,0.00000) spd=0.74780 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02430 t=38.8801(421B8539) ticks=38880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=18 rng=5601 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88951,-2.90240,0.30000) dir=(0.50072,0.86561,0.00000) spd=2.29407 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02432 t=38.9121(421BA5FD) ticks=38912 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=18 rng=5603 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85295,-2.82997,0.30000) dir=(0.07506,0.99718,0.00000) spd=1.86125 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02436 t=38.9761(421BE785) ticks=38976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=18 rng=5607 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.84420,-2.68154,0.30000) dir=(0.04338,0.99906,0.00000) spd=3.09868 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02438 t=39.0081(421C0849) ticks=39008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=18 rng=5609 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83985,-2.57376,0.30000) dir=(0.04518,0.99898,0.00000) spd=2.96193 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02442 t=39.0721(421C49D1) ticks=39072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=18 rng=5613 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83133,-2.35531,0.30000) dir=(-0.20399,0.97897,0.00000) spd=4.27450 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02444 t=39.1041(421C6A95) ticks=39104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=18 rng=5615 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85901,-2.21285,0.30000) dir=(0.03406,0.99942,0.00000) spd=4.04316 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02448 t=39.1681(421CAC1D) ticks=39168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=18 rng=5619 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85005,-1.92572,0.30000) dir=(0.21281,0.97709,0.00000) spd=5.37589 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02450 t=39.2001(421CCCE1) ticks=39200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=18 rng=5621 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.81366,-1.74924,0.30000) dir=(0.02575,0.99967,0.00000) spd=5.10380 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02454 t=39.2641(421D0E69) ticks=39264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=18 rng=5625 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.80597,-1.39473,0.30000) dir=(0.01964,0.99981,0.00000) spd=6.30174 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02456 t=39.2961(421D2F2D) ticks=39296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=18 rng=5627 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.80179,-1.18488,0.30000) dir=(0.02180,0.99976,0.00000) spd=6.14465 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02460 t=39.3601(421D70B5) ticks=39360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=18 rng=5631 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.79384,-0.76427,0.30000) dir=(-0.11848,0.99296,0.00000) spd=7.38032 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02462 t=39.3921(421D9179) ticks=39392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=14 rng=5633 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82164,-0.52169,0.30000) dir=(0.01928,0.99981,0.00000) spd=7.16577 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02466 t=39.4561(421DD301) ticks=39456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=5637 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82582,-0.04264,0.30000) dir=(-0.14926,0.98880,0.00000) spd=7.33882 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02468 t=39.4881(421DF3C5) ticks=39488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=5639 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86057,0.19765,0.30000) dir=(-0.28199,0.95942,0.00000) spd=7.39321 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02472 t=39.5521(421E354D) ticks=39552 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=5643 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99322,0.67858,0.30000) dir=(-0.24191,0.97030,0.00000) spd=8.51925 col=-1 fld=1
+F=02474 t=39.5840(421E5611) ticks=39584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=5645 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05867,0.95103,0.30000) dir=(-0.23175,0.97278,0.00000) spd=8.83690 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02474 t=39.5840(421E5611) ticks=39584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=5645 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05867,0.95103,0.30000) dir=(-0.24522,0.96947,0.00000) spd=8.35132 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02478 t=39.6480(421E9799) ticks=39648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=5649 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.18799,1.49565,0.30000) dir=(-0.22432,0.97451,0.00000) spd=8.98560 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02480 t=39.6800(421EB85D) ticks=39680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=5651 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.18589,1.76558,0.30000) dir=(0.13801,0.99043,0.00000) spd=8.30356 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02484 t=39.7440(421EF9E5) ticks=39744 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=5655 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.11307,2.31831,0.30000) dir=(0.12710,0.99189,0.00000) spd=8.95538 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02486 t=39.7760(421F1AA9) ticks=39776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=5657 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07682,2.61039,0.30000) dir=(0.12223,0.99250,0.00000) spd=9.27849 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02490 t=39.8400(421F5C31) ticks=39840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=5661 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00505,3.22565,0.30000) dir=(0.11122,0.99380,0.00000) spd=9.91654 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02492 t=39.8720(421F7CF5) ticks=39872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=5663 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97016,3.54869,0.30000) dir=(0.10584,0.99438,0.00000) spd=10.23245 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02496 t=39.9360(421FBE7D) ticks=39936 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=5667 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89897,4.21732,0.30000) dir=(0.88979,-0.45637,0.00000) spd=9.02772 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02498 t=39.9680(421FDF41) ticks=39968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=5669 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.64324,4.09531,0.30000) dir=(0.90680,-0.42155,0.00000) spd=8.80244 col=-1 fld=1
+F=02500 t=40.0000(42200005) ticks=40000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.608 timers=4 rng=5671 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.55350,4.24241,0.30000) dir=(0.47878,0.87794,0.00000) spd=5.57290 col=-1 fld=1 | vscreen_crc=BEC95CBC
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02502 t=40.0320(422020C9) ticks=40032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=5673 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.46878,4.40741,0.30000) dir=(0.44960,0.89323,0.00000) spd=5.87117 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02504 t=40.0640(4220418D) ticks=40064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=5675 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.32293,4.44263,0.30000) dir=(0.99690,-0.07866,0.00000) spd=5.27032 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02508 t=40.1280(42208315) ticks=40128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=5679 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.99025,4.44689,0.30000) dir=(0.99766,0.06837,0.00000) spd=5.17928 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02510 t=40.1600(4220A3D9) ticks=40160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=5681 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.82567,4.46737,0.30000) dir=(0.98991,0.14170,0.00000) spd=5.18557 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=02514 t=40.2240(4220E561) ticks=40224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=5685 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.49951,4.54460,0.30000) dir=(0.95950,0.28171,0.00000) spd=5.28496 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=02516 t=40.2560(42210625) ticks=40256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=5687 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.33803,4.60121,0.30000) dir=(0.93800,0.34664,0.00000) spd=5.37231 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=02520 t=40.3200(422147AD) ticks=40320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=5691 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.01803,4.75003,0.30000) dir=(0.88623,0.46325,0.00000) spd=5.61672 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=02522 t=40.3520(42216871) ticks=40352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=5693 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.85930,4.84209,0.30000) dir=(0.85784,0.51391,0.00000) spd=5.77575 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=02526 t=40.4160(4221A9F9) ticks=40416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=5697 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.54383,5.06112,0.30000) dir=(0.79918,0.60109,0.00000) spd=6.14523 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=02528 t=40.4480(4221CABD) ticks=40448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=5699 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.38729,5.18795,0.30000) dir=(0.76938,0.63880,0.00000) spd=6.34497 col=-1 fld=1
+F=02589 t=41.4239(4225B217) ticks=41424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=5760 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02600 t=41.5999(4226664D) ticks=41600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=5760 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02700 t=43.1998(422CCC95) ticks=43200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=5760 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02762 t=44.1917(4230C451) ticks=44192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=5760 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=02800 t=44.7997(423332DD) ticks=44800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=5799 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02034,11.44557,0.30000) dir=(0.00560,-0.99998,0.00000) spd=2.00693 col=-1 fld=1
+F=02900 t=46.3996(42399925) ticks=46400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=5952 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01505,11.67430,0.30000) dir=(0.00057,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=03000 t=47.9994(423FFF6D) ticks=48000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=6152 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01505,11.67430,0.30000) dir=(0.00077,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=36ED3833
+F=03100 t=49.5993(424665B5) ticks=49600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6352 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01505,11.67430,0.30000) dir=(-0.00024,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=03200 t=51.1992(424CCBFD) ticks=51200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6552 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01503,11.67430,0.30000) dir=(0.00008,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball3_lost
+F=03232 t=51.7112(424ED83D) ticks=51712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=6616 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01502,11.67430,0.30000) dir=(-0.00050,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=BE5CA5B3
+CMD keydown PLUNGER(0x20)
+F=03232 t=51.7112(424ED83D) ticks=51712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6616 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01502,11.67430,0.30000) dir=(-0.00050,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=03272 t=52.3511(4251678D) ticks=52352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=6696 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01503,11.67430,0.30000) dir=(0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=03300 t=52.7991(42533245) ticks=52800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=6725 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02077,4.14995,0.30000) dir=(0.00443,-0.99999,0.00000) spd=13.75618 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03332 t=53.3111(42553E85) ticks=53312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=6757 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99201,-0.96551,0.30000) dir=(-0.15649,-0.98768,0.00000) spd=6.14909 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03334 t=53.3431(42555F49) ticks=53344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=6759 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02275,-1.14973,0.30000) dir=(0.00715,-0.99997,0.00000) spd=6.15175 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03338 t=53.4070(4255A0D1) ticks=53408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=6763 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01957,-1.50971,0.30000) dir=(0.21352,-0.97694,0.00000) spd=4.92336 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03340 t=53.4390(4255C195) ticks=53440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=6765 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98620,-1.65369,0.30000) dir=(0.00909,-0.99996,0.00000) spd=4.89636 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03344 t=53.5030(4256031D) ticks=53504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=6769 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98279,-1.93396,0.30000) dir=(0.01575,-0.99988,0.00000) spd=3.57083 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03346 t=53.5350(425623E1) ticks=53536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=6771 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98094,-2.03847,0.30000) dir=(0.01611,-0.99987,0.00000) spd=3.66512 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03350 t=53.5990(42566569) ticks=53600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=6775 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97692,-2.24055,0.30000) dir=(-0.36784,-0.92989,0.00000) spd=2.53208 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03352 t=53.6310(4256862D) ticks=53632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=6777 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00647,-2.30634,0.30000) dir=(0.03174,-0.99950,0.00000) spd=2.45782 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03356 t=53.6950(4256C7B5) ticks=53696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=6781 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00113,-2.43172,0.30000) dir=(0.68217,-0.73120,0.00000) spd=1.58901 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03358 t=53.7270(4256E879) ticks=53728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=6783 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96668,-2.45953,0.30000) dir=(0.05799,-0.99832,0.00000) spd=1.27367 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03362 t=53.7910(42572A01) ticks=53792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=6787 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96214,-2.50967,0.30000) dir=(0.99351,0.11375,0.00000) spd=0.07099 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03364 t=53.8230(42574AC5) ticks=53824 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=6789 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95989,-2.50022,0.30000) dir=(0.54193,-0.84042,0.00000) spd=0.12976 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03368 t=53.8870(42578C4D) ticks=53888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=6793 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95543,-2.47656,0.30000) dir=(-0.62742,0.77868,0.00000) spd=1.48424 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03370 t=53.9190(4257AD11) ticks=53920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=6795 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98503,-2.43056,0.30000) dir=(0.07416,0.99725,0.00000) spd=1.03414 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03374 t=53.9830(4257EE99) ticks=53984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=6799 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98020,-2.33450,0.30000) dir=(0.42611,0.90467,0.00000) spd=2.52197 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03376 t=54.0150(42580F5D) ticks=54016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=6801 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94596,-2.25264,0.30000) dir=(0.03110,0.99952,0.00000) spd=2.15095 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03380 t=54.0790(425850E5) ticks=54080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=6805 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94159,-2.08556,0.30000) dir=(0.02047,0.99979,0.00000) spd=3.38663 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03382 t=54.1110(425871A9) ticks=54112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=6807 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93936,-1.96853,0.30000) dir=(0.02196,0.99976,0.00000) spd=3.24800 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03386 t=54.1750(4258B331) ticks=54176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=6811 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93445,-1.73178,0.30000) dir=(-0.20191,0.97940,0.00000) spd=4.56325 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03388 t=54.2070(4258D3F5) ticks=54208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=6813 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96379,-1.58026,0.30000) dir=(0.01943,0.99981,0.00000) spd=4.32445 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03392 t=54.2710(4259157D) ticks=54272 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=6817 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95885,-1.27517,0.30000) dir=(0.19029,0.98173,0.00000) spd=5.63492 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03394 t=54.3030(42593641) ticks=54304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=6819 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92427,-1.08980,0.30000) dir=(0.01546,0.99988,0.00000) spd=5.38018 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03398 t=54.3670(425977C9) ticks=54368 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=6823 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91846,-0.71767,0.30000) dir=(0.01520,0.99988,0.00000) spd=6.57518 col=-1 fld=1
+F=03400 t=54.3990(4259988D) ticks=54400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=6825 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91527,-0.49910,0.30000) dir=(0.01496,0.99989,0.00000) spd=6.91611 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03400 t=54.3990(4259988D) ticks=54400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=6825 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91527,-0.49910,0.30000) dir=(0.01613,0.99987,0.00000) spd=6.41617 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03404 t=54.4630(4259DA15) ticks=54464 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=6829 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90845,-0.06121,0.30000) dir=(-0.11686,0.99315,0.00000) spd=7.64943 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03406 t=54.4950(4259FAD9) ticks=54496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=6831 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93683,0.18993,0.30000) dir=(0.01555,0.99988,0.00000) spd=7.43230 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03410 t=54.5590(425A3C61) ticks=54560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=6835 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92896,0.69233,0.30000) dir=(0.12992,0.99152,0.00000) spd=8.67366 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03412 t=54.5910(425A5D25) ticks=54592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=6837 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89320,0.97541,0.30000) dir=(0.01407,0.99990,0.00000) spd=8.42895 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03416 t=54.6550(425A9EAD) ticks=54656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=6841 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88633,1.54109,0.30000) dir=(0.01087,0.99994,0.00000) spd=9.58473 col=-1 fld=1
+F=03418 t=54.6870(425ABF71) ticks=54688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=6843 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88324,1.85551,0.30000) dir=(0.00923,0.99996,0.00000) spd=9.90627 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03418 t=54.6870(425ABF71) ticks=54688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=6843 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88324,1.85551,0.30000) dir=(0.00972,0.99995,0.00000) spd=9.40629 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03422 t=54.7509(425B00F9) ticks=54752 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=6847 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87820,2.48327,0.30000) dir=(0.00665,0.99998,0.00000) spd=10.04966 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03424 t=54.7829(425B21BD) ticks=54784 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=6849 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87579,2.81250,0.30000) dir=(0.00773,0.99997,0.00000) spd=10.36846 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03428 t=54.8469(425B6345) ticks=54848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=6853 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87098,3.50136,0.30000) dir=(0.00723,0.99997,0.00000) spd=10.99977 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03430 t=54.8789(425B8409) ticks=54880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=6855 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86887,3.86085,0.30000) dir=(0.00514,0.99999,0.00000) spd=11.31227 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03434 t=54.9429(425BC591) ticks=54944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=6859 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.62895,4.10848,0.30000) dir=(0.38113,0.92452,0.00000) spd=5.59082 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03436 t=54.9749(425BE655) ticks=54976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=6861 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.56134,4.28228,0.30000) dir=(0.35642,0.93432,0.00000) spd=5.90664 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03440 t=55.0389(425C27DD) ticks=55040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=6865 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.30203,4.38265,0.30000) dir=(0.98863,-0.15037,0.00000) spd=5.27955 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03442 t=55.0709(425C48A1) ticks=55072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=6867 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.13566,4.36656,0.30000) dir=(0.99696,-0.07794,0.00000) spd=5.20783 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03446 t=55.1349(425C8A29) ticks=55136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=6871 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.80700,4.37137,0.30000) dir=(0.99748,0.07091,0.00000) spd=5.11467 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03448 t=55.1669(425CAAED) ticks=55168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=6873 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.64444,4.39212,0.30000) dir=(0.98944,0.14497,0.00000) spd=5.12744 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03452 t=55.2309(425CEC75) ticks=55232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=6877 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.32263,4.46990,0.30000) dir=(0.95795,0.28695,0.00000) spd=5.21776 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03454 t=55.2629(425D0D39) ticks=55264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=6879 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.16344,4.52677,0.30000) dir=(0.93588,0.35231,0.00000) spd=5.30950 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=03458 t=55.3269(425D4EC1) ticks=55328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=6883 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-4.84814,4.67612,0.30000) dir=(0.88249,0.47032,0.00000) spd=5.54978 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=03460 t=55.3589(425D6F85) ticks=55360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=6885 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-4.69240,4.76844,0.30000) dir=(0.85269,0.52241,0.00000) spd=5.69748 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=03464 t=55.4229(425DB10D) ticks=55424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=6889 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-4.38443,4.98800,0.30000) dir=(0.79116,0.61161,0.00000) spd=6.05276 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=03466 t=55.4549(425DD1D1) ticks=55456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=6891 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-4.23216,5.11509,0.30000) dir=(0.76011,0.64980,0.00000) spd=6.24996 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=03470 t=55.5189(425E1359) ticks=55520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=6895 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-3.93106,5.40352,0.30000) dir=(0.70037,0.71378,0.00000) spd=6.68675 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=03472 t=55.5509(425E341D) ticks=55552 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=6897 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-3.78200,5.56471,0.30000) dir=(0.67223,0.74034,0.00000) spd=6.92290 col=-1 fld=1
+F=03500 t=55.9989(425FFED5) ticks=56000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=6925 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-1.78576,8.96791,0.30000) dir=(0.39964,0.91667,0.00000) spd=10.72277 col=-1 fld=1 | vscreen_crc=6D62FB27
+F=03527 t=56.4308(4261B92B) ticks=56432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=6952 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=03600 t=57.5987(4266651D) ticks=57600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=6952 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=03700 t=59.1986(426CCB65) ticks=59200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=6952 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=03800 t=60.7985(427331AD) ticks=60800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=7068 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04372,11.67430,0.30000) dir=(-0.00008,-1.00000,0.00000) spd=0.06396 col=-1 fld=1
+F=03900 t=62.3984(427997F5) ticks=62400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=7268 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04371,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04000 t=63.9983(427FFE3D) ticks=64000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=7468 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04371,11.67430,0.30000) dir=(-0.00048,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=0526A51E
+F=04100 t=65.5982(42833243) ticks=65600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=7668 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04370,11.67430,0.30000) dir=(-0.00014,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball4_lost
+F=04176 t=66.8141(4285A0CF) ticks=66816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=7820 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04370,11.67430,0.30000) dir=(-0.00082,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=7750F54E
+CMD keydown PLUNGER(0x20)
+F=04176 t=66.8141(4285A0CF) ticks=66816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7820 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04370,11.67430,0.30000) dir=(-0.00082,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=04200 t=67.1981(42866567) ticks=67200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7868 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04371,11.67430,0.30000) dir=(-0.00035,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=04216 t=67.4540(4286E877) ticks=67456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=7900 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04371,11.67430,0.30000) dir=(-0.00067,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04276 t=68.4140(4288D3F3) ticks=68416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=7961 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05392,-1.54205,0.30000) dir=(-0.15121,-0.98850,0.00000) spd=6.69924 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04278 t=68.4460(4288E455) ticks=68448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=7963 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08647,-1.74375,0.30000) dir=(-0.00300,-1.00000,0.00000) spd=6.69700 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04282 t=68.5100(42890519) ticks=68512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=7967 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08678,-2.13836,0.30000) dir=(0.18412,-0.98290,0.00000) spd=5.44128 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04284 t=68.5420(4289157B) ticks=68544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=7969 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05482,-2.29949,0.30000) dir=(-0.00077,-1.00000,0.00000) spd=5.43115 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04288 t=68.6059(4289363F) ticks=68608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=7973 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05569,-2.61372,0.30000) dir=(-0.00420,-0.99999,0.00000) spd=4.09859 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04290 t=68.6379(428946A1) ticks=68640 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=7975 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05635,-2.73505,0.30000) dir=(-0.00553,-0.99998,0.00000) spd=4.18951 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04294 t=68.7019(42896765) ticks=68704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=7979 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05754,-2.97045,0.30000) dir=(-0.33299,-0.94293,0.00000) spd=3.04653 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04296 t=68.7339(428977C7) ticks=68736 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=7981 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08973,-3.05274,0.30000) dir=(-0.00086,-1.00000,0.00000) spd=2.97139 col=-1 fld=1
+F=04300 t=68.7979(4289988B) ticks=68800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=7985 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08938,-3.21081,0.30000) dir=(0.00431,-0.99999,0.00000) spd=2.17015 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04300 t=68.7979(4289988B) ticks=68800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=7985 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08938,-3.21081,0.30000) dir=(0.51723,-0.85584,0.00000) spd=1.95144 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04302 t=68.8299(4289A8ED) ticks=68832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=7987 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05721,-3.25480,0.30000) dir=(0.00138,-1.00000,0.00000) spd=1.77653 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04306 t=68.8939(4289C9B1) ticks=68896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=7991 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05697,-3.33701,0.30000) dir=(0.00705,-0.99998,0.00000) spd=0.49050 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04308 t=68.9259(4289DA13) ticks=68928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=7993 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05688,-3.34343,0.30000) dir=(0.00454,-0.99999,0.00000) spd=0.60444 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04312 t=68.9899(4289FAD7) ticks=68992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=7997 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05675,-3.35122,0.30000) dir=(-0.83154,0.55546,0.00000) spd=1.20021 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04314 t=69.0219(428A0B39) ticks=69024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=7999 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08856,-3.32080,0.30000) dir=(0.01350,0.99991,0.00000) spd=0.54539 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04318 t=69.0859(428A2BFD) ticks=69088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=8003 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08814,-3.25559,0.30000) dir=(0.48760,0.87307,0.00000) spd=2.06376 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04320 t=69.1179(428A3C5F) ticks=69120 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=8005 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05602,-3.18901,0.30000) dir=(0.00090,1.00000,0.00000) spd=1.67322 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04324 t=69.1819(428A5D23) ticks=69184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=8009 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05593,-3.05219,0.30000) dir=(0.00117,1.00000,0.00000) spd=2.91531 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04326 t=69.2139(428A6D85) ticks=69216 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=8011 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05592,-2.95016,0.30000) dir=(-0.00006,1.00000,0.00000) spd=2.77961 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04330 t=69.2779(428A8E49) ticks=69280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=8015 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05566,-2.74310,0.30000) dir=(-0.24103,0.97052,0.00000) spd=4.12935 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04332 t=69.3099(428A9EAB) ticks=69312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=8017 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08750,-2.60627,0.30000) dir=(0.00218,1.00000,0.00000) spd=3.86493 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04336 t=69.3739(428ABF6F) ticks=69376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=8021 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08715,-2.33030,0.30000) dir=(0.19327,0.98114,0.00000) spd=5.17671 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04338 t=69.4059(428ACFD1) ticks=69408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=8023 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05553,-2.15936,0.30000) dir=(-0.00311,1.00000,0.00000) spd=4.92959 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04342 t=69.4699(428AF095) ticks=69472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=8027 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05655,-1.81579,0.30000) dir=(-0.00249,1.00000,0.00000) spd=6.13020 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04344 t=69.5019(428B00F7) ticks=69504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=8029 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05741,-1.61137,0.30000) dir=(-0.00513,0.99999,0.00000) spd=5.97402 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04348 t=69.5659(428B21BB) ticks=69568 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=8033 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05957,-1.20151,0.30000) dir=(-0.14385,0.98960,0.00000) spd=7.23651 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04350 t=69.5979(428B321D) ticks=69600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=8035 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09264,-0.96425,0.30000) dir=(-0.00465,0.99999,0.00000) spd=6.99849 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04354 t=69.6619(428B52E1) ticks=69664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=8039 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09450,-0.48934,0.30000) dir=(0.11887,0.99291,0.00000) spd=8.23103 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04356 t=69.6939(428B6343) ticks=69696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=8041 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06345,-0.21987,0.30000) dir=(-0.00449,0.99999,0.00000) spd=8.00345 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04360 t=69.7579(428B8407) ticks=69760 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=8045 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06561,0.31884,0.30000) dir=(-0.00422,0.99999,0.00000) spd=9.16491 col=-1 fld=1
+F=04362 t=69.7899(428B9469) ticks=69792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=8047 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06712,0.61991,0.30000) dir=(-0.00558,0.99998,0.00000) spd=9.48934 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04362 t=69.7899(428B9469) ticks=69792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=8047 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06712,0.61991,0.30000) dir=(-0.00589,0.99998,0.00000) spd=8.98935 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04366 t=69.8539(428BB52D) ticks=69856 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=8051 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07022,1.22121,0.30000) dir=(-0.00441,0.99999,0.00000) spd=9.63818 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04368 t=69.8859(428BC58F) ticks=69888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=8053 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07162,1.53735,0.30000) dir=(-0.00421,0.99999,0.00000) spd=9.95952 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04372 t=69.9499(428BE653) ticks=69952 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=8057 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07319,2.20026,0.30000) dir=(-0.00288,1.00000,0.00000) spd=10.59601 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04374 t=69.9818(428BF6B5) ticks=69984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=8059 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07375,2.54690,0.30000) dir=(-0.00161,1.00000,0.00000) spd=10.91121 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04378 t=70.0458(428C1779) ticks=70048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=8063 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.07738,3.27023,0.30000) dir=(-0.00631,0.99998,0.00000) spd=11.53583 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04380 t=70.0778(428C27DB) ticks=70080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=8065 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08005,3.64679,0.30000) dir=(-0.00742,0.99997,0.00000) spd=11.84515 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04384 t=70.1418(428C489F) ticks=70144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=8069 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87804,3.99523,0.30000) dir=(0.84427,-0.53592,0.00000) spd=9.97380 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04386 t=70.1738(428C5901) ticks=70176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=8071 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88859,3.96075,0.30000) dir=(-0.97620,0.21689,0.00000) spd=4.99374 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04390 t=70.2378(428C79C5) ticks=70240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=8075 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19791,4.06010,0.30000) dir=(-0.93442,0.35618,0.00000) spd=5.14535 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04392 t=70.2698(428C8A27) ticks=70272 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=8077 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19136,3.95352,0.30000) dir=(0.18710,-0.98234,0.00000) spd=3.58907 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04396 t=70.3338(428CAAEB) ticks=70336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=8081 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14880,3.76026,0.30000) dir=(0.23671,-0.97158,0.00000) spd=2.79685 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04398 t=70.3658(428CBB4D) ticks=70368 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=8083 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12778,3.68291,0.30000) dir=(0.27165,-0.96240,0.00000) spd=2.40761 col=-1 fld=1
+F=04400 t=70.3978(428CCBAF) ticks=70400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.416 timers=4 rng=8085 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10698,3.61832,0.30000) dir=(0.32019,-0.94735,0.00000) spd=2.02601 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=04402 t=70.4298(428CDC11) ticks=70432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=8087 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08628,3.56639,0.30000) dir=(0.39038,-0.92065,0.00000) spd=1.65551 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=04404 t=70.4618(428CEC73) ticks=70464 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=8089 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06566,3.52705,0.30000) dir=(0.49474,-0.86904,0.00000) spd=1.30200 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=04408 t=70.5258(428D0D37) ticks=70528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=8093 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02480,3.48579,0.30000) dir=(0.87355,-0.48673,0.00000) spd=0.72662 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=04410 t=70.5578(428D1D99) ticks=70560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=8095 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00456,3.48372,0.30000) dir=(0.99876,0.04985,0.00000) spd=0.63226 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=04414 t=70.6218(428D3E5D) ticks=70624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=8099 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96444,3.51631,0.30000) dir=(0.61853,0.78576,0.00000) spd=1.01116 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=04416 t=70.6538(428D4EBF) ticks=70656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=8101 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94453,3.55081,0.30000) dir=(0.46842,0.88351,0.00000) spd=1.32695 col=-1 fld=1
+F=04500 t=71.9977(428FFED3) ticks=72000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=8185 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.54472,5.78772,0.30000) dir=(0.51116,0.85949,0.00000) spd=5.38502 col=-1 fld=1 | vscreen_crc=CFDDA300
+F=04600 t=73.5976(429331F7) ticks=73600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=8285 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(1.09982,9.66284,0.30000) dir=(-0.76554,-0.64339,0.00000) spd=1.57079 col=-1 fld=1
+F=04661 t=74.5735(429525A4) ticks=74576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=8346 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=04700 t=75.1975(4296651B) ticks=75200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=8346 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=04800 t=76.7974(4299983F) ticks=76800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=8346 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=04834 t=77.3413(429AAEC1) ticks=77344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=8346 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=04900 t=78.3972(429CCB63) ticks=78400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=8414 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01566,11.62745,0.30000) dir=(0.00737,-0.99997,0.00000) spd=1.08030 col=-1 fld=1
+F=05000 t=79.9971(429FFE87) ticks=80000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=8594 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01304,11.67430,0.30000) dir=(-0.00061,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=8BC76E25
+F=05100 t=81.5970(42A331AB) ticks=81600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8794 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01304,11.67430,0.30000) dir=(0.00002,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball5_lost
+F=05120 t=81.9170(42A3D57F) ticks=81920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=8834 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01305,11.67430,0.30000) dir=(-0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=64FC17B0
+CMD keydown PLUNGER(0x20)
+F=05120 t=81.9170(42A3D57F) ticks=81920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8834 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01305,11.67430,0.30000) dir=(-0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=05160 t=82.5569(42A51D27) ticks=82560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=8914 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01305,11.67430,0.30000) dir=(-0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05200 t=83.1969(42A664CF) ticks=83200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=8955 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98003,1.67201,0.30000) dir=(0.00866,-0.99996,0.00000) spd=11.16513 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05220 t=83.5169(42A708A3) ticks=83520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=8975 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94656,-1.15158,0.30000) dir=(-0.14147,-0.98994,0.00000) spd=6.31397 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05222 t=83.5489(42A71905) ticks=83552 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=8977 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97510,-1.34144,0.30000) dir=(0.01673,-0.99986,0.00000) spd=6.32849 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05226 t=83.6129(42A739C9) ticks=83616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=8981 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96846,-1.71259,0.30000) dir=(0.21737,-0.97609,0.00000) spd=5.10567 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05228 t=83.6449(42A74A2B) ticks=83648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=8983 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93331,-1.86211,0.30000) dir=(0.01942,-0.99981,0.00000) spd=5.06978 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05232 t=83.7089(42A76AEF) ticks=83712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=8987 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92727,-2.15334,0.30000) dir=(0.02603,-0.99966,0.00000) spd=3.74211 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05234 t=83.7409(42A77B51) ticks=83744 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=8989 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92426,-2.26328,0.30000) dir=(0.02435,-0.99970,0.00000) spd=3.83515 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05238 t=83.8048(42A79C15) ticks=83808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=8993 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91855,-2.47611,0.30000) dir=(-0.34094,-0.94009,0.00000) spd=2.68249 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05240 t=83.8368(42A7AC77) ticks=83840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=8995 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94758,-2.54723,0.30000) dir=(0.03640,-0.99934,0.00000) spd=2.62446 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05244 t=83.9008(42A7CD3B) ticks=83904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=8999 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94157,-2.68316,0.30000) dir=(0.63539,-0.77219,0.00000) spd=1.71707 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05246 t=83.9328(42A7DD9D) ticks=83936 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=9001 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90678,-2.71619,0.30000) dir=(0.06015,-0.99819,0.00000) spd=1.43711 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05250 t=83.9968(42A7FE61) ticks=84000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=9005 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90125,-2.77668,0.30000) dir=(0.48743,-0.87316,0.00000) spd=0.17503 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05252 t=84.0288(42A80EC3) ticks=84032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=9007 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89854,-2.77235,0.30000) dir=(0.29988,-0.95398,0.00000) spd=0.28190 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05256 t=84.0928(42A82F87) ticks=84096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=9011 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89316,-2.75884,0.30000) dir=(-0.67649,0.73645,0.00000) spd=1.35502 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05258 t=84.1248(42A83FE9) ticks=84128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=9013 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92240,-2.71787,0.30000) dir=(0.09933,0.99505,0.00000) spd=0.87880 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05262 t=84.1888(42A860AD) ticks=84192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=9017 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91692,-2.63176,0.30000) dir=(0.45455,0.89072,0.00000) spd=2.38764 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05264 t=84.2208(42A8710F) ticks=84224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=9019 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88240,-2.55484,0.30000) dir=(0.03810,0.99927,0.00000) spd=1.99751 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05268 t=84.2848(42A891D3) ticks=84288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=9023 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87744,-2.39752,0.30000) dir=(0.02475,0.99969,0.00000) spd=3.23503 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05270 t=84.3168(42A8A235) ticks=84320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=9025 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87486,-2.28533,0.30000) dir=(0.02644,0.99965,0.00000) spd=3.09739 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05274 t=84.3808(42A8C2F9) ticks=84384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=9029 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86980,-2.05817,0.30000) dir=(-0.20962,0.97778,0.00000) spd=4.41844 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05276 t=84.4128(42A8D35B) ticks=84416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=9031 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89948,-1.91139,0.30000) dir=(0.01687,0.99986,0.00000) spd=4.17618 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05280 t=84.4768(42A8F41F) ticks=84480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=9035 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89459,-1.61569,0.30000) dir=(0.19573,0.98066,0.00000) spd=5.49204 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05282 t=84.5088(42A90481) ticks=84512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=9037 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86012,-1.43498,0.30000) dir=(0.01530,0.99988,0.00000) spd=5.23493 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05286 t=84.5728(42A92545) ticks=84576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=9041 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85542,-1.07207,0.30000) dir=(0.01071,0.99994,0.00000) spd=6.43141 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05288 t=84.6048(42A935A7) ticks=84608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=9043 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85293,-0.85807,0.30000) dir=(0.01308,0.99991,0.00000) spd=6.27341 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05292 t=84.6688(42A9566B) ticks=84672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=9047 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.84837,-0.42922,0.30000) dir=(-0.12366,0.99232,0.00000) spd=7.51405 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05294 t=84.7008(42A966CD) ticks=84704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=9049 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87798,-0.18256,0.30000) dir=(0.01086,0.99994,0.00000) spd=7.29209 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05298 t=84.7648(42A98791) ticks=84768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=9053 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87342,0.31097,0.30000) dir=(0.12552,0.99209,0.00000) spd=8.52964 col=-1 fld=1
+F=05300 t=84.7968(42A997F3) ticks=84800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=9055 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83921,0.58965,0.30000) dir=(0.12122,0.99263,0.00000) spd=8.85635 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05300 t=84.7968(42A997F3) ticks=84800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=9055 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83921,0.58965,0.30000) dir=(0.00887,0.99996,0.00000) spd=8.29136 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05304 t=84.8608(42A9B8B7) ticks=84864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=9059 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83513,1.14663,0.30000) dir=(0.00705,0.99998,0.00000) spd=9.44906 col=-1 fld=1
+F=05306 t=84.8928(42A9C919) ticks=84896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=9061 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83298,1.45674,0.30000) dir=(0.00746,0.99997,0.00000) spd=9.77165 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05306 t=84.8928(42A9C919) ticks=84896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=9061 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83298,1.45674,0.30000) dir=(0.00787,0.99997,0.00000) spd=9.27167 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05310 t=84.9568(42A9E9DD) ticks=84960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=9065 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82753,2.07596,0.30000) dir=(0.00921,0.99996,0.00000) spd=9.91710 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05312 t=84.9888(42A9FA3F) ticks=84992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=9067 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82496,2.40097,0.30000) dir=(0.00733,0.99997,0.00000) spd=10.23652 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05316 t=85.0528(42AA1B03) ticks=85056 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=9071 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82071,3.08145,0.30000) dir=(0.00727,0.99997,0.00000) spd=10.86954 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05318 t=85.0848(42AA2B65) ticks=85088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=9073 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.81772,3.43679,0.30000) dir=(0.00853,0.99996,0.00000) spd=11.18313 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05322 t=85.1488(42AA4C29) ticks=85152 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=9077 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.81356,4.17737,0.30000) dir=(0.00545,0.99999,0.00000) spd=11.80385 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05324 t=85.1807(42AA5C8B) ticks=85184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=9079 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.60953,4.13869,0.30000) dir=(0.85155,-0.52428,0.00000) spd=9.70564 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05328 t=85.2447(42AA7D4F) ticks=85248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=9083 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.28403,4.37724,0.30000) dir=(0.71575,0.69835,0.00000) spd=6.71297 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05330 t=85.2767(42AA8DB1) ticks=85280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=9085 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.13095,4.53573,0.30000) dir=(0.68813,0.72559,0.00000) spd=6.94747 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05334 t=85.3407(42AAAE75) ticks=85344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=9089 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.76246,4.71695,0.30000) dir=(0.97667,0.21475,0.00000) spd=6.50613 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05336 t=85.3727(42AABED7) ticks=85376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=9091 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.55989,4.77064,0.30000) dir=(0.96286,0.27000,0.00000) spd=6.55987 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05340 t=85.4367(42AADF9B) ticks=85440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=9095 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.15810,4.91368,0.30000) dir=(0.92799,0.37261,0.00000) spd=6.74161 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05342 t=85.4687(42AAEFFD) ticks=85472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=9097 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.95891,5.00287,0.30000) dir=(0.90730,0.42049,0.00000) spd=6.84649 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=05346 t=85.5327(42AB10C1) ticks=85536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=9101 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.56368,5.21624,0.30000) dir=(0.86264,0.50582,0.00000) spd=7.12829 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=05348 t=85.5647(42AB2123) ticks=85568 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=9103 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.36794,5.34026,0.30000) dir=(0.83865,0.54467,0.00000) spd=7.28061 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=05352 t=85.6287(42AB41E7) ticks=85632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=9107 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.97937,5.62262,0.30000) dir=(0.79058,0.61236,0.00000) spd=7.63999 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=05354 t=85.6607(42AB5249) ticks=85664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=9109 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.78720,5.78080,0.30000) dir=(0.76603,0.64280,0.00000) spd=7.82734 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=05358 t=85.7247(42AB730D) ticks=85728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=9113 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.40722,6.13083,0.30000) dir=(0.71828,0.69576,0.00000) spd=8.23670 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=05360 t=85.7567(42AB836F) ticks=85760 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=9115 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.21907,6.32253,0.30000) dir=(0.69447,0.71952,0.00000) spd=8.44597 col=-1 fld=1
+F=05400 t=86.3967(42ACCB17) ticks=86400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=9155 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(0.28992,12.38148,0.30000) dir=(0.37964,0.92513,0.00000) spd=13.57299 col=-1 fld=1
+F=05425 t=86.7966(42AD97E0) ticks=86800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=9180 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=05500 t=87.9965(42AFFE3B) ticks=88000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=9180 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=2CB0CE46
+F=05598 t=89.5644(42B320FD) ticks=89568 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=9180 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=05600 t=89.5964(42B3315F) ticks=89600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=9182 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.09405,0.30000) dir=(-0.00026,1.00000,0.00000) spd=0.38293 col=-1 fld=1
+F=05700 t=91.1963(42B66483) ticks=91200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=9300 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04248,11.67430,0.30000) dir=(-0.00001,-1.00000,0.00000) spd=0.06398 col=-1 fld=1
+F=05800 t=92.7962(42B997A7) ticks=92800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=9500 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04249,11.67430,0.30000) dir=(0.00078,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=05900 t=94.3961(42BCCACB) ticks=94400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9700 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04249,11.67430,0.30000) dir=(-0.00030,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=06000 t=95.9960(42BFFDEF) ticks=96000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=9900 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04251,11.67430,0.30000) dir=(0.00005,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=8508CDDB
+CHECKPOINT ball6_lost
+F=06064 t=97.0199(42C20A2F) ticks=97024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10028 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04251,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=DCC8F846
+CMD keydown PLUNGER(0x20)
+F=06064 t=97.0199(42C20A2F) ticks=97024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10028 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04251,11.67430,0.30000) dir=(0.00029,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=06100 t=97.5958(42C33113) ticks=97600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10100 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04251,11.67430,0.30000) dir=(0.00056,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=06104 t=97.6598(42C351D7) ticks=97664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=10108 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04251,11.67430,0.30000) dir=(0.00018,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06164 t=98.6198(42C53D53) ticks=98624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=10169 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13369,-0.97811,0.30000) dir=(-0.17858,-0.98393,0.00000) spd=6.18473 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06166 t=98.6518(42C54DB5) ticks=98656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=10171 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16928,-1.16271,0.30000) dir=(-0.01835,-0.99983,0.00000) spd=6.16455 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06170 t=98.7158(42C56E79) ticks=98720 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=10175 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17669,-1.52345,0.30000) dir=(0.18117,-0.98345,0.00000) spd=4.90272 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06172 t=98.7478(42C57EDB) ticks=98752 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=10177 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14885,-1.66608,0.30000) dir=(-0.02425,-0.99971,0.00000) spd=4.90929 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06176 t=98.8118(42C59F9F) ticks=98816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=10181 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.15665,-1.94709,0.30000) dir=(-0.03447,-0.99941,0.00000) spd=3.58405 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06178 t=98.8438(42C5B001) ticks=98848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=10183 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16039,-2.05197,0.30000) dir=(-0.03128,-0.99951,0.00000) spd=3.67791 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06182 t=98.9078(42C5D0C5) ticks=98912 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=10187 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16757,-2.25478,0.30000) dir=(-0.42455,-0.90541,0.00000) spd=2.61305 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06184 t=98.9398(42C5E127) ticks=98944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=10189 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.20281,-2.32093,0.30000) dir=(-0.04058,-0.99918,0.00000) spd=2.46986 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06188 t=99.0037(42C601EB) ticks=99008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=10193 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.20925,-2.44702,0.30000) dir=(0.60844,-0.79360,0.00000) spd=1.47805 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06190 t=99.0357(42C6124D) ticks=99040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=10195 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.18068,-2.47518,0.30000) dir=(-0.08464,-0.99641,0.00000) spd=1.28718 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06194 t=99.0997(42C63311) ticks=99104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=10199 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.18759,-2.52603,0.30000) dir=(-0.99965,-0.02647,0.00000) spd=0.10652 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06196 t=99.1317(42C64373) ticks=99136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=10201 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19098,-2.51692,0.30000) dir=(-0.66130,-0.75012,0.00000) spd=0.15981 col=-1 fld=1
+F=06200 t=99.1957(42C66437) ticks=99200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=10205 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19769,-2.49395,0.30000) dir=(-0.15899,0.98728,0.00000) spd=0.65337 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06200 t=99.1957(42C66437) ticks=99200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=10205 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19769,-2.49395,0.30000) dir=(-0.69404,0.71993,0.00000) spd=1.59051 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06202 t=99.2277(42C67499) ticks=99232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=10207 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.19877,-2.45423,0.30000) dir=(0.90214,0.43144,0.00000) spd=1.70489 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06206 t=99.2917(42C6955D) ticks=99296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=10211 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10137,-2.37694,0.30000) dir=(0.78396,0.62082,0.00000) spd=3.20481 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06208 t=99.3237(42C6A5BF) ticks=99328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=10213 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02122,-2.30439,0.30000) dir=(0.62793,0.77827,0.00000) spd=2.38967 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06212 t=99.3877(42C6C683) ticks=99392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=10217 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92612,-2.15572,0.30000) dir=(0.43025,0.90271,0.00000) spd=3.43358 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06214 t=99.4197(42C6D6E5) ticks=99424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=10219 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87899,-2.04782,0.30000) dir=(0.44422,0.89592,0.00000) spd=3.30684 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06218 t=99.4837(42C6F7A9) ticks=99488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=10223 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.79803,-1.83015,0.30000) dir=(-0.48732,0.87323,0.00000) spd=4.54295 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06220 t=99.5157(42C7080B) ticks=99520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=10225 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86863,-1.69462,0.30000) dir=(-0.30036,0.95383,0.00000) spd=4.00974 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06224 t=99.5797(42C728CF) ticks=99584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=10229 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94483,-1.42121,0.30000) dir=(-0.03650,0.99933,0.00000) spd=5.04264 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06226 t=99.6117(42C73931) ticks=99616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=10231 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95070,-1.25153,0.30000) dir=(-0.23592,0.97177,0.00000) spd=5.03205 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06230 t=99.6757(42C759F5) ticks=99680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=10235 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02564,-0.91048,0.30000) dir=(-0.18835,0.98210,0.00000) spd=6.20213 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06232 t=99.7077(42C76A57) ticks=99712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=10237 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06298,-0.70730,0.30000) dir=(-0.19345,0.98111,0.00000) spd=6.04941 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06236 t=99.7717(42C78B1B) ticks=99776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=10241 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13611,-0.29990,0.30000) dir=(-0.28596,0.95824,0.00000) spd=7.43333 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06238 t=99.8037(42C79B7D) ticks=99808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=10243 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.20345,-0.06386,0.30000) dir=(-0.15623,0.98772,0.00000) spd=7.04687 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06242 t=99.8677(42C7BC41) ticks=99872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=10247 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17261,0.37992,0.30000) dir=(0.21014,0.97767,0.00000) spd=7.81720 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06244 t=99.8997(42C7CCA3) ticks=99904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=10249 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12034,0.63250,0.30000) dir=(0.08491,0.99639,0.00000) spd=7.50385 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06248 t=99.9637(42C7ED67) ticks=99968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=10253 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08085,1.13779,0.30000) dir=(0.07095,0.99748,0.00000) spd=8.66676 col=-1 fld=1
+F=06250 t=99.9957(42C7FDC9) ticks=100000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=10255 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06106,1.42229,0.30000) dir=(0.06901,0.99762,0.00000) spd=8.99405 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06250 t=99.9957(42C7FDC9) ticks=100000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=10255 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.06106,1.42229,0.30000) dir=(0.07307,0.99733,0.00000) spd=8.49531 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06254 t=100.0597(42C81E8D) ticks=100064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=10259 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02178,1.99080,0.30000) dir=(0.06700,0.99775,0.00000) spd=9.14864 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06256 t=100.0917(42C82EEF) ticks=100096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=10261 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00206,2.29069,0.30000) dir=(0.06459,0.99791,0.00000) spd=9.47246 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06260 t=100.1557(42C84FB3) ticks=100160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=10265 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96352,2.92143,0.30000) dir=(0.05950,0.99823,0.00000) spd=10.11359 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06262 t=100.1877(42C86015) ticks=100192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=10267 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94388,3.25213,0.30000) dir=(0.05857,0.99828,0.00000) spd=10.43200 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06266 t=100.2517(42C880D9) ticks=100256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=10271 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90397,3.94391,0.30000) dir=(0.05619,0.99842,0.00000) spd=11.06231 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06268 t=100.2837(42C8913B) ticks=100288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=10273 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83231,4.19547,0.30000) dir=(0.86986,-0.49330,0.00000) spd=9.40989 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06272 t=100.3476(42C8B1FF) ticks=100352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=10277 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.54289,4.30156,0.30000) dir=(0.40490,0.91436,0.00000) spd=5.85490 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06274 t=100.3796(42C8C261) ticks=100384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=10279 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.44236,4.42474,0.30000) dir=(0.98479,-0.17375,0.00000) spd=5.36843 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06278 t=100.4436(42C8E325) ticks=100448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=10283 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.10673,4.39610,0.30000) dir=(0.99954,-0.03020,0.00000) spd=5.21450 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06280 t=100.4756(42C8F387) ticks=100480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=10285 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.94061,4.40028,0.30000) dir=(0.99905,0.04364,0.00000) spd=5.18998 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06284 t=100.5396(42C9144B) ticks=100544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=10289 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.61164,4.44525,0.30000) dir=(0.98187,0.18955,0.00000) spd=5.20704 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06286 t=100.5716(42C924AD) ticks=100576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=10291 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.44894,4.48587,0.30000) dir=(0.96574,0.25949,0.00000) spd=5.25492 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=06290 t=100.6356(42C94571) ticks=100640 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=10295 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.12643,4.60303,0.30000) dir=(0.92178,0.38770,0.00000) spd=5.44141 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=06292 t=100.6676(42C955D3) ticks=100672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=10297 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.96711,4.67941,0.30000) dir=(0.89474,0.44658,0.00000) spd=5.55130 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=06296 t=100.7316(42C97697) ticks=100736 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=10301 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.65150,4.86740,0.30000) dir=(0.83717,0.54694,0.00000) spd=5.87067 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=06298 t=100.7636(42C986F9) ticks=100768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=10303 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.49497,4.97885,0.30000) dir=(0.80721,0.59026,0.00000) spd=6.05380 col=-1 fld=1
+F=06300 t=100.7956(42C9975B) ticks=100800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.224 timers=4 rng=10305 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.33930,5.10184,0.30000) dir=(0.77712,0.62936,0.00000) spd=6.24991 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=06302 t=100.8276(42C9A7BD) ticks=100832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=10307 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.18483,5.23630,0.30000) dir=(0.74665,0.66522,0.00000) spd=6.45082 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=06304 t=100.8596(42C9B81F) ticks=100864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=10309 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-4.03164,5.38216,0.30000) dir=(0.71710,0.69697,0.00000) spd=6.66703 col=-1 fld=1
+F=06362 t=101.7875(42CB9339) ticks=101792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=10367 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=06400 t=102.3955(42CCCA7F) ticks=102400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=10367 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=06500 t=103.9954(42CFFDA3) ticks=104000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=10367 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=8556F587
+F=06535 t=104.5553(42D11C56) ticks=104560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=10367 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=06600 t=105.5953(42D330C7) ticks=105600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=10434 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02185,11.64473,0.30000) dir=(0.00172,-1.00000,0.00000) spd=1.27611 col=-1 fld=1
+F=06700 t=107.1952(42D663EB) ticks=107200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=10613 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02175,11.67430,0.30000) dir=(0.00086,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=06800 t=108.7950(42D9970F) ticks=108800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=10813 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02174,11.67430,0.30000) dir=(-0.00041,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=06900 t=110.3949(42DCCA33) ticks=110400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11013 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02174,11.67430,0.30000) dir=(0.00052,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=07000 t=111.9948(42DFFD57) ticks=112000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11213 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02172,11.67430,0.30000) dir=(0.00100,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=D8313CF4
+CHECKPOINT ball7_lost
+F=07008 t=112.1228(42E03EDF) ticks=112128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=11229 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02172,11.67430,0.30000) dir=(0.00070,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=B86DA7AA
+CMD keydown PLUNGER(0x20)
+F=07008 t=112.1228(42E03EDF) ticks=112128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11229 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02172,11.67430,0.30000) dir=(0.00070,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=07048 t=112.7627(42E18687) ticks=112768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=11309 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02171,11.67430,0.30000) dir=(0.00019,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=07100 t=113.5947(42E3307B) ticks=113600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=8 rng=11362 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.08596,0.21636,0.30000) dir=(-0.00836,-0.99997,0.00000) spd=8.02874 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07108 t=113.7227(42E37203) ticks=113728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=11370 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.09297,-0.68696,0.30000) dir=(-0.17963,-0.98373,0.00000) spd=5.90416 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07110 t=113.7547(42E38265) ticks=113760 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=11372 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12695,-0.86273,0.30000) dir=(-0.00981,-0.99995,0.00000) spd=5.88837 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07114 t=113.8187(42E3A329) ticks=113824 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=11376 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13077,-1.20598,0.30000) dir=(0.20181,-0.97943,0.00000) spd=4.64525 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07116 t=113.8507(42E3B38B) ticks=113856 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=11378 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10077,-1.34168,0.30000) dir=(-0.01373,-0.99991,0.00000) spd=4.63812 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07120 t=113.9147(42E3D44F) ticks=113920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=11382 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10445,-1.60553,0.30000) dir=(-0.01599,-0.99987,0.00000) spd=3.31562 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07122 t=113.9467(42E3E4B1) ticks=113952 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=11384 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10615,-1.70192,0.30000) dir=(-0.01567,-0.99988,0.00000) spd=3.41150 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07126 t=114.0107(42E40575) ticks=114016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=11388 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.10941,-1.88790,0.30000) dir=(-0.44647,-0.89480,0.00000) spd=2.35162 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07128 t=114.0427(42E415D7) ticks=114048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=11390 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14284,-1.94572,0.30000) dir=(-0.01886,-0.99982,0.00000) spd=2.20825 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07132 t=114.1067(42E4369B) ticks=114112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=11394 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14532,-2.05531,0.30000) dir=(0.72404,-0.68976,0.00000) spd=1.32847 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07134 t=114.1386(42E446FD) ticks=114144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=11396 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.11469,-2.07529,0.30000) dir=(-0.04302,-0.99907,0.00000) spd=1.02849 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07138 t=114.2026(42E467C1) ticks=114208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=11400 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.11737,-2.10995,0.30000) dir=(-0.16209,0.98678,0.00000) spd=0.25229 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07140 t=114.2346(42E47823) ticks=114240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=11402 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.11865,-2.09282,0.30000) dir=(-0.29123,0.95665,0.00000) spd=0.13620 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07144 t=114.2986(42E498E7) ticks=114304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=11406 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12114,-2.05397,0.30000) dir=(-0.59769,0.80172,0.00000) spd=1.73631 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07146 t=114.3306(42E4A949) ticks=114336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=11408 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.15415,-2.00044,0.30000) dir=(-0.02290,0.99974,0.00000) spd=1.26640 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07150 t=114.3946(42E4CA0D) ticks=114400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=11412 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.15597,-1.88947,0.30000) dir=(0.36075,0.93266,0.00000) spd=2.69481 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07152 t=114.4266(42E4DA6F) ticks=114432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=11414 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12488,-1.80024,0.30000) dir=(-0.01223,0.99993,0.00000) spd=2.38039 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07156 t=114.4906(42E4FB33) ticks=114496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=11418 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12687,-1.61853,0.30000) dir=(-0.00776,0.99997,0.00000) spd=3.61341 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07158 t=114.5226(42E50B95) ticks=114528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=11420 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12767,-1.49427,0.30000) dir=(-0.00743,0.99997,0.00000) spd=3.47324 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07162 t=114.5866(42E52C59) ticks=114592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=11424 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.12941,-1.24317,0.30000) dir=(-0.21462,0.97670,0.00000) spd=4.80426 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07164 t=114.6186(42E53CBB) ticks=114624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=11426 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16231,-1.08454,0.30000) dir=(-0.00517,0.99999,0.00000) spd=4.54531 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07168 t=114.6826(42E55D7F) ticks=114688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=11430 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16406,-0.76538,0.30000) dir=(0.16635,0.98607,0.00000) spd=5.83202 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07170 t=114.7146(42E56DE1) ticks=114720 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=11432 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13352,-0.57304,0.30000) dir=(-0.00928,0.99996,0.00000) spd=5.59718 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07174 t=114.7786(42E58EA5) ticks=114784 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=11436 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13734,-0.18711,0.30000) dir=(-0.01005,0.99995,0.00000) spd=6.78939 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07176 t=114.8106(42E59F07) ticks=114816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=11438 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.13966,0.03829,0.30000) dir=(-0.01040,0.99995,0.00000) spd=6.62895 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07180 t=114.8746(42E5BFCB) ticks=114880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=11442 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14460,0.48972,0.30000) dir=(-0.13588,0.99073,0.00000) spd=7.88065 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07182 t=114.9066(42E5D02D) ticks=114912 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=11444 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17909,0.74756,0.30000) dir=(-0.01045,0.99995,0.00000) spd=7.64101 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07186 t=114.9706(42E5F0F1) ticks=114976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=11448 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.18421,1.26325,0.30000) dir=(0.10298,0.99468,0.00000) spd=8.85374 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07188 t=115.0026(42E60153) ticks=115008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=11450 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.15502,1.55290,0.30000) dir=(-0.01096,0.99994,0.00000) spd=8.63384 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07192 t=115.0666(42E62217) ticks=115072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=11454 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16105,2.13162,0.30000) dir=(-0.01035,0.99995,0.00000) spd=9.78728 col=-1 fld=1
+F=07194 t=115.0986(42E63279) ticks=115104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=11456 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16461,2.45248,0.30000) dir=(-0.01135,0.99994,0.00000) spd=10.10780 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07194 t=115.0986(42E63279) ticks=115104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=11456 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.16461,2.45248,0.30000) dir=(-0.01194,0.99993,0.00000) spd=9.60783 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07198 t=115.1626(42E6533D) ticks=115168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=11460 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17298,3.09302,0.30000) dir=(-0.01306,0.99991,0.00000) spd=10.24904 col=-1 fld=1
+F=07200 t=115.1946(42E6639F) ticks=115200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=11462 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17718,3.42859,0.30000) dir=(-0.01232,0.99992,0.00000) spd=10.56641 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07200 t=115.1946(42E6639F) ticks=115200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=11462 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.17718,3.42859,0.30000) dir=(-0.01232,0.99992,0.00000) spd=10.56641 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07204 t=115.2586(42E68463) ticks=115264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=11466 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14642,4.05139,0.30000) dir=(0.83472,-0.55067,0.00000) spd=9.19373 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07206 t=115.2906(42E694C5) ticks=115296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=11468 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90168,3.89935,0.30000) dir=(0.85424,-0.51988,0.00000) spd=8.93948 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07210 t=115.3546(42E6B589) ticks=115360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=11472 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01944,3.73006,0.30000) dir=(-0.89657,-0.44291,0.00000) spd=4.50685 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07212 t=115.3866(42E6C5EB) ticks=115392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=11474 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.14802,3.67569,0.30000) dir=(-0.92877,-0.37066,0.00000) spd=4.31781 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07216 t=115.4506(42E6E6AF) ticks=115456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=11478 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.11612,3.61947,0.30000) dir=(0.96665,-0.25611,0.00000) spd=1.99957 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07218 t=115.4826(42E6F711) ticks=115488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=11480 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.05458,3.61236,0.30000) dir=(0.99785,-0.06549,0.00000) spd=1.92273 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07222 t=115.5465(42E717D5) ticks=115552 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=11484 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93251,3.63495,0.30000) dir=(0.94790,0.31856,0.00000) spd=2.00622 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07224 t=115.5785(42E72837) ticks=115584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=11486 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87187,3.66450,0.30000) dir=(0.88072,0.47364,0.00000) spd=2.14918 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07228 t=115.6425(42E748FB) ticks=115648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=11490 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83839,3.74849,0.30000) dir=(-0.53597,0.84424,0.00000) spd=1.67062 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07230 t=115.6745(42E7595D) ticks=115680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=11492 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86699,3.80260,0.30000) dir=(-0.44777,0.89415,0.00000) spd=1.99554 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=07234 t=115.7385(42E77A21) ticks=115744 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=11496 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92402,3.94647,0.30000) dir=(-0.33186,0.94333,0.00000) spd=2.67668 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=07236 t=115.7705(42E78A83) ticks=115776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=11498 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95225,4.03608,0.30000) dir=(-0.29100,0.95672,0.00000) spd=3.02259 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=07240 t=115.8345(42E7AB47) ticks=115840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=11502 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95004,4.13346,0.30000) dir=(0.69983,-0.71431,0.00000) spd=2.70794 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=07242 t=115.8665(42E7BBA9) ticks=115872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=11504 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88977,4.08105,0.30000) dir=(0.77367,-0.63359,0.00000) spd=2.42904 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=07246 t=115.9305(42E7DC6D) ticks=115936 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=11508 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.77066,4.01392,0.30000) dir=(0.92589,-0.37780,0.00000) spd=2.00109 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=07248 t=115.9625(42E7ECCF) ticks=115968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=11510 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.75218,4.02737,0.30000) dir=(-0.28586,0.95827,0.00000) spd=1.21101 col=-1 fld=1
+F=07300 t=116.7945(42E996C3) ticks=116800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=11562 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.75572,4.75214,0.30000) dir=(0.97177,-0.23594,0.00000) spd=2.57765 col=-1 fld=1
+F=07400 t=118.3943(42ECC9E7) ticks=118400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=11662 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(0.31162,11.96059,0.30000) dir=(0.99264,0.12107,0.00000) spd=9.89598 col=-1 fld=1
+F=07500 t=119.9942(42EFFD0B) ticks=120000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=11762 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(0.38781,13.02373,0.30000) dir=(-0.99492,-0.10067,0.00000) spd=5.10564 col=-1 fld=1 | vscreen_crc=40E51C79
+F=07533 t=120.5222(42F10B5C) ticks=120528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=11795 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07600 t=121.5941(42F3302F) ticks=121600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=11795 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07700 t=123.1940(42F66353) ticks=123200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=11795 pl=0/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07706 t=123.2900(42F69479) ticks=123296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=11795 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=07800 t=124.7939(42F99677) ticks=124800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=11899 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02008,11.67446,0.30000) dir=(0.00128,-1.00000,0.00000) spd=0.06202 col=-1 fld=1
+F=07900 t=126.3938(42FCC99B) ticks=126400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=12099 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02008,11.67430,0.30000) dir=(0.00036,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball8_lost
+F=07952 t=127.2257(42FE738F) ticks=127232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=12203 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02007,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=DF8AEC70
+CMD keydown PLUNGER(0x20)
+F=07952 t=127.2257(42FE738F) ticks=127232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=12203 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02007,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=07992 t=127.8657(42FFBB37) ticks=127872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=12283 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02008,11.67430,0.30000) dir=(0.00072,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08000 t=127.9936(42FFFCBF) ticks=128000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=12292 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01443,9.42410,0.30000) dir=(0.00267,-1.00000,0.00000) spd=17.51252 col=-1 fld=1 | vscreen_crc=AF757029
+CMD keydown NUDGE_LEFT(0x58)
+F=08052 t=128.8260(4300D373) ticks=128832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=12344 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94738,0.03175,0.30000) dir=(-0.17604,-0.98438,0.00000) spd=5.20518 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08054 t=128.8580(4300DBA5) ticks=128864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=12346 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97643,-0.12223,0.30000) dir=(0.01719,-0.99985,0.00000) spd=5.20900 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08058 t=128.9220(4300EC09) ticks=128928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=12350 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97058,-0.42231,0.30000) dir=(0.26984,-0.96291,0.00000) spd=4.02789 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08060 t=128.9540(4300F43B) ticks=128960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=12352 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93586,-0.53664,0.30000) dir=(0.02122,-0.99977,0.00000) spd=3.97166 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08064 t=129.0181(4301049F) ticks=129024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=12356 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93071,-0.75815,0.30000) dir=(0.03063,-0.99953,0.00000) spd=2.65802 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08066 t=129.0501(43010CD1) ticks=129056 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=12358 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92812,-0.83357,0.30000) dir=(0.02962,-0.99956,0.00000) spd=2.75808 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08070 t=129.1141(43011D35) ticks=129120 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=12362 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92308,-0.97801,0.30000) dir=(-0.53519,-0.84473,0.00000) spd=1.72641 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08072 t=129.1461(43012567) ticks=129152 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=12364 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95248,-1.01526,0.30000) dir=(0.05271,-0.99861,0.00000) spd=1.56828 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08076 t=129.2101(430135CB) ticks=129216 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=12368 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94716,-1.08411,0.30000) dir=(0.96764,-0.25235,0.00000) spd=1.12045 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08078 t=129.2421(43013DFD) ticks=129248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=12370 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91267,-1.08392,0.30000) dir=(0.18685,-0.98239,0.00000) spd=0.40515 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08082 t=129.3062(43014E61) ticks=129312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=12374 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90785,-1.07860,0.30000) dir=(0.08571,0.99632,0.00000) spd=0.87368 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08084 t=129.3382(43015693) ticks=129344 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=12376 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90544,-1.04169,0.30000) dir=(0.10086,0.99490,0.00000) spd=0.75166 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08088 t=129.4022(430166F7) ticks=129408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=12380 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90055,-0.96362,0.30000) dir=(-0.41897,0.90800,0.00000) spd=2.20452 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08090 t=129.4342(43016F29) ticks=129440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=12382 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92992,-0.89068,0.30000) dir=(0.04476,0.99900,0.00000) spd=1.87372 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08094 t=129.4982(43017F8D) ticks=129504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=12386 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92456,-0.74125,0.30000) dir=(0.32931,0.94422,0.00000) spd=3.29521 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08096 t=129.5303(430187BF) ticks=129536 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=12388 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89005,-0.63297,0.30000) dir=(0.02606,0.99966,0.00000) spd=2.97546 col=-1 fld=1
+F=08100 t=129.5943(43019823) ticks=129600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=12392 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88523,-0.41354,0.30000) dir=(0.02046,0.99979,0.00000) spd=3.70074 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08100 t=129.5943(43019823) ticks=129600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=12392 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88523,-0.41354,0.30000) dir=(0.01802,0.99984,0.00000) spd=4.20065 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08102 t=129.6263(4301A055) ticks=129632 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=12394 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88262,-0.27059,0.30000) dir=(0.02035,0.99979,0.00000) spd=4.05690 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08106 t=129.6903(4301B0B9) ticks=129696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=12398 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87737,0.01752,0.30000) dir=(-0.17127,0.98522,0.00000) spd=5.34680 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08108 t=129.7223(4301B8EB) ticks=129728 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=12400 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90629,0.19447,0.30000) dir=(0.01992,0.99980,0.00000) spd=5.11808 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08112 t=129.7864(4301C94F) ticks=129792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=12404 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89977,0.54994,0.30000) dir=(0.17275,0.98497,0.00000) spd=6.41168 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08114 t=129.8184(4301D181) ticks=129824 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=12406 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86472,0.76025,0.30000) dir=(0.01495,0.99989,0.00000) spd=6.15855 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08118 t=129.8824(4301E1E5) ticks=129888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=12410 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85849,1.18180,0.30000) dir=(0.01345,0.99991,0.00000) spd=7.34349 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08120 t=129.9144(4301EA17) ticks=129920 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=12412 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.85520,1.42484,0.30000) dir=(0.01504,0.99989,0.00000) spd=7.17964 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08124 t=129.9784(4301FA7B) ticks=129984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=12416 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.84784,1.91120,0.30000) dir=(-0.10473,0.99450,0.00000) spd=8.39696 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08126 t=130.0105(430202AD) ticks=130016 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=12418 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87610,2.18634,0.30000) dir=(0.01414,0.99990,0.00000) spd=8.18118 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08130 t=130.0745(43021311) ticks=130080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=12422 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.86807,2.73630,0.30000) dir=(0.12051,0.99271,0.00000) spd=9.40812 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08132 t=130.1065(43021B43) ticks=130112 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=12424 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.83235,3.04292,0.30000) dir=(0.01180,0.99993,0.00000) spd=9.16344 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08136 t=130.1705(43022BA7) ticks=130176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=12428 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82545,3.65525,0.30000) dir=(0.00969,0.99995,0.00000) spd=10.30997 col=-1 fld=1
+F=08138 t=130.2025(430233D9) ticks=130208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=12430 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82218,3.99277,0.30000) dir=(0.00993,0.99995,0.00000) spd=10.62706 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08138 t=130.2025(430233D9) ticks=130208 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=12430 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.82218,3.99277,0.30000) dir=(0.01042,0.99995,0.00000) spd=10.12709 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08142 t=130.2666(4302443D) ticks=130272 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=12434 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.55608,4.12784,0.30000) dir=(0.75306,0.65795,0.00000) spd=5.55663 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08144 t=130.2986(43024C6F) ticks=130304 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=12436 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.42266,4.25347,0.30000) dir=(0.71951,0.69448,0.00000) spd=5.78207 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08148 t=130.3626(43025CD3) ticks=130368 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=12440 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.15835,4.53900,0.30000) dir=(0.65623,0.75456,0.00000) spd=6.26564 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08150 t=130.3946(43026505) ticks=130400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=12442 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-6.00684,4.59365,0.30000) dir=(0.98715,0.15977,0.00000) spd=4.98748 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08154 t=130.4586(43027569) ticks=130464 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=12446 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-5.69381,4.67483,0.30000) dir=(0.95287,0.30337,0.00000) spd=5.10962 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08156 t=130.4906(43027D9B) ticks=130496 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=12448 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-5.53885,4.73339,0.30000) dir=(0.92919,0.36960,0.00000) spd=5.20325 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08160 t=130.5547(43028DFF) ticks=130560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=12452 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-5.23155,4.88607,0.30000) dir=(0.87342,0.48697,0.00000) spd=5.46654 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08162 t=130.5867(43029631) ticks=130592 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=12454 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-5.07950,4.98004,0.30000) dir=(0.84311,0.53774,0.00000) spd=5.63090 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08166 t=130.6507(4302A695) ticks=130656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=12458 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-4.77768,5.20287,0.30000) dir=(0.78124,0.62423,0.00000) spd=6.01186 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08168 t=130.6827(4302AEC7) ticks=130688 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=12460 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-4.62787,5.33158,0.30000) dir=(0.75067,0.66068,0.00000) spd=6.22350 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08172 t=130.7467(4302BF2B) ticks=130752 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=12464 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-4.33128,5.62322,0.30000) dir=(0.69108,0.72278,0.00000) spd=6.67254 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08174 t=130.7788(4302C75D) ticks=130784 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=12466 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-4.18470,5.78600,0.30000) dir=(0.66222,0.74931,0.00000) spd=6.90622 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08178 t=130.8428(4302D7C1) ticks=130848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=12470 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.89478,6.14514,0.30000) dir=(0.60887,0.79327,0.00000) spd=7.40275 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08180 t=130.8748(4302DFF3) ticks=130880 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=12472 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.75108,6.34135,0.30000) dir=(0.58535,0.81078,0.00000) spd=7.66888 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=08184 t=130.9388(4302F057) ticks=130944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=12476 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.46658,6.76669,0.30000) dir=(0.53845,0.84266,0.00000) spd=8.19072 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=08186 t=130.9708(4302F889) ticks=130976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=12478 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.32641,6.99569,0.30000) dir=(0.51681,0.85610,0.00000) spd=8.45787 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=08190 t=131.0349(430308ED) ticks=131040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=12482 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-3.04839,7.48599,0.30000) dir=(0.47997,0.87728,0.00000) spd=9.01868 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=08192 t=131.0669(4303111F) ticks=131072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=12484 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-2.91069,7.74716,0.30000) dir=(0.46246,0.88664,0.00000) spd=9.29839 col=-1 fld=1
+F=08200 t=131.1949(430331E7) ticks=131200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.032 timers=4 rng=12492 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(-2.37046,8.89699,0.30000) dir=(0.39997,0.91653,0.00000) spd=10.42272 col=-1 fld=1
+F=08300 t=132.7956(4304CBAB) ticks=132800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=12592 pl=0/4 ps=0,0,0,0 | B0 a=1 pos=(0.49266,10.10579,0.30000) dir=(-0.12175,0.99256,0.00000) spd=4.36155 col=-1 fld=1
+F=08335 t=133.3558(43055B16) ticks=133360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=12627 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=08400 t=134.3962(4306656F) ticks=134400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=12627 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=08500 t=135.9969(4307FF33) ticks=136000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=12627 pl=1/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=70A87A31
+F=08508 t=136.1249(43081FFB) ticks=136128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=12627 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=08600 t=137.5975(430998F7) ticks=137600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=12727 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01715,11.67469,0.30000) dir=(0.00206,-1.00000,0.00000) spd=0.05605 col=-1 fld=1
+F=08700 t=139.1982(430B32BB) ticks=139200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=12927 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01715,11.67430,0.30000) dir=(0.00004,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08800 t=140.7988(430CCC7F) ticks=140800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13127 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01713,11.67430,0.30000) dir=(-0.00039,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball9_lost
+F=08896 t=142.3354(430E55DF) ticks=142336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=13319 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01715,11.67430,0.30000) dir=(0.00049,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=54170C13
+CMD keydown PLUNGER(0x20)
+F=08896 t=142.3354(430E55DF) ticks=142336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13319 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01715,11.67430,0.30000) dir=(0.00049,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=08900 t=142.3995(430E6643) ticks=142400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13327 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01715,11.67430,0.30000) dir=(-0.00047,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=08936 t=142.9757(430EF9C7) ticks=142976 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=13399 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01716,11.67430,0.30000) dir=(-0.00033,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=08996 t=143.9361(430FEFA3) ticks=143936 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=13460 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92781,-0.69707,0.30000) dir=(-0.15925,-0.98724,0.00000) spd=5.89297 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=08998 t=143.9681(430FF7D5) ticks=143968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=13462 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95794,-0.87315,0.30000) dir=(0.00983,-0.99995,0.00000) spd=5.89794 col=-1 fld=1
+F=09000 t=144.0001(43100007) ticks=144000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.096 timers=9 rng=13464 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95633,-1.05178,0.30000) dir=(0.00848,-0.99996,0.00000) spd=5.47725 col=-1 fld=1 | vscreen_crc=15C9FF88
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09002 t=144.0321(43100839) ticks=144032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=13466 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95493,-1.21701,0.30000) dir=(0.22396,-0.97460,0.00000) spd=4.67795 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09004 t=144.0641(4310106B) ticks=144064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=13468 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92175,-1.35300,0.30000) dir=(0.00692,-0.99998,0.00000) spd=4.64718 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09008 t=144.1282(431020CF) ticks=144128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=13472 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91914,-1.61746,0.30000) dir=(0.01443,-0.99990,0.00000) spd=3.32481 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09010 t=144.1602(43102901) ticks=144160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=13474 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91764,-1.71414,0.30000) dir=(0.01312,-0.99991,0.00000) spd=3.42059 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09014 t=144.2242(43103965) ticks=144224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=13478 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91542,-1.90070,0.30000) dir=(-0.41742,-0.90872,0.00000) spd=2.32561 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09016 t=144.2562(43104197) ticks=144256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=13480 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94632,-1.95881,0.30000) dir=(0.01691,-0.99986,0.00000) spd=2.21720 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09020 t=144.3202(431051FB) ticks=144320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=13484 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94359,-2.06897,0.30000) dir=(0.74843,-0.66321,0.00000) spd=1.39509 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09022 t=144.3522(43105A2D) ticks=144352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=13486 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91030,-2.08925,0.30000) dir=(0.03823,-0.99927,0.00000) spd=1.03716 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09026 t=144.4163(43106A91) ticks=144416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=13490 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90783,-2.12446,0.30000) dir=(0.15917,0.98725,0.00000) spd=0.24331 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09028 t=144.4483(431072C3) ticks=144448 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=13492 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90660,-2.10762,0.30000) dir=(0.29927,0.95417,0.00000) spd=0.12744 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09032 t=144.5123(43108327) ticks=144512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=13496 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.90419,-2.06931,0.30000) dir=(-0.57126,0.82077,0.00000) spd=1.68556 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09034 t=144.5443(43108B59) ticks=144544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=13498 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93483,-2.01606,0.30000) dir=(0.03535,0.99938,0.00000) spd=1.25833 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09038 t=144.6084(43109BBD) ticks=144608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=13502 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93205,-1.90563,0.30000) dir=(0.38415,0.92327,0.00000) spd=2.71310 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09040 t=144.6404(4310A3EF) ticks=144640 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=13504 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89886,-1.81666,0.30000) dir=(0.01402,0.99990,0.00000) spd=2.37209 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09044 t=144.7044(4310B453) ticks=144704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=13508 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89654,-1.63549,0.30000) dir=(0.00940,0.99996,0.00000) spd=3.60521 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09046 t=144.7364(4310BC85) ticks=144736 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=13510 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89552,-1.51148,0.30000) dir=(0.00983,0.99995,0.00000) spd=3.46510 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09050 t=144.8004(4310CCE9) ticks=144800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=13514 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.89355,-1.26091,0.30000) dir=(-0.20282,0.97922,0.00000) spd=4.78362 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09052 t=144.8324(4310D51B) ticks=144832 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=13516 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92453,-1.10254,0.30000) dir=(0.00794,0.99997,0.00000) spd=4.53734 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09056 t=144.8965(4310E57F) ticks=144896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=13520 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.92179,-0.78389,0.30000) dir=(0.17934,0.98379,0.00000) spd=5.83745 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09058 t=144.9285(4310EDB1) ticks=144928 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=13522 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88879,-0.59181,0.30000) dir=(0.00480,0.99999,0.00000) spd=5.58911 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09062 t=144.9925(4310FE15) ticks=144992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=13526 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88635,-0.20637,0.30000) dir=(0.00565,0.99998,0.00000) spd=6.78136 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09064 t=145.0245(43110647) ticks=145024 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=13528 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88551,0.01878,0.30000) dir=(0.00318,0.99999,0.00000) spd=6.62088 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09068 t=145.0885(431116AB) ticks=145088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=13532 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88344,0.46972,0.30000) dir=(-0.12271,0.99244,0.00000) spd=7.85931 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09070 t=145.1206(43111EDD) ticks=145120 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=13534 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91421,0.72732,0.30000) dir=(0.00539,0.99999,0.00000) spd=7.63311 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09074 t=145.1846(43112F41) ticks=145184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=13538 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.91199,1.24252,0.30000) dir=(0.11591,0.99326,0.00000) spd=8.85889 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09076 t=145.2166(43113773) ticks=145216 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=13540 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87926,1.53194,0.30000) dir=(0.00288,1.00000,0.00000) spd=8.62591 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09080 t=145.2806(431147D7) ticks=145280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=13544 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87817,2.11018,0.30000) dir=(0.00079,1.00000,0.00000) spd=9.77940 col=-1 fld=1
+F=09082 t=145.3126(43115009) ticks=145312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=13546 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87805,2.43081,0.30000) dir=(0.00013,1.00000,0.00000) spd=10.09984 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09082 t=145.3126(43115009) ticks=145312 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=13546 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87805,2.43081,0.30000) dir=(0.00014,1.00000,0.00000) spd=9.59984 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09086 t=145.3767(4311606D) ticks=145376 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=13550 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87831,3.07089,0.30000) dir=(-0.00191,1.00000,0.00000) spd=10.24098 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09088 t=145.4087(4311689F) ticks=145408 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=13552 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.87920,3.40622,0.30000) dir=(-0.00261,1.00000,0.00000) spd=10.55848 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09092 t=145.4727(43117903) ticks=145472 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=13556 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.88097,4.10716,0.30000) dir=(-0.00214,1.00000,0.00000) spd=11.18738 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09094 t=145.5047(43118135) ticks=145504 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=13558 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.71634,4.12729,0.30000) dir=(0.84880,-0.52871,0.00000) spd=9.19547 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09098 t=145.5687(43119199) ticks=145568 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=13562 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.56479,4.37821,0.30000) dir=(0.26504,0.96424,0.00000) spd=5.69890 col=-1 fld=1
+F=09100 t=145.6008(431199CB) ticks=145600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=13564 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.42242,4.35509,0.30000) dir=(0.96443,-0.26433,0.00000) spd=4.92280 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09100 t=145.6008(431199CB) ticks=145600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=13564 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.42242,4.35509,0.30000) dir=(0.96443,-0.26433,0.00000) spd=4.92280 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09104 t=145.6648(4311AA2F) ticks=145664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=13568 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-6.12065,4.30306,0.30000) dir=(0.99389,-0.11034,0.00000) spd=4.72393 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09106 t=145.6968(4311B261) ticks=145696 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=13570 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.97122,4.29565,0.30000) dir=(0.99958,-0.02893,0.00000) spd=4.66567 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09110 t=145.7608(4311C2C5) ticks=145760 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=13574 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.67494,4.31767,0.30000) dir=(0.99078,0.13548,0.00000) spd=4.65107 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09112 t=145.7928(4311CAF7) ticks=145792 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=13576 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.52830,4.34693,0.30000) dir=(0.97655,0.21527,0.00000) spd=4.68726 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09116 t=145.8569(4311DB5B) ticks=145856 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=13580 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.23819,4.44158,0.30000) dir=(0.93153,0.36366,0.00000) spd=4.83858 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09118 t=145.8889(4311E38D) ticks=145888 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=13582 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-5.09493,4.50681,0.30000) dir=(0.90256,0.43056,0.00000) spd=4.94994 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09122 t=145.9529(4311F3F1) ticks=145952 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=13586 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.81171,4.67271,0.30000) dir=(0.83777,0.54602,0.00000) spd=5.25167 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09124 t=145.9849(4311FC23) ticks=145984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=13588 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.67150,4.77323,0.30000) dir=(0.80407,0.59454,0.00000) spd=5.43638 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09128 t=146.0489(43120C87) ticks=146048 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=13592 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.39381,5.00902,0.30000) dir=(0.73739,0.67546,0.00000) spd=5.85431 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09130 t=146.0809(431214B9) ticks=146080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=13594 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-4.25649,5.14415,0.30000) dir=(0.70463,0.70957,0.00000) spd=6.07693 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09134 t=146.1450(4312251D) ticks=146144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=13598 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.98455,5.44850,0.30000) dir=(0.64491,0.76426,0.00000) spd=6.56910 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09136 t=146.1770(43122D4F) ticks=146176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=13600 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-3.85004,5.61758,0.30000) dir=(0.61524,0.78834,0.00000) spd=6.81348 col=-1 fld=1
+F=09200 t=147.2014(4313338F) ticks=147200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=13664 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(1.08324,11.53150,0.30000) dir=(-0.01427,-0.99990,0.00000) spd=7.92355 col=-1 fld=1
+F=09300 t=148.8020(4314CD53) ticks=148800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=13764 pl=1/4 ps=0,0,0,0 | B0 a=1 pos=(-0.41577,12.22339,0.30000) dir=(-0.99991,0.01315,0.00000) spd=5.94854 col=-1 fld=1
+F=09374 t=149.9865(4315FC8D) ticks=149984 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=13838 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=09400 t=150.4027(43166717) ticks=150400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=13838 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=09500 t=152.0033(431800DB) ticks=152000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=13838 pl=2/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=8D4184DB
+F=09547 t=152.7556(4318C172) ticks=152752 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=13838 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=09600 t=153.6040(43199A9F) ticks=153600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=13892 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01997,11.33883,0.30000) dir=(0.01037,0.99995,0.00000) spd=0.90037 col=-1 fld=1
+F=09700 t=155.2046(431B3463) ticks=155200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14060 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01506,11.67430,0.30000) dir=(-0.00016,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=09800 t=156.8053(431CCE27) ticks=156800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=7 rng=14260 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01508,11.67430,0.30000) dir=(-0.00012,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball10_lost
+F=09840 t=157.4455(431D720F) ticks=157440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=14340 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01507,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=2A788CE0
+CMD keydown PLUNGER(0x20)
+F=09840 t=157.4455(431D720F) ticks=157440 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14340 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01507,11.67430,0.30000) dir=(-0.00060,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=09880 t=158.0858(431E15F7) ticks=158080 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=14420 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01508,11.67430,0.30000) dir=(0.00013,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=09900 t=158.4059(431E67EB) ticks=158400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=14441 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00889,5.95135,0.30000) dir=(0.00195,-1.00000,0.00000) spd=15.87345 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09940 t=159.0462(431F0BD3) ticks=159040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=14481 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98586,-1.15364,0.30000) dir=(-0.14843,-0.98892,0.00000) spd=6.32247 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09942 t=159.0782(431F1405) ticks=159072 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=14483 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01567,-1.34357,0.30000) dir=(0.01109,-0.99994,0.00000) spd=6.32994 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09946 t=159.1422(431F2469) ticks=159136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=14487 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01202,-1.71484,0.30000) dir=(0.20754,-0.97823,0.00000) spd=5.09649 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09948 t=159.1742(431F2C9B) ticks=159168 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=14489 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97829,-1.86442,0.30000) dir=(0.00985,-0.99995,0.00000) spd=5.07098 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09952 t=159.2383(431F3CFF) ticks=159232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=14493 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97562,-2.15577,0.30000) dir=(0.01056,-0.99994,0.00000) spd=3.74294 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09954 t=159.2703(431F4531) ticks=159264 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=14495 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97427,-2.26577,0.30000) dir=(0.01049,-0.99994,0.00000) spd=3.83610 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09958 t=159.3343(431F5595) ticks=159328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=14499 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97153,-2.47873,0.30000) dir=(-0.35378,-0.93533,0.00000) spd=2.69811 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09960 t=159.3663(431F5DC7) ticks=159360 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=14501 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00194,-2.54990,0.30000) dir=(0.01985,-0.99980,0.00000) spd=2.62509 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09964 t=159.4303(431F6E2B) ticks=159424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=14505 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99888,-2.68595,0.30000) dir=(0.61831,-0.78594,0.00000) spd=1.68936 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09966 t=159.4624(431F765D) ticks=159456 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=14507 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96572,-2.71904,0.30000) dir=(0.02379,-0.99972,0.00000) spd=1.43673 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09970 t=159.5264(431F86C1) ticks=159520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=14511 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96378,-2.77964,0.30000) dir=(0.18533,-0.98268,0.00000) spd=0.15734 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09972 t=159.5584(431F8EF3) ticks=159552 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=14513 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96285,-2.77537,0.30000) dir=(0.10719,-0.99424,0.00000) spd=0.27227 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09976 t=159.6224(431F9F57) ticks=159616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=14517 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96099,-2.76197,0.30000) dir=(-0.69803,0.71607,0.00000) spd=1.39115 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09978 t=159.6544(431FA789) ticks=159648 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=14519 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99191,-2.72105,0.30000) dir=(0.04032,0.99919,0.00000) spd=0.87343 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=09982 t=159.7185(431FB7ED) ticks=159712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=14523 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98978,-2.63506,0.30000) dir=(0.43753,0.89920,0.00000) spd=2.36321 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=09984 t=159.7505(431FC01F) ticks=159744 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=14525 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95680,-2.55819,0.30000) dir=(0.01382,0.99990,0.00000) spd=1.99454 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=09988 t=159.8145(431FD083) ticks=159808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=14529 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95492,-2.40098,0.30000) dir=(0.00880,0.99996,0.00000) spd=3.23248 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=09990 t=159.8465(431FD8B5) ticks=159840 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=14531 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95415,-2.28885,0.30000) dir=(0.00783,0.99997,0.00000) spd=3.09472 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=09994 t=159.9105(431FE919) ticks=159904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=14535 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95264,-2.06179,0.30000) dir=(-0.22069,0.97534,0.00000) spd=4.42779 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=09996 t=159.9426(431FF14B) ticks=159936 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=14537 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98367,-1.91506,0.30000) dir=(0.00745,0.99997,0.00000) spd=4.17406 col=-1 fld=1
+F=10000 t=160.0066(432001AF) ticks=160000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=14541 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98149,-1.61947,0.30000) dir=(0.00699,0.99998,0.00000) spd=4.88430 col=-1 fld=1 | vscreen_crc=18EDB76D
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10000 t=160.0066(432001AF) ticks=160000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=14541 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98149,-1.61947,0.30000) dir=(0.18862,0.98205,0.00000) spd=5.48259 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10002 t=160.0386(432009E1) ticks=160032 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=14543 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94897,-1.43881,0.30000) dir=(0.00201,1.00000,0.00000) spd=5.23272 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10006 t=160.1026(43201A45) ticks=160096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=14547 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94810,-1.07600,0.30000) dir=(0.00234,1.00000,0.00000) spd=6.42947 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10008 t=160.1346(43202277) ticks=160128 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=14549 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94728,-0.86205,0.30000) dir=(0.00460,0.99999,0.00000) spd=6.27136 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10012 t=160.1987(432032DB) ticks=160192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=14553 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94588,-0.43330,0.30000) dir=(-0.13114,0.99136,0.00000) spd=7.51975 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10014 t=160.2307(43203B0D) ticks=160224 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=14555 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97757,-0.18670,0.30000) dir=(0.00157,1.00000,0.00000) spd=7.29012 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10018 t=160.2947(43204B71) ticks=160288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=14559 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97747,0.30673,0.30000) dir=(0.11626,0.99322,0.00000) spd=8.51841 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10020 t=160.3267(432053A3) ticks=160320 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=14561 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94575,0.58537,0.30000) dir=(-0.00041,1.00000,0.00000) spd=8.28951 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10024 t=160.3907(43206407) ticks=160384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=14565 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94672,1.14226,0.30000) dir=(-0.00280,1.00000,0.00000) spd=9.44736 col=-1 fld=1
+F=10026 t=160.4227(43206C39) ticks=160416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=14567 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94787,1.45232,0.30000) dir=(-0.00366,0.99999,0.00000) spd=9.76995 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10026 t=160.4227(43206C39) ticks=160416 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=14567 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94787,1.45232,0.30000) dir=(-0.00386,0.99999,0.00000) spd=9.26995 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10030 t=160.4868(43207C9D) ticks=160480 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=14571 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95071,2.07144,0.30000) dir=(-0.00509,0.99999,0.00000) spd=9.91533 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10032 t=160.5188(432084CF) ticks=160512 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=14573 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95246,2.39640,0.30000) dir=(-0.00569,0.99998,0.00000) spd=10.23494 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10036 t=160.5828(43209533) ticks=160576 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=14577 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95732,3.07679,0.30000) dir=(-0.00799,0.99997,0.00000) spd=10.86815 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10038 t=160.6148(43209D65) ticks=160608 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=14579 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95989,3.43209,0.30000) dir=(-0.00646,0.99998,0.00000) spd=11.18153 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10042 t=160.6788(4320ADC9) ticks=160672 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=14583 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96438,4.17257,0.30000) dir=(-0.00610,0.99998,0.00000) spd=11.80248 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10044 t=160.7109(4320B5FB) ticks=160704 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=14585 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.72488,4.03811,0.30000) dir=(-0.42226,0.90647,0.00000) spd=4.96698 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10048 t=160.7749(4320C65F) ticks=160768 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=14589 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.77902,4.19932,0.30000) dir=(0.55855,-0.82947,0.00000) spd=4.18570 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10050 t=160.8069(4320CE91) ticks=160800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=14591 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.70464,4.09795,0.30000) dir=(0.60386,-0.79709,0.00000) spd=3.84751 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10054 t=160.8709(4320DEF5) ticks=160864 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=14595 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.72529,4.17337,0.30000) dir=(-0.35740,0.93395,0.00000) spd=2.35562 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10056 t=160.9029(4320E727) ticks=160896 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=14597 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.75224,4.25263,0.30000) dir=(-0.31144,0.95026,0.00000) spd=2.70336 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10060 t=160.9670(4320F78B) ticks=160960 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=14601 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.69220,4.21922,0.30000) dir=(0.76086,-0.64892,0.00000) spd=1.87768 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10062 t=160.9990(4320FFBD) ticks=160992 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=14603 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.64667,4.18962,0.30000) dir=(0.86423,-0.50310,0.00000) spd=1.64529 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10066 t=161.0630(43211021) ticks=161056 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=14607 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.55615,4.16765,0.30000) dir=(0.99927,-0.03815,0.00000) spd=1.41023 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10068 t=161.0950(43211853) ticks=161088 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=14609 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.51131,4.17513,0.30000) dir=(0.97336,0.22928,0.00000) spd=1.43699 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10072 t=161.1590(432128B7) ticks=161152 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=14613 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.42261,4.22663,0.30000) dir=(0.78484,0.61970,0.00000) spd=1.75680 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10074 t=161.1911(432130E9) ticks=161184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=14615 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.37873,4.27050,0.30000) dir=(0.68260,0.73079,0.00000) spd=2.00421 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10078 t=161.2551(4321414D) ticks=161248 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=14619 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.29190,4.39408,0.30000) dir=(0.52094,0.85360,0.00000) spd=2.58835 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10080 t=161.2871(4321497F) ticks=161280 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=14621 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-6.24899,4.47363,0.30000) dir=(0.46035,0.88774,0.00000) spd=2.90425 col=-1 fld=1
+F=10100 t=161.6072(43219B73) ticks=161600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=14641 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-5.80013,4.74023,0.30000) dir=(0.52135,0.85334,0.00000) spd=2.66643 col=-1 fld=1
+F=10200 t=163.2079(43233537) ticks=163200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=14741 pl=2/4 ps=0,0,0,0 | B0 a=1 pos=(-0.95724,9.45840,0.30000) dir=(0.43625,0.89983,0.00000) spd=8.50712 col=-1 fld=1
+F=10229 t=163.6721(4323AC0C) ticks=163664 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=14770 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=10300 t=164.8085(4324CEFB) ticks=164800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=1 rng=14770 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=10400 t=166.4092(432668BF) ticks=166400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=12 rng=14770 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=10402 t=166.4412(432670F1) ticks=166432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=-2.000 timers=11 rng=14770 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02094,10.08485,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=10500 t=168.0098(43280283) ticks=168000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=14882 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01506,11.67431,0.30000) dir=(-0.00013,-1.00000,0.00000) spd=0.06387 col=-1 fld=1 | vscreen_crc=BCE0569D
+F=10600 t=169.6105(43299C47) ticks=169600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=11 rng=15082 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01508,11.67430,0.30000) dir=(-0.00023,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=10700 t=171.2111(432B360B) ticks=171200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=15282 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01508,11.67430,0.30000) dir=(0.00001,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CHECKPOINT ball11_lost
+F=10784 t=172.5556(432C8E3F) ticks=172544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=3 rng=15450 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01509,11.67430,0.30000) dir=(0.00043,-1.00000,0.00000) spd=0.06399 col=-1 fld=1 | vscreen_crc=ACDA5D02
+CMD keydown PLUNGER(0x20)
+F=10784 t=172.5556(432C8E3F) ticks=172544 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=15450 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01509,11.67430,0.30000) dir=(0.00043,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+F=10800 t=172.8118(432CCFCF) ticks=172800 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=15482 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01509,11.67430,0.30000) dir=(-0.00044,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keyup PLUNGER(0x20)
+F=10824 t=173.1959(432D3227) ticks=173184 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=15530 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01509,11.67430,0.30000) dir=(-0.00031,-1.00000,0.00000) spd=0.06399 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10884 t=174.1563(432E2803) ticks=174144 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=9 rng=15591 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01708,-1.91288,0.30000) dir=(-0.13565,-0.99076,0.00000) spd=7.04033 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10886 t=174.1883(432E3035) ticks=174176 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=15593 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04781,-2.12582,0.30000) dir=(0.00566,-0.99998,0.00000) spd=7.04787 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10890 t=174.2523(432E4099) ticks=174240 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.064 timers=9 rng=15597 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.04469,-2.54269,0.30000) dir=(0.18141,-0.98341,0.00000) spd=5.79064 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10892 t=174.2843(432E48CB) ticks=174272 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=15599 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01105,-2.71485,0.30000) dir=(0.00818,-0.99997,0.00000) spd=5.77545 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10896 t=174.3484(432E592F) ticks=174336 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.128 timers=9 rng=15603 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00810,-3.05093,0.30000) dir=(0.00880,-0.99996,0.00000) spd=4.43845 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10898 t=174.3804(432E6161) ticks=174368 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=15605 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00675,-3.18308,0.30000) dir=(0.00969,-0.99995,0.00000) spd=4.52720 col=-1 fld=1
+F=10900 t=174.4124(432E6993) ticks=174400 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.224 timers=9 rng=15607 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00531,-3.31806,0.30000) dir=(0.01072,-0.99994,0.00000) spd=4.11538 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10902 t=174.4444(432E71C5) ticks=174432 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.192 timers=9 rng=15609 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00382,-3.43992,0.30000) dir=(-0.28426,-0.95875,0.00000) spd=3.34386 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10904 t=174.4764(432E79F7) ticks=174464 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=15611 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03410,-3.53282,0.30000) dir=(0.01613,-0.99987,0.00000) spd=3.30294 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10908 t=174.5405(432E8A5B) ticks=174528 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.256 timers=9 rng=15615 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.03104,-3.71191,0.30000) dir=(0.46443,-0.88561,0.00000) spd=2.25497 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10910 t=174.5725(432E928D) ticks=174560 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=15617 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99765,-3.76631,0.30000) dir=(0.01919,-0.99982,0.00000) spd=2.10173 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10914 t=174.6365(432EA2F1) ticks=174624 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.320 timers=9 rng=15621 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99511,-3.86914,0.30000) dir=(0.04879,-0.99881,0.00000) spd=0.81213 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10916 t=174.6685(432EAB23) ticks=174656 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=9 rng=15623 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99390,-3.88578,0.30000) dir=(0.04033,-0.99919,0.00000) spd=0.92381 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10920 t=174.7325(432EBB87) ticks=174720 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.384 timers=9 rng=15627 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.99152,-3.91380,0.30000) dir=(-0.93916,0.34348,0.00000) spd=1.02513 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10922 t=174.7645(432EC3B9) ticks=174752 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=15629 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.02215,-3.89339,0.30000) dir=(0.18872,0.98203,0.00000) spd=0.23704 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10926 t=174.8286(432ED41D) ticks=174816 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.448 timers=10 rng=15633 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01936,-3.84802,0.30000) dir=(0.57241,0.81997,0.00000) spd=1.82107 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10928 t=174.8606(432EDC4F) ticks=174848 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=15635 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98606,-3.79127,0.30000) dir=(0.02891,0.99958,0.00000) spd=1.36718 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10932 t=174.9246(432EECB3) ticks=174912 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.512 timers=10 rng=15639 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98373,-3.67392,0.30000) dir=(0.01304,0.99991,0.00000) spd=2.61283 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10934 t=174.9566(432EF4E5) ticks=174944 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=15641 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98277,-3.58153,0.30000) dir=(0.01166,0.99993,0.00000) spd=2.47901 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10938 t=175.0206(432F0549) ticks=175008 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.576 timers=10 rng=15645 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.98129,-3.39356,0.30000) dir=(-0.25518,0.96689,0.00000) spd=3.83772 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10940 t=175.0527(432F0D7B) ticks=175040 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=15647 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01256,-3.26619,0.30000) dir=(0.00642,0.99998,0.00000) spd=3.56996 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10944 t=175.1167(432F1DDF) ticks=175104 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.640 timers=10 rng=15651 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.01116,-3.00896,0.30000) dir=(0.20919,0.97787,0.00000) spd=4.89615 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10946 t=175.1487(432F2611) ticks=175136 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=15653 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97849,-2.84729,0.30000) dir=(0.00399,0.99999,0.00000) spd=4.64019 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10950 t=175.2127(432F3675) ticks=175200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.704 timers=10 rng=15657 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97783,-2.52210,0.30000) dir=(0.00111,1.00000,0.00000) spd=5.84446 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10952 t=175.2447(432F3EA7) ticks=175232 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=15659 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97738,-2.32678,0.30000) dir=(0.00281,1.00000,0.00000) spd=5.69006 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10956 t=175.3088(432F4F0B) ticks=175296 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.768 timers=10 rng=15663 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97627,-1.93493,0.30000) dir=(-0.14116,0.98999,0.00000) spd=6.95056 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10958 t=175.3408(432F573D) ticks=175328 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=15665 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00741,-1.70660,0.30000) dir=(0.00400,0.99999,0.00000) spd=6.71997 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10962 t=175.4048(432F67A1) ticks=175392 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.832 timers=10 rng=15669 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-7.00435,-1.24937,0.30000) dir=(0.13311,0.99110,0.00000) spd=7.96863 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10964 t=175.4368(432F6FD3) ticks=175424 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.960 timers=10 rng=15671 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.97010,-0.98866,0.30000) dir=(0.00930,0.99996,0.00000) spd=7.73052 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10968 t=175.5008(432F8037) ticks=175488 mode=1 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.896 timers=10 rng=15675 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96551,-0.46729,0.30000) dir=(0.00839,0.99996,0.00000) spd=8.89543 col=-1 fld=1
+F=10970 t=175.5329(432F8869) ticks=175520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=15677 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96351,-0.17482,0.30000) dir=(0.00616,0.99998,0.00000) spd=9.22138 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10970 t=175.5329(432F8869) ticks=175520 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=1.024 timers=7 rng=15677 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96351,-0.17482,0.30000) dir=(0.00651,0.99998,0.00000) spd=8.72139 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10974 t=175.5969(432F98CD) ticks=175584 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.960 timers=5 rng=15681 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.96004,0.40947,0.30000) dir=(0.00702,0.99998,0.00000) spd=9.37375 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10976 t=175.6289(432FA0FF) ticks=175616 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.928 timers=5 rng=15683 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95772,0.71718,0.30000) dir=(0.00775,0.99997,0.00000) spd=9.69684 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10980 t=175.6929(432FB163) ticks=175680 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.864 timers=5 rng=15687 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95253,1.36340,0.30000) dir=(0.00744,0.99997,0.00000) spd=10.33672 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=10982 t=175.7249(432FB995) ticks=175712 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.832 timers=5 rng=15689 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.95015,1.70177,0.30000) dir=(0.00712,0.99997,0.00000) spd=10.65358 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=10986 t=175.7890(432FC9F9) ticks=175776 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.768 timers=5 rng=15693 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94518,2.40873,0.30000) dir=(0.00860,0.99996,0.00000) spd=11.28143 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=10988 t=175.8210(432FD22B) ticks=175808 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.736 timers=5 rng=15695 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.94226,2.77719,0.30000) dir=(0.00855,0.99996,0.00000) spd=11.59228 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=10992 t=175.8850(432FE28F) ticks=175872 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.672 timers=5 rng=15699 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93610,3.54374,0.30000) dir=(0.00770,0.99997,0.00000) spd=12.20796 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=10994 t=175.9170(432FEAC1) ticks=175904 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.640 timers=4 rng=15701 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.93400,3.94170,0.30000) dir=(0.00445,0.99999,0.00000) spd=12.51264 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=10998 t=175.9810(432FFB25) ticks=175968 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.576 timers=4 rng=15705 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.70832,4.14994,0.30000) dir=(-0.13076,0.99141,0.00000) spd=5.69799 col=-1 fld=1
+F=11000 t=176.0130(43300357) ticks=176000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=15707 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.70989,4.29315,0.30000) dir=(0.75951,-0.65050,0.00000) spd=4.90702 col=-1 fld=1 | vscreen_crc=01DA75D1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=11000 t=176.0130(43300357) ticks=176000 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.544 timers=4 rng=15707 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.70989,4.29315,0.30000) dir=(0.75951,-0.65050,0.00000) spd=4.90702 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=11004 t=176.0771(433013BB) ticks=176064 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.480 timers=4 rng=15711 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.47280,4.12107,0.30000) dir=(0.83898,-0.54416,0.00000) spd=4.38836 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=11006 t=176.1091(43301BED) ticks=176096 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.448 timers=4 rng=15713 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.37134,4.14827,0.30000) dir=(0.94784,0.31873,0.00000) spd=3.31780 col=-1 fld=1
+CMD keydown NUDGE_LEFT(0x58)
+F=11010 t=176.1731(43302C51) ticks=176160 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.384 timers=4 rng=15717 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.17194,4.24599,0.30000) dir=(0.86373,0.50395,0.00000) spd=3.58654 col=-1 fld=1
+CMD keyup NUDGE_LEFT(0x58)
+F=11012 t=176.2051(43303483) ticks=176192 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.352 timers=4 rng=15719 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-6.07319,4.31275,0.30000) dir=(0.81663,0.57716,0.00000) spd=3.77506 col=-1 fld=1
+CMD keydown NUDGE_RIGHT(0xBE)
+F=11016 t=176.2691(433044E7) ticks=176256 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.288 timers=4 rng=15723 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.87752,4.48167,0.30000) dir=(0.72206,0.69183,0.00000) spd=4.21268 col=-1 fld=1
+CMD keyup NUDGE_RIGHT(0xBE)
+F=11018 t=176.3012(43304D19) ticks=176288 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.256 timers=4 rng=15725 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.78038,4.58368,0.30000) dir=(0.67911,0.73404,0.00000) spd=4.46676 col=-1 fld=1
+CMD keydown NUDGE_UP(0x26)
+F=11022 t=176.3652(43305D7D) ticks=176352 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.192 timers=4 rng=15729 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.58822,4.82243,0.30000) dir=(0.59773,0.80170,0.00000) spd=4.98993 col=-1 fld=1
+CMD keyup NUDGE_UP(0x26)
+F=11024 t=176.3972(433065AF) ticks=176384 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.160 timers=4 rng=15731 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-5.45828,4.86292,0.30000) dir=(0.99971,-0.02396,0.00000) spd=4.58567 col=-1 fld=1
+F=11100 t=177.6137(43319D1B) ticks=177600 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=15807 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-0.37566,12.81629,0.30000) dir=(0.99149,0.13015,0.00000) spd=11.63310 col=-1 fld=1
+F=11200 t=179.2143(433336DF) ticks=179200 mode=1 pause=0 score=0 e9=0 mult=0 tilt=1 nudge=0.000 timers=4 rng=15907 pl=3/4 ps=0,0,0,0 | B0 a=1 pos=(-0.74267,11.89050,0.30000) dir=(0.68918,0.72459,0.00000) spd=4.02350 col=-1 fld=1
+F=11227 t=179.6465(4333A582) ticks=179632 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16073 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=11300 t=180.8150(4334D0A3) ticks=180800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16073 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=11400 t=182.4156(43366A67) ticks=182400 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16212 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=11500 t=184.0163(4338042B) ticks=184000 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16490 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=B2386FA2
+F=11600 t=185.6169(43399DEF) ticks=185600 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16629 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=11700 t=187.2176(433B37B3) ticks=187200 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16768 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CHECKPOINT ball12_lost
+F=11728 t=187.6658(433BAA6F) ticks=187648 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=16907 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=57DA4E5E
+F=11800 t=188.8182(433CD177) ticks=188800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17046 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=11900 t=190.4189(433E6B3B) ticks=190400 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17185 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12000 t=192.0195(434004FF) ticks=192000 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17324 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=A3B66225
+F=12100 t=193.6202(43419EC3) ticks=193600 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17463 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12200 t=195.2208(43433887) ticks=195200 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17602 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12300 t=196.8215(4344D24B) ticks=196800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17741 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12400 t=198.4221(43466C0F) ticks=198400 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=17880 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12500 t=200.0228(434805D3) ticks=200000 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18158 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=719FC1BD
+F=12600 t=201.6234(43499F97) ticks=201600 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18297 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12700 t=203.2240(434B395B) ticks=203200 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18436 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12800 t=204.8247(434CD31F) ticks=204800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18575 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=12900 t=206.4253(434E6CE3) ticks=206400 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18714 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13000 t=208.0260(435006A7) ticks=208000 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18853 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=F13BC5B6
+F=13100 t=209.6266(4351A06B) ticks=209600 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=18992 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13200 t=211.2273(43533A2F) ticks=211200 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19270 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CHECKPOINT game_over
+F=13228 t=211.6755(4353ACEB) ticks=211648 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19270 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=D38C7030
+F=13300 t=212.8279(4354D3F3) ticks=212800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19409 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13400 t=214.4286(43566DB7) ticks=214400 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19548 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13500 t=216.0292(4358077B) ticks=216000 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19687 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=71DF8A40
+F=13600 t=217.6299(4359A13F) ticks=217600 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19826 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13700 t=219.2305(435B3B03) ticks=219200 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=19965 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+F=13800 t=220.8312(435CD4C7) ticks=220800 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20104 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1
+CHECKPOINT after_game_over
+F=13828 t=221.2793(435D4783) ticks=221248 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20243 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=79CE2958
+FINAL
+F=13828 t=221.2793(435D4783) ticks=221248 mode=2 pause=0 score=0 e9=0 mult=0 tilt=0 nudge=0.000 timers=4 rng=20243 pl=3/4 ps=0,0,0,0 | B0 a=0 pos=(0.00000,0.00000,0.30000) dir=(0.00000,0.00000,0.00000) spd=0.00000 col=-1 fld=1 | vscreen_crc=79CE2958
+SHUTDOWN frames=13828 rand_calls=20243

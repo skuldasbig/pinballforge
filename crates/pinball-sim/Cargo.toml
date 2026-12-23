@@ -1,0 +1,17 @@
+[package]
+name = "pinball-sim"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pinball-engine.workspace = true
+pinball-assets = { workspace = true, default-features = false }
+
+[dev-dependencies]
+pinball-assets = { workspace = true, default-features = false, features = ["test-assets"] }
+pinball-platform.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dev-dependencies]
+wasm-bindgen-test = "0.3"

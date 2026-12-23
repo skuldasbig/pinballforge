@@ -1,0 +1,12 @@
+# Scenario 2: Full-Table Demo Mode (3000 frames = 48 seconds simulated play)
+# Exercises bumpers, targets, rollovers, ramps, lights, flippers, missions & drains.
+seed 4242
+log_interval 50
+crc_interval 500
+demo
+step 1000 16
+checkpoint demo_1000
+step 1000 16
+checkpoint demo_2000
+step 1000 16
+checkpoint demo_3000
